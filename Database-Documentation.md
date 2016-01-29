@@ -5,12 +5,12 @@ This page will give you details on all the fields for all the databases used by 
 [dbEvents](#dbevents)  
 
 **Crew Roster Databases**  
-[db[Kerbal Name]](#db[kerbalname])  
+[db[Kerbal Name]](#db[kerbal_name])  
 
 **Flight Tracker Databases**  
 [dbBodies](#dbbodies)  
 [dbMaps](#dbmaps)  
-[db[Craft ID]](#db[craftid])
+[db[Craft ID]](#db[craft_id])
 
 # dbBodies
 
@@ -30,11 +30,6 @@ Recordsets that are made to display the body only (and give access to a surface 
 `Key` - the position of the Key showing what color means what type of craft, in CSS top/bottom, left/right format  
 `UTCPos` - same as above, used to keep both text areas clear of obstructing orbital lines as much as possible  
 `Map` - if checked, it allows a dynamic map to be displayed containing various layers/overlays for that body (see [dbMaps documentation](#dbmaps) below)  
-`[Relief]` - if checked, the dynamic map will allow the user to see satellite imagery of the body  
-`[Slope]` - if checked, the dynamic map will allow the user to see slope data of the body  
-`[Biome]` - if checked, the dynamic map will allow the user to see biome data of the body
-
-The last three fields do not have to be included in a recordset of `Map` is always unchecked, as they will never be looked for in that instance.
 
 # dbCatalog
 
@@ -79,3 +74,53 @@ Maneuvers recordset contains a list of all future maneuvers that will be display
 `CraftName` - the name of the craft that will be performing this event  
 `CraftLink` - link to the craft page  
 `EventDate` - date string in VBScript date format (dd-mmm-yyyy hh:mm:ss) for the time of the event (in local time!)
+
+#dbMaps
+
+These recordsets contain information that allows for the display of items on a dynamic map of the body being displayed. Recordset names should directly match the name of the planet. Templates are provided to make it easy to remember what fields need to be filled out for each marker type.
+
+## Fields
+
+`UT` - the time at which the data in this recordset should be displayed, in seconds since the start of the game  
+`Flags` - string of data that contains all flags to be displayed  
+`POI` - string of data that contains all points of interest to be displayed  
+`Anomalies` - string of data that contains all anomalies to be displayed  
+`Labels` - string of data that contains all labels to be displayed  
+`[Relief]` - if checked, the dynamic map will allow the user to see satellite imagery of the body  
+`[Slope]` - if checked, the dynamic map will allow the user to see slope data of the body  
+`[Biome]` - if checked, the dynamic map will allow the user to see biome data of the body
+
+The last three fields do not have to be included in a recordset of `Map` is always unchecked in the dbBodies entry, as they will never be looked for in that instance.
+
+**Flag String**: Lat;Lon;Alt;Title;Crew;Plaque;Placed;Link;LinkText|(next item)
+
+`Lat` - latitude of the flag's position (can be taken from the flag's VESSEL{} in the SFS file)  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field  
+`Alt` - altitude, in meters (can also be taken from the flag's VESSEL{} in the SFS file)  
+`Title` - the name given to the flag (can also be taken from the flag's VESSEL{} in the SFS file)  
+`Crew` - who was involved in the mission that planted the flag (or just the kerbal who planted it - can be taken from the flag's VESSEL{} in the SFS file)  
+`Plaque` - the inscription on the flag (can also be taken from the flag's VESSEL{} in the SFS file)  
+`Placed` - the real world date the flag was placed on  
+`Link` - a link to whatever expanded material you have involving the flag's placement (like a mission report)  
+`LinkText` - the text that will be hyperlinked  
+
+**POI String**: Lat;Lon;Alt;Title;Desc|(next item)
+
+`Lat` - latitude of the POI position  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field
+Alt - altitude, in meters  
+`Title` - the name given to the POI  
+`[Desc]` - a description of the item being labeled, if left out it should be 'null'  
+
+**Anomaly String**: Lat;Lon;Alt;Title|(next item)
+
+`Lat` - latitude of the anomaly position  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field
+Alt - altitude, in meters  
+`[Title]` - the name given to the anomaly, if left out it should be 'null'  
+
+**Label String**: Lat;Lon;Title|(next item)
+
+`Lat` - latitude of the label position  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field  
+`Title` - what is displayed for the label  
