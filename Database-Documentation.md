@@ -29,7 +29,7 @@ Recordsets that are made to display the body only (and give access to a surface 
 `UTC` - the text to print out in the time box that lets people know what time/date this orbital data displays  
 `Key` - the position of the Key showing what color means what type of craft, in CSS top/bottom, left/right format  
 `UTCPos` - same as above, used to keep both text areas clear of obstructing orbital lines as much as possible  
-`Map` - if checked, it allows a dynamic map to be displayed containing various layers/overlays for that body (see [dbMaps documentation](#dbmaps) below)
+`Map` - if checked, it allows a dynamic map to be displayed containing various layers/overlays for that body (see [dbMaps documentation](#dbmaps) below)  
 `[Relief]` - if checked, the dynamic map will allow the user to see satellite imagery of the body  
 `[Slope]` - if checked, the dynamic map will allow the user to see slope data of the body  
 `[Biome]` - if checked, the dynamic map will allow the user to see biome data of the body
