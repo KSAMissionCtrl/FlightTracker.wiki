@@ -266,3 +266,11 @@ Ribbons recordset contains all ribbons awarded via Final Frontier. Ribbons do no
 All recordsets can be updated independently.
 
 ## Background Fields
+
+`UT` - the time in seconds from 0 epoch at which this change occurs  
+`BirthDate` - date on which the kerbal was born, in dd-mmm-yyyy  
+`FamName` - the family name of the kerbal (in KSA fiction, all adult kerbals share the same surname as the first global Presider to show unity)  
+`Specialty` - a skill that this kerbal is known most for  
+`Hobbies` - activities that this kerbal engages in most often  
+`Bio` - personal history of the kerbal  
+History - summary of service record for kerbal
