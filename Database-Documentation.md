@@ -274,3 +274,29 @@ All recordsets can be updated independently.
 `Hobbies` - activities that this kerbal engages in most often  
 `Bio` - personal history of the kerbal  
 History - summary of service record for kerbal
+
+## Kerbal Stats Fields
+
+`UT` - the time in seconds from 0 epoch at which this change occurs  
+`Rank` - the rank of the astronaut, which will appear before their name in the Header  
+`Name` - the first name of the astronaut, Kerman is automatially appended  
+`Image` - the URL to the 360x543 image of the kerbal  
+`Activation` - the date at which the kerbal was hired into service, any format acceptable  
+`Dockings` - the number of dockings performed by the kerbal as reported by Final Frontier  
+`TMD` - Total Mission Days as reported by Final Frontier  
+`TEVA` - Total EVA time, as reported by Final Frontier  
+`Staus` - HTML/text on current status of kerbal - alive/dead/on mission/etc  
+`Mission` - HTML/text on the astronaut's current assignment  
+
+## Missions Fields
+
+`UT` - the time in seconds from 0 epoch at which this change occurs  
+`Link` - URL to the mission report  
+`Title` - text to appear in drop-down box  
+
+## Ribbons Fields
+
+`UT` - the time in seconds from 0 epoch at which this change occurs  
+`Ribbon` - the name of a ribbon that corresponds to a PNG image file on the server  
+`Title` - the text that will appear when the ribbon image is hovered over  
+`[Override]` - the UT at which this ribbon is superceded by another, meaning it will no longer be shown
