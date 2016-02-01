@@ -237,6 +237,16 @@ Adding additional CN#/CR# field pairs will create additional crew members listed
 
 Adding additional RN#/RT# field pairs will create additional resources listed for the vessel. RN/RT fields can be extended as much as needed, maintaining the paired values. They do not need to be named RN2/RT2, RN3/RT3 etc. They do not need to contain a value, so long as any empty fields are at the end of a continuous run of field pairs
 
+## Craft Comms Fields
+
+`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
+`Hide` - should be used to remove this data from display to allow room for ascent data  
+`Connection` - Whether this craft has a connection to KSC at this time. If so, signal delay will be calculated  
+`CommType#` - the name of a comm unit that corresponds to a PNG image file on the server  
+`CommDesc#` - the text that will appear when the comm image is hovered over  
+
+Adding additional CT#/CD# field pairs will create additional comm units listed for the vessel. CT/CD fields can be extended as much as needed, maintaining the paired values. They do not need to be named CT2/CD2, CT3/CD3 etc. They do not need to contain a value, so long as any empty fields are at the end of a continuous run of field pairs
+
 ## Flightplan Fields
 
 `UT` - the time in seconds from 0 epoch at which this maneuver should be visible on the map  
