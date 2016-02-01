@@ -10,7 +10,7 @@ This page will give you details on all the fields for all the databases used by 
 **Flight Tracker Databases**  
 [dbBodies](#dbbodies)  
 [dbMaps](#dbmaps)  
-[db[Craft ID]](#db[craft_id])
+[db[Craft ID]](#dbcraft_id)
 
 # dbBodies
 
@@ -160,6 +160,25 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `[NodeLink]` - the UT of a future maneuver node (in Flightplan recordset!) that this description talks about, so the user can find it easier on the map if it is visible  
 `[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
 `HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise
+
+## Flight Data Fields
+
+`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
+`[Avg Velocity]` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
+`[VelocityPe]` - the speed of the craft at lowest point along current trajectory  
+`[VelocityAp]` - the speed of the craft at highest point along current trajectory  
+`[Periapsis]` - the altitude, in km, of lowest point along current trajectory  
+`[Apoapsis]` - the altitude, in km, of highest point along current trajectory  
+`[Eccentricity]` - eccentricity value of the current trajectory  
+`[inclination]` - inclination value of the current trajectory in degrees  
+`[Orbital Period]` - number of seconds to complete one orbit  
+`[SMA]  - semi-major axis of the current trajectory. Required only for real-time orbital display  
+`[RAAN]` - right ascension of ascending node of the current trajectory. Required only for real-time orbital display  
+`[Arg]` - argument of periapsis of the current trajectory. Required only for real-time orbital display  
+`[Mean]` - mean anomaly of the current trajectory. Required only for real-time orbital display  
+`[Eph]` - UT at which the previous Keplerian properties are valid. Not to be confused with the ID, which is the UT of the update. Required only for real-time orbital display  
+
+NOTE: fields can be text, but there should be NO commas included in any of these values. Numbers will be formatted via ASP/JS
 
 ## Flightplan Fields
 
