@@ -224,6 +224,19 @@ First record should contain the launch UT and initial values for all fields. DO 
 
 Adding additional CN#/CR# field pairs will create additional crew members listed for the vessel. CN/CR fields can be extended as much as needed, maintaining the paired values. They do not need to be named CN2/CR2, CN3/CR3 etc. They do not need to contain a value, so long as any empty fields are at the end of a continuous run of field pairs
 
+## Craft Resources Fields
+
+`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
+`Hide` - should be used to remove this data from display to allow room for ascent data  
+`DeltaV` - the total amount of delta-v remaining for the craft, in km/s  
+`TotalMass` - the mass of the entire craft, including resources, in tonnes  
+`ResourceMass` - the mass of all resources aboard the ship that have it, in tonnes  
+`MaxSolarOutput` (panel EC output)x(number of panels):[next entry] - allows for dynamic calculation of maximum solar output. So an entry with two types of solar panels on a craft would look like `4.0x2:2.5x4`  
+`ResourceName#` - the name of a resource that corresponds to a PNG image file on the server  
+`ResourceTitle#` - the text that will appear when the resource image is hovered over
+
+Adding additional RN#/RT# field pairs will create additional resources listed for the vessel. RN/RT fields can be extended as much as needed, maintaining the paired values. They do not need to be named RN2/RT2, RN3/RT3 etc. They do not need to contain a value, so long as any empty fields are at the end of a continuous run of field pairs
+
 ## Flightplan Fields
 
 `UT` - the time in seconds from 0 epoch at which this maneuver should be visible on the map  
