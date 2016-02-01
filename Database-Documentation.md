@@ -5,12 +5,12 @@ This page will give you details on all the fields for all the databases used by 
 [dbEvents](#dbevents)  
 
 **Crew Roster Databases**  
-[db[Kerbal Name]](#db[kerbal_name])  
+[db[Kerbal Name]](#dbkerbal-name)  
 
 **Flight Tracker Databases**  
 [dbBodies](#dbbodies)  
 [dbMaps](#dbmaps)  
-[db[Craft ID]](#dbcraft_id)
+[db[Craft ID]](#dbcraft-id)
 
 # dbBodies
 
@@ -214,6 +214,15 @@ First record should contain the launch UT and initial values for all fields. DO 
 `[Tweet]` - if present, this text will be tweeted during a *live* launch. Telemetry playbacks will not send tweets
 
 *currently not implemented
+
+## Crew Manifest Fields
+
+`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
+`Hide` - should be used to remove this data from display to allow room for ascent data  
+`CrewName#` - the name of the crew member to appear in pop-up text for crew icon  
+`CrewRoster#` - the name of the crew member's roster database  
+
+Adding additional CN#/CR# field pairs will create additional crew members listed for the vessel. CN/CR fields can be extended as much as needed, maintaining the paired values. They do not need to be named CN2/CR2, CN3/CR3 etc. They do not need to contain a value, so long as any empty fields are at the end of a continuous run of field pairs
 
 ## Flightplan Fields
 
