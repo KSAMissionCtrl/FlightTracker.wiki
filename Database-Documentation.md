@@ -180,6 +180,41 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 
 NOTE: fields can be text, but there should be NO commas included in any of these values. Numbers will be formatted via ASP/JS
 
+## Ascent Data Fields
+
+First record should contain the launch UT and initial values for all fields. DO NOT VARY the interval between logged data records - except when using the CommLost field
+
+`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
+`Heading` - the current heading, in degrees  
+`Pitch` - the current pitch, in degrees - also used to calculate TWR  
+`Roll` - the current roll, in degrees  
+`DstTraveled` - the distance the rocket has traveled along its flight path from the launch point, in m  
+`StageFuel` - the amount of fuel remaining in the current stage, in fractional percent  
+`TotalFuel` - the amount of fuel remaining in the entire vessel, in fractional percent  
+`Q` - the current dynamic pressure of the craft in kilopascals. Used until its value reaches 0  
+`Mass` - the mass of the entire vehicle, in tonnes  
+`AoA` - the current angle if attack, in degrees  
+`Altitude` - the current altitude of the craft above sea level, in m  
+`Lat` - current latitude of the vessel, in degrees  
+`Lon` - current longitude of the vessel, in degrees  
+`Apoapsis` - the current apokee of the craft, in m  
+`Periapsis` - current perikee of the craft in m. Not used until the Q value reaches 0  
+`Inclination` - the current inclination of the craft, in degrees  
+`Velocity` - the current *orbital* velocity of the craft, in m/s  
+`Thrust` - the current thrust produced by all engines, in kN  
+`Gravity` - the current level of gravity, used to calculate TWR  
+`DstDownrange` - the distance the rocket has traveled over land from the launch point, in m  
+`Throttle` - the current throttle setting of the craft, in whole percent  
+`[AoAWarn]` - text:color combo for stalls, sideslips, etc. If omitted, a default "nominal:green" string is used  
+`Video` - True if there is a video feed for this entry, false otherwise  
+`[Camera]` - The name of the camera capturing the footage  
+`[CommLost]`* - used to show a break in telemetry data  
+`Event` - string describing the current status (meco, booster sep, etc). If omitted, no change to text  
+`Image` - URL of img to depict current status. If omitted, no change to image  
+`[Tweet]` - if present, this text will be tweeted during a *live* launch. Telemetry playbacks will not send tweets
+
+*currently not implemented
+
 ## Flightplan Fields
 
 `UT` - the time in seconds from 0 epoch at which this maneuver should be visible on the map  
