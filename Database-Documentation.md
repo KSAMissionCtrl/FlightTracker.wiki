@@ -124,3 +124,15 @@ Alt - altitude, in meters
 `Lat` - latitude of the label position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field  
 `Title` - what is displayed for the label  
+
+# db[Craft ID]
+
+Craft Data recordset contains various general information about the vessel that is always displayed with every update.
+Craft Resources recordset contains information on vessel resources, types and weight.
+Flight Data recordset contains orbital information for when the craft is in space.
+Crew Manifest recordset contains information on any astronauts currently aboard.
+Craft Comms recordset contains information on any communications equipment aboard.
+Ascent Data recordset contains telemetry information for vessel ascent to orbit after launch. (usage not required)
+Flightplan recordset contains maneuver node data that can be displayed on the dynamic map if it occurs along the rendered orbit (usage not required)
+
+All recordsets can be updated independently. If you add a record to Craft Data, you do not have to add a corresponding UT record to all the other recordsets
