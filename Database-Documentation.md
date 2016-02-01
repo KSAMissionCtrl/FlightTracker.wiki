@@ -137,6 +137,30 @@ Flightplan recordset contains maneuver node data that can be displayed on the dy
 
 All recordsets can be updated independently. If you add a record to Craft Data, you do not have to add a corresponding UT record to all the other recordsets
 
+## Craft Data Fields
+
+`ID` - the time in seconds from 0 epoch at which this update occurs (UT)  
+`LaunchDateTerm` - The text that will appear before the launch date UTC time (too many characters will cause text wrap)  
+`[launchDate]` - the date/time of the launch in VBScript date expression format: dd-mmm-yyyy hh:mm:ss (local time)  
+`Scrub` - whether this date will be invalidated by a scrubbed launch (True) or not (False). Consecutive scrubs okay  
+`[EndTime]` - time in UT the mission ends (if included, must be included in every record)  
+`[EndDate]` - time in VBScript date expression the mission ends (if included, must be included in every record)  
+`[EndMsg]` - message to display in pop-up text over launch time to explain mission ending (if included, must be included in every record)  
+`CraftName` - name of the craft to display at the top of the page  
+`CraftImg` - URL that points to the 525x380 image of the craft showing its current state (configuration, SOI)  
+`CraftDescTitle` - a short event description that will appear at the bottom of the craft image, at the top of the rollup text  
+`CraftDescContent` - HTML code to fill in the rollup text box that appears when user hovers over the craft image  
+`LaunchDateUTC` - the text that will appear for craft launch time, given in UTC with format mm/dd/yy @ hh:mm:ss  
+`LastUpdate` - the text that will appear for most recent update, given in UTC with format mm/dd/yy @ hh:mm  
+`[MissionReport]` - URL link to the mission report (will only show if included in record)  
+`[MissionReportTitle]` - text describing mission that appears in pop-up when hovered over link (will only show if included in record)  
+`[NextEventTitle]` - text that appears with the Scheduled Event list option if a future event is scheduled. Only shown if this record is a current event  
+`[ImgDataCode]` - HTML that shows an image infographic below the craft information in an area of 760x380. Special formatting is also recognized  
+`[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
+`[NodeLink]` - the UT of a future maneuver node (in Flightplan recordset!) that this description talks about, so the user can find it easier on the map if it is visible  
+`[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
+`HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise
+
 ## Flightplan Fields
 
 `UT` - the time in seconds from 0 epoch at which this maneuver should be visible on the map  
@@ -144,6 +168,5 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `Prograde` - m/s movement along the prograde vector  
 `Normal` - m/s movement along the normal vector  
 `Radial` - m/s movement along the radial vector
+`Total` - total amount of delta-v required for maneuver
 
-
-Total - total amount of delta-v required for maneuver
