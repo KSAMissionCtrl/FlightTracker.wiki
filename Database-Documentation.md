@@ -256,3 +256,13 @@ Adding additional CT#/CD# field pairs will create additional comm units listed f
 `Radial` - m/s movement along the radial vector
 `Total` - total amount of delta-v required for maneuver
 
+# db[Kerbal Name]
+
+Background recordset contains personal history information for the kerbal
+Kerbal Stats recordset contains information about the kerbal's service history and current assignment
+Mission recordset contains links to previous missions (that have been written up and posted online)
+Ribbons recordset contains all ribbons awarded via Final Frontier. Ribbons do not have to be awarded upon initial recordset creation
+
+All recordsets can be updated independently.
+
+## Background Fields
