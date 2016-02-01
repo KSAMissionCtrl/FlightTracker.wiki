@@ -136,3 +136,14 @@ Ascent Data recordset contains telemetry information for vessel ascent to orbit 
 Flightplan recordset contains maneuver node data that can be displayed on the dynamic map if it occurs along the rendered orbit (usage not required)
 
 All recordsets can be updated independently. If you add a record to Craft Data, you do not have to add a corresponding UT record to all the other recordsets
+
+## Flightplan Fields
+
+`UT` - the time in seconds from 0 epoch at which this maneuver should be visible on the map  
+`ExecuteUT` - the time in seconds from 0 epoch at which this maneuver node occurs  
+`Prograde` - m/s movement along the prograde vector  
+`Normal` - m/s movement along the normal vector  
+`Radial` - m/s movement along the radial vector
+
+
+Total - total amount of delta-v required for maneuver
