@@ -1,6 +1,6 @@
 # Table of Contents
 
-What is the Flight Tracker?
+[What is the Flight Tracker?](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#what-is-the-flight-tracker)
 
 ## What is the Flight Tracker?
 
