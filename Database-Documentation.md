@@ -127,13 +127,13 @@ Alt - altitude, in meters
 
 # db[Craft ID]
 
-Craft Data recordset contains various general information about the vessel that is always displayed with every update.
-Craft Resources recordset contains information on vessel resources, types and weight.
-Flight Data recordset contains orbital information for when the craft is in space.
-Crew Manifest recordset contains information on any astronauts currently aboard.
-Craft Comms recordset contains information on any communications equipment aboard.
-Ascent Data recordset contains telemetry information for vessel ascent to orbit after launch. (usage not required)
-Flightplan recordset contains maneuver node data that can be displayed on the dynamic map if it occurs along the rendered orbit (usage not required)
+[Craft Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-data-fields) contains various general information about the vessel that is always displayed with every update.
+[Craft Resources recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-resources-fields) contains information on vessel resources, types and weight.
+[Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) contains orbital information for when the craft is in space.
+[Crew Manifest recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-manifest-fields) contains information on any astronauts currently aboard.
+[Craft Comms recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-comms-fields) contains information on any communications equipment aboard.
+[Ascent Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#ascent-data-fields) contains telemetry information for vessel ascent to orbit after launch. (usage not required)
+[Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) contains maneuver node data that can be displayed on the dynamic map if it occurs along the rendered orbit (usage not required)
 
 All recordsets can be updated independently. If you add a record to Craft Data, you do not have to add a corresponding UT record to all the other recordsets
 
@@ -258,10 +258,10 @@ Adding additional CT#/CD# field pairs will create additional comm units listed f
 
 # db[Kerbal Name]
 
-Background recordset contains personal history information for the kerbal
-Kerbal Stats recordset contains information about the kerbal's service history and current assignment
-Mission recordset contains links to previous missions (that have been written up and posted online)
-Ribbons recordset contains all ribbons awarded via Final Frontier. Ribbons do not have to be awarded upon initial recordset creation
+[Background recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#background-fields) contains personal history information for the kerbal
+[Kerbal Stats recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#kerbal-stats-fields) contains information about the kerbal's service history and current assignment
+[Mission recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#missions-fields) contains links to previous missions (that have been written up and posted online)
+[Ribbons recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#ribbons-fields) contains all ribbons awarded via Final Frontier. Ribbons do not have to be awarded upon initial recordset creation
 
 All recordsets can be updated independently.
 
