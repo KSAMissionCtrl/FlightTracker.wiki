@@ -48,7 +48,7 @@ Depending on what type of scans have been done of the planet, you will be allowe
 
 ## Map Overlays
 
-Depending on the body, what has been explored and what is in orbit around it, you will have various options below the base layers, any or all of which can be active together to show more information on the map. You can load a map with any number of overlays already selected using the `layers` variable in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&layers=probe,flag,POI` will show the map with the Flags, Points of Interest and a vessel layer already visible (when available to be rendered).
+Depending on the body, what has been explored and what is in orbit around it, you will have various options below the base layers, any or all of which can be active together to show more information on the map. You can load a map with any number of overlays already selected using the `layers` variable in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&layers=probe,flags,POI` will show the map with the Flags, Points of Interest and a vessel layer already visible (when available to be rendered).
 
 ### Flags
 
