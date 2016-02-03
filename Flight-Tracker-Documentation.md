@@ -5,12 +5,12 @@
 [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map)  
 |--> [Map Base Layers](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#map-base-layers)  
 |--> [Map Overlays](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#map-overlays)  
-   |--> [Flags](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#flags)  
-   |--> [Points of Interest](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#points-of-interest)  
-   |--> [Anomalies](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#anomalies)  
-   |--> [Labels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#labels)  
-   |--> [Orbiting Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#orbiting-vessels)  
-   |--> [Ground Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#ground-vessels)
+||||--> [Flags](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#flags)  
+||||--> [Points of Interest](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#points-of-interest)  
+||||--> [Anomalies](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#anomalies)  
+||||--> [Labels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#labels)  
+||||--> [Orbiting Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#orbiting-vessels)  
+||||--> [Ground Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#ground-vessels)
 
 ## What is the Flight Tracker?
 
