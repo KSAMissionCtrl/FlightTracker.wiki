@@ -47,10 +47,12 @@ Crafts recordset contains data on crafts within certain SOIs.
 `Type` - the name of a vessel description that corresponds to a PNG image file on the server, should match all in-game types (ship, probe, debris, etc)  
 `Desc` - a description of the vessel that will appear as pop-up text when the link is hovered over. Text is constrained to within the menu area so description can be verbose, but shorter is better   
 `Collection` - the ID for a twitter collection created in Tweetdeck and made into a widget  
-`UT#` - the time in seconds from 0 epoch (UT) at which the vessel is within this SOI. A value of -1 moves vessel to the Inactive list. A value of -2 removes it from both Active & Inactive listings  
-`Ref#` - the unique planet or moon ID that identifies the SOI the vessel is within  
+`SOI` - a string that tells the Flight Tracker what SOI the craft is in at what time
 
-Adding additional UT/Ref field pairs will cause the vessel to move from one SOI to another as the UT for that transition is passed. UT/Ref fields can be extended as much as needed, maintaining the paired values. They do not need to be named UT2/Ref2, UT3/ref3 etc. They do not need to contain a value, so long as any empty fields are at the end of a continuous run of field pairs.
+**SOI String:** `UT;Ref[|next entry]`
+
+`UT` - the time in seconds from 0 epoch (UT) at which the vessel is within this SOI. A value of -1 moves vessel to the Inactive list. A value of -2 removes it from both Active & Inactive listings  
+`Ref` - points to the unique planet or moon ID that identifies the SOI the vessel is within
 
 ## Moon/Planet Fields
 
@@ -92,7 +94,7 @@ These recordsets contain information that allows for the display of items on a d
 
 The last three fields do not have to be included in a recordset of `Map` is always unchecked in the dbBodies entry, as they will never be looked for in that instance.
 
-**Flag String**: Lat;Lon;Alt;Title;Crew;Plaque;Placed;Link;LinkText|(next item)
+**Flags String:** `Lat;Lon;Alt;Title;Crew;Plaque;Placed;Link;LinkText[|next item]`
 
 `Lat` - latitude of the flag's position (can be taken from the flag's VESSEL{} in the SFS file)  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field  
@@ -104,7 +106,7 @@ The last three fields do not have to be included in a recordset of `Map` is alwa
 `Link` - a link to whatever expanded material you have involving the flag's placement (like a mission report)  
 `LinkText` - the text that will be hyperlinked  
 
-**POI String**: Lat;Lon;Alt;Title;Desc|(next item)
+**POI String:** `Lat;Lon;Alt;Title;Desc[|next item]`
 
 `Lat` - latitude of the POI position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field
@@ -112,14 +114,14 @@ Alt - altitude, in meters
 `Title` - the name given to the POI  
 `[Desc]` - a description of the item being labeled, if left out it should be 'null'  
 
-**Anomaly String**: Lat;Lon;Alt;Title|(next item)
+**Anomalies String:** `Lat;Lon;Alt;Title[|next item]`
 
 `Lat` - latitude of the anomaly position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field
 Alt - altitude, in meters  
 `[Title]` - the name given to the anomaly, if left out it should be 'null'  
 
-**Label String**: Lat;Lon;Title|(next item)
+**Labels String:** `Lat;Lon;Title[|next item]`
 
 `Lat` - latitude of the label position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field  
@@ -143,26 +145,35 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `LaunchDateTerm` - The text that will appear before the launch date UTC time (too many characters will cause text wrap)  
 `[launchDate]` - the date/time of the launch in VBScript date expression format: dd-mmm-yyyy hh:mm:ss (local time)  
 `Scrub` - whether this date will be invalidated by a scrubbed launch (True) or not (False). Consecutive scrubs okay  
-`[EndTime]` - time in UT the mission ends (if included, must be included in every record)  
-`[EndDate]` - time in VBScript date expression the mission ends (if included, must be included in every record)  
-`[EndMsg]` - message to display in pop-up text over launch time to explain mission ending (if included, must be included in every record)  
+`[MissionEnd]` - a string that contains details on the termination of the mission (if included, must be included in every record)  
 `CraftName` - name of the craft to display at the top of the page  
 `CraftImg` - URL that points to the 525x380 image of the craft showing its current state (configuration, SOI)  
 `CraftDescTitle` - a short event description that will appear at the bottom of the craft image, at the top of the rollup text  
 `CraftDescContent` - HTML code to fill in the rollup text box that appears when user hovers over the craft image  
 `LaunchDateUTC` - the text that will appear for craft launch time, given in UTC with format mm/dd/yy @ hh:mm:ss  
 `LastUpdate` - the text that will appear for most recent update, given in UTC with format mm/dd/yy @ hh:mm  
-`[MissionReport]` - URL link to the mission report (will only show if included in record)  
-`[MissionReportTitle]` - text describing mission that appears in pop-up when hovered over link (will only show if included in record)  
+`[MissionReport]` - a string linking to the mission report (will only show if included in record)  
 `[NextEventTitle]` - text that appears with the Scheduled Event list option if a future event is scheduled. Only shown if this record is a current event  
 `[ImgDataCode]` - HTML that shows an image infographic below the craft information in an area of 760x380. Special formatting is also recognized  
 `[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
 `[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
 `HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise
 
+**MissionEnd String:** `UT;Date;Text`
+
+`UT` - the time from epoch 0 at which the mission comes to an end  
+`Date` - the date in dd-mmm-yyyy hh:mm:ss local time in which the mission comes to an end  
+`Text` - Context for how the mission ended (Mission Terminated, Vessel Destroyed, Mission Successful, etc)
+
+**MissionReport String:** `URL;Title`
+
+`URL` - the link to the mission report  
+`Title` - the title of the mission report to display in the link tooltip
+
 ## Flight Data Fields
 
 `ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
+`Rendezvous` - the DB name of the craft that you want to render an orbit for at the same time
 `[Avg Velocity]` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
 `[VelocityPe]` - the speed of the craft at lowest point along current trajectory  
 `[VelocityAp]` - the speed of the craft at highest point along current trajectory  
@@ -170,12 +181,12 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `[Apoapsis]` - the altitude, in km, of highest point along current trajectory  
 `[Eccentricity]` - eccentricity value of the current trajectory  
 `[inclination]` - inclination value of the current trajectory in degrees  
-`[Orbital Period]` - number of seconds to complete one orbit  
-`[SMA]  - semi-major axis of the current trajectory. Required only for real-time orbital display  
-`[RAAN]` - right ascension of ascending node of the current trajectory. Required only for real-time orbital display  
-`[Arg]` - argument of periapsis of the current trajectory. Required only for real-time orbital display  
-`[Mean]` - mean anomaly of the current trajectory. Required only for real-time orbital display  
-`[Eph]` - UT at which the previous Keplerian properties are valid. Not to be confused with the ID, which is the UT of the update. Required only for real-time orbital display  
+`[Orbital Period]` - number of seconds to complete one orbit. If the orbit is hyperbolic, it should contain the UT of when the vessel will exit the current SOI, as a negative value  
+`[SMA]  - semi-major axis of the current trajectory  
+`[RAAN]` - right ascension of ascending node of the current trajectory  
+`[Arg]` - argument of periapsis of the current trajectory  
+`[Mean]` - mean anomaly of the current trajectory  
+`[Eph]` - UT at which the previous Keplerian properties are valid. Not to be confused with the ID, which is the UT of the update  
 
 NOTE: fields can be text, but there should be NO commas included in any of these values. Numbers will be formatted via ASP/JS
 
@@ -218,10 +229,13 @@ First record should contain the launch UT and initial values for all fields. DO 
 
 `ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
 `Hide` - should be used to remove this data from display to allow room for ascent data  
-`CrewName#` - the name of the crew member to appear in pop-up text for crew icon  
-`CrewRoster#` - the name of the crew member's roster database  
+`Crew` - string containing information for all crew members aboard at this time
 
-Adding additional CN#/CR# field pairs will create additional crew members listed for the vessel. CN/CR fields can be extended as much as needed, maintaining the paired values. They do not need to be named CN2/CR2, CN3/CR3 etc. They do not need to contain a value, so long as any empty fields are at the end of a continuous run of field pairs
+**Crew String:** `Name;Roster;Boarded[|next entry]`
+
+`Name` - the name of the kerbal, like "Jeb" or "Jebediah Kerman" or "Commander Jeb Kerman"  
+`Roster` - the database name of the kerbal's Crew Roster  
+`Boarded` - the date at which the kerbal boarded the vessel in dd-mmm-yyyy
 
 ## Craft Resources Fields
 
@@ -231,20 +245,24 @@ Adding additional CN#/CR# field pairs will create additional crew members listed
 `TotalMass` - the mass of the entire craft, including resources, in tonnes  
 `ResourceMass` - the mass of all resources aboard the ship that have it, in tonnes  
 `MaxSolarOutput` (panel EC output)x(number of panels):[next entry] - allows for dynamic calculation of maximum solar output. So an entry with two types of solar panels on a craft would look like `4.0x2:2.5x4`  
-`ResourceName#` - the name of a resource that corresponds to a PNG image file on the server  
-`ResourceTitle#` - the text that will appear when the resource image is hovered over
+`Resources` - string containing information of all the resources aboard the craft at this time
 
-Adding additional RN#/RT# field pairs will create additional resources listed for the vessel. RN/RT fields can be extended as much as needed, maintaining the paired values. They do not need to be named RN2/RT2, RN3/RT3 etc. They do not need to contain a value, so long as any empty fields are at the end of a continuous run of field pairs
+**Resources String:** `Name;Desc[|next entry]`
+
+`Name` - the name of the resource, like "ElectricCharge", which will also correspond to the image file that holds its resource icon  
+`Desc` - what will show up in the tooltip for the resource icon image
 
 ## Craft Comms Fields
 
 `ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
 `Hide` - should be used to remove this data from display to allow room for ascent data  
 `Connection` - Whether this craft has a connection to KSC at this time. If so, signal delay will be calculated  
-`CommType#` - the name of a comm unit that corresponds to a PNG image file on the server  
-`CommDesc#` - the text that will appear when the comm image is hovered over  
+`Comms` - string containing information of all the communications arrays aboard the craft at this time
 
-Adding additional CT#/CD# field pairs will create additional comm units listed for the vessel. CT/CD fields can be extended as much as needed, maintaining the paired values. They do not need to be named CT2/CD2, CT3/CD3 etc. They do not need to contain a value, so long as any empty fields are at the end of a continuous run of field pairs
+**Comms String:** `Type;Desc[|next entry]`
+
+`Type` - either "omni" or "dish" to show the appropriate icon  
+`Desc` - what will show up in the tooltip for the icon image
 
 ## Flightplan Fields
 
