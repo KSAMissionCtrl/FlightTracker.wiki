@@ -2,7 +2,7 @@
 
 [What is the Flight Tracker?](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#what-is-the-flight-tracker)  
 [Body Overviews](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews)  
-[Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map)
+[Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map)  
 |--> [Map Base Layers](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#map-base-layers)  
 |--> [Map Overlays](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#map-overlays)  
 ||||--> [Flags](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#flags)  
@@ -26,16 +26,16 @@ In addition to letting you know where a vessel or planet is, the Flight Tracker 
 
 To get an idea of what the entire Kerbol system looks like, you can use the [body overview page](http://www.kerbalspace.agency/Tracker), which is also the default view of the Flight Tracker. From here, you can set out and explore all the planets and moons in the system by hovering your mouse cursor over the circles that represent them on the map. The circles will be various sizes depending on the scale of the map being shown. If you are able to move in for a closer look at a body, the mouse cursor will turn into a pointer hand. If there are any spacecraft visible in the current view, their circles and orbits will match the key visible on the map. You can also hover over their circles to get an overview of the vessel and click them to proceed to their individual craft page.
 
-[image]
+[image]  
 **System-Wide Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the system/planet/moon
 
-[image]
+[image]  
 **Planetary System Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the planet/moon
 
-[image]
+[image]  
 **Planetary Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to view the craft page or surface map. Jump to other bodies in the system at the top
 
-[image]
+[image]  
 **Surface Map** - more details
 
 Other than the surface map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible in all maps to let you know when it was last updated.
