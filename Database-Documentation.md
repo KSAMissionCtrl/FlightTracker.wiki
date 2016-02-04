@@ -174,19 +174,19 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 
 `ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
 `Rendezvous` - the DB name of the craft that you want to render an orbit for at the same time  
-`[Avg Velocity]` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
-`[VelocityPe]` - the speed of the craft at lowest point along current trajectory  
-`[VelocityAp]` - the speed of the craft at highest point along current trajectory  
-`[Periapsis]` - the altitude, in km, of lowest point along current trajectory  
-`[Apoapsis]` - the altitude, in km, of highest point along current trajectory  
-`[Eccentricity]` - eccentricity value of the current trajectory  
-`[inclination]` - inclination value of the current trajectory in degrees  
-`[Orbital Period]` - number of seconds to complete one orbit. If the orbit is hyperbolic, it should contain the UT of when the vessel will exit the current SOI, as a negative value  
-`[SMA]`  - semi-major axis of the current trajectory  
-`[RAAN]` - right ascension of ascending node of the current trajectory  
-`[Arg]` - argument of periapsis of the current trajectory  
-`[Mean]` - mean anomaly of the current trajectory  
-`[Eph]` - UT at which the previous Keplerian properties are valid. Not to be confused with the ID, which is the UT of the update
+`Avg Velocity]` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
+`VelocityPe` - the speed of the craft at lowest point along current trajectory  
+`VelocityAp` - the speed of the craft at highest point along current trajectory  
+`Periapsis` - the altitude, in km, of lowest point along current trajectory  
+`Apoapsis` - the altitude, in km, of highest point along current trajectory  
+`Eccentricity` - eccentricity value of the current trajectory  
+`inclination` - inclination value of the current trajectory in degrees  
+`Orbital Period` - number of seconds to complete one orbit. If the orbit is hyperbolic, it should contain the UT of when the vessel will exit the current SOI, as a negative value  
+`SMA`  - semi-major axis of the current trajectory  
+`RAAN` - right ascension of ascending node of the current trajectory  
+`Arg` - argument of periapsis of the current trajectory  
+`Mean` - mean anomaly of the current trajectory  
+`Eph` - UT at which the previous Keplerian properties are valid. Not to be confused with the ID, which is the UT of the update
 
 NOTE: fields can be text, but there should be NO commas included in any of these values. Numbers will be formatted via ASP/JS
 
@@ -249,7 +249,7 @@ First record should contain the launch UT and initial values for all fields. DO 
 
 **MaxSolarOutput String:** `ECxPanelNum[:next entry]`
 
-`EC` - the max output around kerbin
+`EC` - the max output around kerbin  
 `PanelNum` - the number of panels that produce this output
 
 **Resources String:** `Name;Desc[|next entry]`
