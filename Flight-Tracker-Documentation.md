@@ -46,7 +46,7 @@ You can also use the menu on the right to jump straight to a planet/moon/system 
 
 # Surface Map
 
-The surface map is only available to planets & moons that have been explored by the KSA, mainly by SCANSat mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from an individual craft page if it is in orbit over the body, or you can access the surface map through the body overview.
+The surface map is only available to planets & moons that have been explored by the KSA, mainly by SCANSat mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from an individual craft page if it is in orbit over the body, or you can access the surface map through the body overview. You can close the map with the X in the upper-right corner.
 
 ## Map Base Layers
 
