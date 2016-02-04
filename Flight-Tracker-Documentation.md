@@ -12,7 +12,7 @@
 ||||--> [Orbiting Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#orbiting-vessels)  
 ||||--> [Ground Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#ground-vessels)
 
-## What is the Flight Tracker?
+# What is the Flight Tracker?
 
 The Flight Tracker gives you the ability to visualize the planets, moons, craft and more that exist in the Kerbal Space Agency universe. Instead of having to be told constantly what is happening, you can come here and see for yourself!
 
