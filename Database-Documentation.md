@@ -173,7 +173,7 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 ## Flight Data Fields
 
 `ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
-`Rendezvous` - the DB name of the craft that you want to render an orbit for at the same time
+`Rendezvous` - the DB name of the craft that you want to render an orbit for at the same time  
 `[Avg Velocity]` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
 `[VelocityPe]` - the speed of the craft at lowest point along current trajectory  
 `[VelocityAp]` - the speed of the craft at highest point along current trajectory  
@@ -182,11 +182,11 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `[Eccentricity]` - eccentricity value of the current trajectory  
 `[inclination]` - inclination value of the current trajectory in degrees  
 `[Orbital Period]` - number of seconds to complete one orbit. If the orbit is hyperbolic, it should contain the UT of when the vessel will exit the current SOI, as a negative value  
-`[SMA]  - semi-major axis of the current trajectory  
+`[SMA]`  - semi-major axis of the current trajectory  
 `[RAAN]` - right ascension of ascending node of the current trajectory  
 `[Arg]` - argument of periapsis of the current trajectory  
 `[Mean]` - mean anomaly of the current trajectory  
-`[Eph]` - UT at which the previous Keplerian properties are valid. Not to be confused with the ID, which is the UT of the update  
+`[Eph]` - UT at which the previous Keplerian properties are valid. Not to be confused with the ID, which is the UT of the update
 
 NOTE: fields can be text, but there should be NO commas included in any of these values. Numbers will be formatted via ASP/JS
 
@@ -244,8 +244,13 @@ First record should contain the launch UT and initial values for all fields. DO 
 `DeltaV` - the total amount of delta-v remaining for the craft, in km/s  
 `TotalMass` - the mass of the entire craft, including resources, in tonnes  
 `ResourceMass` - the mass of all resources aboard the ship that have it, in tonnes  
-`MaxSolarOutput` (panel EC output)x(number of panels):[next entry] - allows for dynamic calculation of maximum solar output. So an entry with two types of solar panels on a craft would look like `4.0x2:2.5x4`  
+`MaxSolarOutput` - allows for dynamic calculation of maximum solar output. Take into consideration fixed panels can't all point towards the sun at the same time  
 `Resources` - string containing information of all the resources aboard the craft at this time
+
+**MaxSolarOutput String:** `ECxPanelNum[:next entry]`
+
+`EC` - the max output around kerbin
+`PanelNum` - the number of panels that produce this output
 
 **Resources String:** `Name;Desc[|next entry]`
 
@@ -270,7 +275,7 @@ First record should contain the launch UT and initial values for all fields. DO 
 `ExecuteUT` - the time in seconds from 0 epoch at which this maneuver node occurs  
 `Prograde` - m/s movement along the prograde vector  
 `Normal` - m/s movement along the normal vector  
-`Radial` - m/s movement along the radial vector
+`Radial` - m/s movement along the radial vector  
 `Total` - total amount of delta-v required for maneuver
 
 # db[Kerbal Name]
