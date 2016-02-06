@@ -131,6 +131,7 @@ Alt - altitude, in meters
 
 [Craft Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-data-fields) contains various general information about the vessel that is always displayed with every update.  
 [Craft Resources recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-resources-fields) contains information on vessel resources, types and weight.  
+[Craft Ports recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-ports-fields) contains information on the status of any docking ports the craft has
 [Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) contains orbital information for when the craft is in space.  
 [Crew Manifest recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-manifest-fields) contains information on any astronauts currently aboard.  
 [Craft Comms recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-comms-fields) contains information on any communications equipment aboard.  
@@ -158,8 +159,7 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
 `[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
 `HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise  
-`Related` - string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle  
-`Ports` - string containing information on the docking ports for the vessel
+`Related` - string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle
 
 **MissionEnd String:** `UT;Date;Text`
 
@@ -177,12 +177,6 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `DB` - the database name of the vessel  
 `Name` - the displayed name of the vessel  
 `Desc` - the relationship between the two craft
-
-**Ports String:** `PortName;DB;CraftName[|next entry]`
-
-`PortName` - the name given to the docking port  
-`DB` - the database name of the craft that is docked to it, otherwise 'null'  
-`CraftName` - the name of the craft (or other station/base module) that is docked here, otherwise 'null'
 
 ## Flight Data Fields
 
@@ -250,6 +244,17 @@ First record should contain the launch UT and initial values for all fields. DO 
 `Name` - the name of the kerbal, like "Jeb" or "Jebediah Kerman" or "Commander Jeb Kerman"  
 `Roster` - the database name of the kerbal's Crew Roster  
 `Boarded` - the date at which the kerbal boarded the vessel in dd-mmm-yyyy
+
+## Craft Ports Fields
+
+`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
+`Ports` - string containing information on the docking ports for the vessel
+
+**Ports String:** `PortName;DB;CraftName[|next entry]`
+
+`PortName` - the name given to the docking port  
+`DB` - the database name of the craft that is docked to it, otherwise 'null'  
+`CraftName` - the name of the craft (or other station/base module) that is docked here, otherwise 'null'
 
 ## Craft Resources Fields
 
