@@ -131,7 +131,7 @@ Alt - altitude, in meters
 
 [Craft Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-data-fields) contains various general information about the vessel that is always displayed with every update.  
 [Craft Resources recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-resources-fields) contains information on vessel resources, types and weight.  
-[Craft Ports recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-ports-fields) contains information on the status of any docking ports the craft has
+[Craft Ports recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-ports-fields) contains information on the status of any docking ports the craft has  
 [Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) contains orbital information for when the craft is in space.  
 [Crew Manifest recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-manifest-fields) contains information on any astronauts currently aboard.  
 [Craft Comms recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-comms-fields) contains information on any communications equipment aboard.  
