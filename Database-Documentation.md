@@ -157,7 +157,7 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `[ImgDataCode]` - HTML that shows an image infographic below the craft information in an area of 760x380. Special formatting is also recognized  
 `[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
 `[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
-`HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise
+`HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise  
 `Related` - string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle  
 `Ports` - string containing information on the docking ports for the vessel
 
