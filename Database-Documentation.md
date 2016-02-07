@@ -33,11 +33,13 @@ Recordsets that are made to display the body only (and give access to a surface 
 
 # dbCatalog
 
-Planets recordset contains all planets in the Kerbol system, each given a name and assigned a unique ID. Can include any additional planets, not just stock. This also contains all details needed for calculating orbital plots.
+[Planets recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#moonplanet-fields) contains all planets in the Kerbol system, each given a name and assigned a unique ID. Can include any additional planets, not just stock. This also contains all details needed for calculating orbital plots.
 
-Moons recordset contains all moons in the Kerbol system, each given a name and assigned a unique ID. Their reference field links them to the planet they orbit. Like planets there can be additional moons besides stock. This also contains all details needed for calculating orbital plots.
+[Moons recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#moonplanet-fields) contains all moons in the Kerbol system, each given a name and assigned a unique ID. Their reference field links them to the planet they orbit. Like planets there can be additional moons besides stock. This also contains all details needed for calculating orbital plots.
 
-Crafts recordset contains data on crafts within certain SOIs.
+[Crafts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crafts-fields) contains data on crafts within certain SOIs.
+
+[Distance recordsets](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#distance-fields) contain pre-calculated values that the Flight Tracker uses to calculate solar output and signal delay. These recordsets come in two forms, one for planet-to-planet distances, which never change, and one for craft-to-planet distances, which change with craft orbital changes. A craft-to-planet database is used for when a craft is in orbit around Kerbol and needs to know the distance to Kerbin for signal delay. So it's always called dst[craft id]toKerbin. A craft in orbit around another body will just approximate with that body's distance from Kerbin or Kerbol and use a recordset named dst[body name]toKerbin/Kerbol.
 
 ## Crafts Fields
 
@@ -65,6 +67,23 @@ Crafts recordset contains data on crafts within certain SOIs.
 `RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
 `AllowPlot` - checked if this body is supported by KSP.Leaflet (everything except Jool, Kerbol and any custom bodies)  
 
+## Distance Fields - dst[craft id]toKerbin
+
+`UT` - the time at which the data in this recordset is valid, in seconds since the start of the game  
+`Data` - a string containing the time and distance from the sun in elapsed time from the start of the orbit
+
+**Data String:** `UT;Distance[|next entry]`
+
+`UT` - the time since the beginning of the orbit that this distance is equal to  
+`Distance` - the distance in km from the craft to Kerbin at this UT
+
+The `Data` string is exported from KSPTOT graphical analysis tool into a .csv file and can then be converted to the proper string format via [this online CSV converter](http://www.convertcsv.com/csv-to-csv.htm).
+
+## Distance Fields - dst[body name]toKerbin/Kerbol
+
+`UT` - the time since the beginning of the orbit that this distance is equal to  
+`Distance` - the distance in km from the craft to Kerbin at this UT
+
 # dbEvents
 
 Launches recordset contains a list of all future launches that will be displayed on the event clock
@@ -72,7 +91,7 @@ Maneuvers recordset contains a list of all future maneuvers that will be display
 
 ## Events Fields
 
-`UT` - the date at which this scheduled event will appear on the clock  
+`UT` - the time at which the data in this recordset should be displayed, in seconds since the start of the game  
 `CraftName` - the name of the craft that will be performing this event  
 `CraftLink` - link to the craft page  
 `EventDate` - date string in VBScript date format (dd-mmm-yyyy hh:mm:ss) for the time of the event (in local time!)
@@ -155,7 +174,7 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `LastUpdate` - the text that will appear for most recent update, given in UTC with format mm/dd/yy @ hh:mm  
 `[MissionReport]` - a string linking to the mission report (will only show if included in record)  
 `[NextEventTitle]` - text that appears with the Scheduled Event list option if a future event is scheduled. Only shown if this record is a current event  
-`[ImgDataCode]` - HTML that shows an image infographic below the craft information in an area of 760x380. Special formatting is also recognized  
+`[ImgDataCode]` - either a formatted string that displays a dynamic map or pre-laid out static imagery, or HTML that displays whatever it is programmed to display
 `[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
 `[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
 `HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise  
@@ -171,6 +190,30 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 
 `URL` - the link to the mission report  
 `Title` - the title of the mission report to display in the link tooltip
+
+**ImgDataCode String - Prelaunch:** `@Lat|Lng|Name`
+
+`Lat` - the latitude of the launch site  
+`Lng` - the longitude of the launch site  
+`Name` - the name of the launch site
+
+**ImgDataCode String - Ascent:** `~MP4|Webm|Ogg`
+
+`MP4` - the size of the MP4 video, in MB  
+`Webm` - the size of the Webm video, in MB  
+`Ogg` - the size of the ogg video, in MB
+
+**ImgDataCode String - Orbital, Dynamic Map:** `!Ecliptic|Polar`
+
+`Ecliptic`- URL to the image of the ecliptic (side) view for the orbit  
+`Polar` - URL to the image of the polar (top-down) view for the orbit
+
+**ImgDataCode String - Orbital, Static Only:** `!Ecliptic|Polar[Top,Left]`
+
+`Ecliptic`- URL to the image of the ecliptic (side) view for the orbit  
+`Polar` - URL to the image of the polar (top-down) view for the orbit  
+`Top` - offset in pixels from the top of the page to show the orbital information box  
+`Left` - offset in pixels from the left of the page to show the orbital information box
 
 **Related String:** `DB;Name;Desc`
 
