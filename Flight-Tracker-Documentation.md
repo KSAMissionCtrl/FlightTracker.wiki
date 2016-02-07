@@ -18,7 +18,7 @@ The Flight Tracker gives you the ability to visualize the planets, moons, craft 
 
 The Flight Tracker works similar to how Kerbal Space Program works. It takes [keplerian orbital elements](https://en.wikipedia.org/wiki/Orbital_elements#Keplerian_elements) for the craft/planet at a given state and calculates the position, altitude and velocity of the spacecraft based on the current time. There are a number of other calculations performed based on the current time and craft position, such as solar energy output and signal delay. There is no server-side KSP game running all the time, you're simply seeing various saved craft states. This image will provide an example of how the Flight Tracker's calculations match up to what is happening at the same time in the game:
 
-![](http://i.imgur.com/fTgODPx.png)](http://i.imgur.com/fTgODPx)
+[![](http://i.imgur.com/fTgODPx.png)](http://i.imgur.com/fTgODPx)
 
 In addition to letting you know where a vessel or planet is, the Flight Tracker also provides additional information to help keep track of missions and generally help you to stay on top of what's going on in the Kerbol System (and beyond?)
 
@@ -39,8 +39,6 @@ To get an idea of what the entire Kerbol system looks like, you can use the [bod
 **Surface Map** - more details in the next section
 
 Other than the surface map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible on all maps to let you know when it was last updated.
-
-[image]
 
 You can also use the menu on the right to jump straight to a planet/moon/system overview if you are viewing another page that doesn't otherwise have a means of getting you there.
 
