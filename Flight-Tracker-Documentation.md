@@ -46,13 +46,13 @@ You can also use the menu on the right to jump straight to a planet/moon/system 
 
 # Surface Map
 
-The surface map is only available to planets & moons that have been explored by the KSA, mainly by SCANSat mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from an individual craft page if it is in orbit over the body, or you can access the surface map through the body overview. You can close the map with the X in the upper-right corner.
+The surface map is only available to planets & moons that have been explored by the KSA, mainly by SCANSat mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from an individual craft page if it is in orbit over the body, or you can access the surface map through the body overview. You can close the map with the X in the upper-right corner. You can jump to any specific point on the map on load by supplying lat/lng coordinates using the `loc` variable. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&loc=-0.1099,-74.6191` will center the map over KSC. By default it is loaded centered on the meridian and equator. Including the `map` option set to `true` will open the map upon page load.
 
 ## Map Base Layers
 
 [image]
 
-Depending on what type of scans have been done of the planet, you will be allowed to select various base layers including Relief (terrain), Slope and Biome. All maps that are available to be viewed will have a Satellite layer as default. You can link to a specific layer by including the `base` option in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&base=biome` will load the map with the Biome layer selected (if it is available). Including the `map` option set to `true` will open the map upon page load.
+Depending on what type of scans have been done of the planet, you will be allowed to select various base layers including Relief (terrain), Slope and Biome. All maps that are available to be viewed will have a Satellite layer as default. You can link to a specific layer by including the `base` option in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&base=biome` will load the map with the Biome layer selected (if it is available).
 
 ## Map Overlays
 
