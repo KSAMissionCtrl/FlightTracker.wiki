@@ -54,45 +54,45 @@ Depending on what type of scans have been done of the planet, you will be allowe
 
 ## Map Overlays
 
-![Overlays](http://i.imgur.com/EfLwKMl.png)
+![Overlays](http://i.imgur.com/QchWINF.png)
 
 Depending on the body, what has been explored and what is in orbit around it, you will have various options below the base layers, any or all of which can be active together to show more information on the map. You can load a map with any number of overlays already selected using the `layers` variable in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&layers=probe,flags,POI` will show the map with the Flags, Points of Interest and a vessel layer already visible (when available to be rendered).
 
 ### Flags
 
-[image]
+![Flags Overlay](http://i.imgur.com/pVz0X5c.png)
 
 Any flags that have been planted on the surface of the body will show up at their locations, and you can click on each of them to learn more about the flag and possibly jump to a mission report or image that provides additional context and information.
 
-[image]
+![KSC Flags](http://i.imgur.com/Rcni8Pq.png)
 
 In the special case of Kerbin, a flag marker will appear at KSC's location. Clicking on it will display an aerial image of KSC showing any flags planted in the immediate vicinity of the space center. Hovering over the flags will bring up additional information and a link to a mission report or image that provides additional context and information.
 
 ### Points of Interest
 
-[image]
+![POI Overlay](http://i.imgur.com/Xa53hiu.png)
 
 Locations on the surface that one might find interesting are marked with these pins. Clicking on them will reveal what makes this location worth mentioning.
 
 ### Anomalies
 
-[image]
+![Anomalies Overlay](http://i.imgur.com/zlsRgDG.png)
 
 Strange signatures picked up by orbiting probes are marked with these pins. Clicking on them will reveal whatever additional information, if any, has been collected about this signature.
 
 ### Labels
 
-[image]
+![Labels Overlay](http://i.imgur.com/ct4UW5B.png)
 
 The names of craters, rivers, lakes, cities, etc will be marked with labels. Hovering over the label marker will show the name of the feature, clicking on it will center and zoom the map all the way in on that location. Got a cool name for something? Send it and lat/lng coordinates to [dkerman@kerbalspace.agency](mailto:dkerman@kerbalspace.agency) for consideration.
 
 ### Orbiting Vessels
 
-[image]
+![Orbiting Vessels Overlay](http://i.imgur.com/FEsbC75.png)
 
 There are 5 types of orbiting vessels that the surface map can show ground plots for: Ship, Probe, Debris, Station and Asteroid. Only the types of vessels in orbit over the body will be available to select for display. When the page initially loads, all vessel plots are computed asynchronously one after another. This allows the rest of the page and browser to function, but means it could take several seconds for all orbits to load. The layers control on the map will say "Loading Vessels..." if more vessel types are waiting to finish loading.
 
-[image]
+![Vessel Selection](http://i.imgur.com/Q3rJChH.png)
 
 Once all vessels of a type are loaded, their ground plots can be displayed. Because this can make the map cluttered, you can either click on the vessel marker or a vessel ground plot and it will show the accompanying information box and highlight the entire orbit to make it easier to see among the rest. The information box will give you an overview of the vessel, its current position, altitude and speed, and a link to its individual craft page.
 
