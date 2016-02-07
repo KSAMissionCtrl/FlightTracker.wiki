@@ -176,7 +176,7 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `LastUpdate` - the text that will appear for most recent update, given in UTC with format mm/dd/yy @ hh:mm  
 `[MissionReport]` - a string linking to the mission report (will only show if included in record)  
 `[NextEventTitle]` - text that appears with the Scheduled Event list option if a future event is scheduled. Only shown if this record is a current event  
-`[ImgDataCode]` - either a formatted string that displays a dynamic map or pre-laid out static imagery, or HTML that displays whatever it is programmed to display
+`[ImgDataCode]` - either a formatted string that displays a dynamic map or pre-laid out static imagery, or HTML that displays whatever it is programmed to display  
 `[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
 `[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
 `HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise  
