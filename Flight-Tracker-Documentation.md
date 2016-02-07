@@ -48,13 +48,13 @@ The surface map is only available to planets & moons that have been explored by 
 
 ## Map Base Layers
 
-[image]
+![Base Layers](http://i.imgur.com/zoIlB01.png)
 
 Depending on what type of scans have been done of the planet, you will be allowed to select various base layers including Relief (terrain), Slope and Biome. All maps that are available to be viewed will have a Satellite layer as default. You can link to a specific layer by including the `base` option in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&base=biome` will load the map with the Biome layer selected (if it is available).
 
 ## Map Overlays
 
-[image]
+![Overlays](http://i.imgur.com/EfLwKMl.png)
 
 Depending on the body, what has been explored and what is in orbit around it, you will have various options below the base layers, any or all of which can be active together to show more information on the map. You can load a map with any number of overlays already selected using the `layers` variable in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&layers=probe,flags,POI` will show the map with the Flags, Points of Interest and a vessel layer already visible (when available to be rendered).
 
