@@ -36,9 +36,9 @@ To get an idea of what the entire Kerbol system looks like, you can use the [bod
 **Planetary Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to view the craft page or surface map. Jump to other bodies in the system at the top
 
 [image]  
-**Surface Map** - more details
+**Surface Map** - more details in the next section
 
-Other than the surface map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible in all maps to let you know when it was last updated.
+Other than the surface map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible on all maps to let you know when it was last updated.
 
 [image]
 
@@ -46,13 +46,13 @@ You can also use the menu on the right to jump straight to a planet/moon/system 
 
 # Surface Map
 
-The surface map is only available to planets & moons that have been explored by the KSA, mainly by SCANSat mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from an individual craft page if it is in orbit over the body, or you can access the surface map through the body overview. You can close the map with the X in the upper-right corner. You can jump to any specific point on the map on load by supplying lat/lng coordinates using the `loc` variable. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&loc=-0.1099,-74.6191` will center the map over KSC. By default it is loaded centered on the meridian and equator. Including the `map` option set to `true` will open the map upon page load.
+The surface map is only available to planets & moons that have been explored by the KSA, mainly by SCANSat mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from an individual craft page if it is in orbit over the body, or you can access the surface map through the body overview. You can close the map with the X in the upper-right corner. You can jump to any specific point on the map on load by supplying lat/lng coordinates using the `loc` variable. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&loc=-0.1099,-74.6191` will center the map over KSC. By default it is loaded centered on the meridian and equator. Including the `map` option set to `true` will open the map upon page load. If this is not included, the `loc` command (and others below) will still happen, but you will just have to open the map yourself to see it.
 
 ## Map Base Layers
 
 [image]
 
-Depending on what type of scans have been done of the planet, you will be allowed to select various base layers including Relief (terrain), Slope and Biome. All maps that are available to be viewed will have a Satellite layer as default. You can link to a specific layer by including the `base` option in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&base=biome` will load the map with the Biome layer selected (if it is available).
+Depending on what type of scans have been done of the planet, you will be allowed to select various base layers including Relief (terrain), Slope and Biome. All maps that are available to be viewed will have a Satellite layer as default. You can link to a specific layer by including the `base` option in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&base=biome` will load the map with the Biome layer selected (if it is available).
 
 ## Map Overlays
 
@@ -86,7 +86,7 @@ Strange signatures picked up by orbiting probes are marked with these pins. Clic
 
 [image]
 
-The names of craters, rivers, lakes, cities, etc will be marked with labels. Hovering over the label marker will show the name of the feature, clicking on it will center and zoom the map all the way in on that location. Got a cool name for something? Send it and lat/lon coordinates to [dkerman@kerbalspace.agency](mailto:dkerman@kerbalspace.agency) for consideration.
+The names of craters, rivers, lakes, cities, etc will be marked with labels. Hovering over the label marker will show the name of the feature, clicking on it will center and zoom the map all the way in on that location. Got a cool name for something? Send it and lat/lng coordinates to [dkerman@kerbalspace.agency](mailto:dkerman@kerbalspace.agency) for consideration.
 
 ### Orbiting Vessels
 
