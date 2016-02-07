@@ -18,7 +18,7 @@ The Flight Tracker gives you the ability to visualize the planets, moons, craft 
 
 The Flight Tracker works similar to how Kerbal Space Program works. It takes [keplerian orbital elements](https://en.wikipedia.org/wiki/Orbital_elements#Keplerian_elements) for the craft/planet at a given state and calculates the position, altitude and velocity of the spacecraft based on the current time. There are a number of other calculations performed based on the current time and craft position, such as solar energy output and signal delay. There is no server-side KSP game running all the time, you're simply seeing various saved craft states. This image will provide an example of how the Flight Tracker's calculations match up to what is happening at the same time in the game:
 
-[![](http://i.imgur.com/fTgODPxl.png)](http://i.imgur.com/fTgODPx)
+![](http://i.imgur.com/fTgODPx.png)](http://i.imgur.com/fTgODPx)
 
 In addition to letting you know where a vessel or planet is, the Flight Tracker also provides additional information to help keep track of missions and generally help you to stay on top of what's going on in the Kerbol System (and beyond?)
 
@@ -26,16 +26,16 @@ In addition to letting you know where a vessel or planet is, the Flight Tracker 
 
 To get an idea of what the entire Kerbol system looks like, you can use the [body overview page](http://www.kerbalspace.agency/Tracker), which is also the default view of the Flight Tracker. From here, you can set out and explore all the planets and moons in the system by hovering your mouse cursor over the circles that represent them on the map. The circles will be various sizes depending on the scale of the map being shown. If you are able to move in for a closer look at a body, the mouse cursor will turn into a pointer hand. If there are any spacecraft visible in the current view, their circles and orbits will match the key visible on the map. You can also hover over their circles to get an overview of the vessel and click them to proceed to their individual craft page.
 
-[image]  
+![Kerbol System](http://i.imgur.com/D8i8vIs.png)  
 **System-Wide Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the system/planet/moon
 
-[image]  
+![Kerbin System](http://i.imgur.com/JcH52gK.png)  
 **Planetary System Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the planet/moon
 
-[image]  
+![Kerbin Overview](http://i.imgur.com/iV2NGrR.png)  
 **Planetary Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to view the craft page or surface map. Jump to other bodies in the system at the top
 
-[image]  
+![Kerbin Surface Map](http://i.imgur.com/v9NaVRn.png)
 **Surface Map** - more details in the next section
 
 Other than the surface map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible on all maps to let you know when it was last updated.
