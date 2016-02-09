@@ -11,14 +11,18 @@
 ||||--> [Anomalies](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#anomalies)  
 ||||--> [Labels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#labels)  
 ||||--> [Orbiting Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#orbiting-vessels)  
-||||--> [Ground Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#ground-vessels)
+||||--> [Ground Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#ground-vessels)  
 Vessel Details  
-|--> Vessel Infobox
-|--> Vessel Data
-|--> Vessel Content  
-|--> Vessel States  
+|--> General Features  
+||||--> Infobox  
+||||--> Data Display  
+||||--> Content Area  
+||||--> Event Calendar  
+||||--> Menu & Filters  
+||||--> Mission Stream  
+|--> State-Specific Features  
 ||||--> Prelaunch  
-||||--> Launch ascent  
+||||--> Launch/Ascent  
 ||||--> Orbital  
 ||||--> Propulsive  
 ||||--> Landed  
