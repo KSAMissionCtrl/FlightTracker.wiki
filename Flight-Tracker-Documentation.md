@@ -1,7 +1,7 @@
 # Table of Contents
 
 [What is the Flight Tracker?](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#what-is-the-flight-tracker)  
-|--> Cookie Use Policy  
+|--> [Cookie Use Policy](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#cookie-use-policy)  
 [Body Overviews](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews)  
 [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map)  
 |--> [Map Base Layers](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#map-base-layers)  
@@ -13,16 +13,17 @@
 ||||--> [Orbiting Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#orbiting-vessels)  
 ||||--> [Ground Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#ground-vessels)  
 Vessel Details  
-|--> Mission States  
-|--> General Features  
-||||--> Infobox  
-||||--> Data Display  
-||||--> Content Area  
-||||--> Menu & Filters  
-||||--> Event Calendar  
-||||--> Mission Stream  
-||||--> Popout Window  
-|--> State-Specific Features  
+|--> [Mission States](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#mission-states)  
+|--> [General Features](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#general-features)  
+||||--> [Infobox](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#infobox)  
+||||--> [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display)  
+||||--> [Content Area](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#content-area)  
+||||--> [Menu & Filters](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#menu--filters)  
+||||--> [Event Calendar](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#event-calendar)  
+||||--> [Twitter Stream](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#twitter-stream)  
+||||--> [Popout Window](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#popout-window)  
+||||--> [Archive Data](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#archive-data)  
+|--> [State-Specific Features](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#statevessel-specific-features)  
 ||||--> Prelaunch  
 ||||--> Launch/Ascent  
 ||||--> Orbital  
@@ -31,7 +32,7 @@ Vessel Details
 
 # What is the Flight Tracker?
 
-The Flight Tracker gives you the ability to visualize the planets, moons, vessels and more that exist in the Kerbal Space Agency universe. Instead of having to be told constantly what is happening, you can come here and see for yourself!
+The Flight Tracker gives you the ability to visualize the planets, moons, vessels and more that exist in the [Kerbal Space Agency](http://www.kerbalspace.agency/) universe. Instead of having to be told constantly what is happening, you can come here and see for yourself!
 
 The Flight Tracker works similar to how Kerbal Space Program works. It takes [keplerian orbital elements](https://en.wikipedia.org/wiki/Orbital_elements#Keplerian_elements) for the vessel/planet at a given state and calculates the position, altitude and velocity of the spacecraft based on the current time. There are a number of other calculations performed based on the current time and vessel position, such as solar energy output and signal delay. There is no server-side KSP game running all the time, you're simply seeing various saved vessel states. This image will provide an example of how the Flight Tracker's calculations match up to what is happening at the same time in the game:
 
@@ -45,42 +46,50 @@ The Flight Tracker uses cookies stored on your computer via the web browser to e
 
 # Body Overviews
 
-To get an idea of what the entire Kerbol system looks like, you can use the [body overview page](http://www.kerbalspace.agency/Tracker), which is also the default view of the Flight Tracker. From here, you can set out and explore all the planets and moons in the system by hovering your mouse cursor over the circles that represent them on the map. The circles will be various sizes depending on the scale of the map being shown. If you are able to move in for a closer look at a body, the mouse cursor will turn into a pointer hand. If there are any spacecraft visible in the current view, their circles and orbits will match the key visible on the map. You can also hover over their circles to get an overview of the vessel and click them to proceed to their vessel details.
+To get an idea of what the orbits and positions of bodies in the Kerbol system look like, you can use the [body overview page](http://www.kerbalspace.agency/Tracker), which is also the default view of the Flight Tracker. From here, you can set out and explore all the planets and moons in the system by hovering your mouse cursor over the circles that represent them on the map. The circles will be various sizes depending on the scale of the map being shown. If you are able to move in for a closer look at a body, the mouse cursor will turn into a pointer hand. If there are any vessels visible in the current view, their circles and orbits will match the key visible on the map. You can also hover over their circles to get an overview of the vessel and click them to proceed to their [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
 
 ![Kerbol System](http://i.imgur.com/D8i8vIs.png)  
-**System-Wide Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the system/planet/moon
+**System-Wide Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the system/planet/moon/vessel
 
 ![Kerbin System](http://i.imgur.com/JcH52gK.png)  
-**Planetary System Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the planet/moon
+**Planetary System Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the planet/moon/vessel
 
 ![Kerbin Overview](http://i.imgur.com/iV2NGrR.png)  
 **Planetary Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to view the vessel details or surface map. Jump to other bodies in the system at the top
 
 ![Kerbin Surface Map](http://i.imgur.com/v9NaVRn.png)
-**Surface Map** - more details in the next section
+**Surface Map** - more details in the [next section](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map)
 
 ![Tooltips](http://i.imgur.com/EWfOifG.png)  
 **Tooltips** - data on planetary bodies and orbiting vessels are displayed when you hover over their circles
 
 Other than the surface map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible on all maps to let you know when it was last updated.
 
+For the Kerbol System and Inner System views, you will find arrows at the bottom-left of the map, which will let you page forward and back to see the motions of the bodies and crafts over time.
+
 You can also use the menu on the right to jump straight to a planet/moon/system overview if you are viewing another page that doesn't otherwise have a means of getting you there.
 
 # Surface Map
 
-The surface map is only available to planets & moons that have been explored by the KSA, mainly by SCANSat mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from a vessel details page if it is in orbit over the body, or you can access the surface map through the body overview. You can close the map with the X in the upper-right corner. You can jump to any specific point on the map on load by supplying lat/lng coordinates using the `loc` variable. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&loc=-0.1099,-74.6191` will center the map over KSC. By default it is loaded centered on the meridian and equator. Including the `map` option set to `true` will open the map upon page load. If this is not included, the `loc` command (and others below) will still happen, but you will just have to open the map yourself to see it.
+The surface map is only available to planets & moons that have been explored by the KSA, mainly by [SCANSat](http://forum.kerbalspaceprogram.com/threads/80369-0-23-5-SCANsat-v6-0-Real-Scanning-Real-Science-at-Warp-Speed%21-May-17) mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from a vessel details page if it is in orbit over the body, or you can access the surface map through the body overview. You can close the map with the X in the upper-right corner. 
+
+You can jump to any specific point on the map on load by supplying lat/lng coordinates using the `loc` variable. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&loc=-0.1099,-74.6191` will center the map over KSC. By default it is loaded centered on the meridian and equator. Including the `map` option set to `true` will open the map upon page load. If this is not included, the `loc` command (and others below) will still happen, but you will just have to open the map yourself to see it.
 
 ## Map Base Layers
 
 ![Base Layers](http://i.imgur.com/zoIlB01.png)
 
-Depending on what type of scans have been done of the planet, you will be allowed to select various base layers including Relief (terrain), Slope and Biome from the layers control in the upper-right corner of the map. All maps that are available to be viewed will have a Satellite layer as default. You can link to a specific layer by including the `base` option in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&base=biome` will load the map with the Biome layer selected (if it is available).
+Depending on what type of scans have been done of the planet, you will be allowed to select various base layers including Relief (terrain), Slope and Biome from the layers control in the upper-right corner of the map. All maps that are available to be viewed will have a Satellite layer as default. 
+
+You can link to a specific layer by including the `base` option in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&base=biome` will load the map with the Biome layer selected (if it is available).
 
 ## Map Overlays
 
 ![Overlays](http://i.imgur.com/QchWINF.png)
 
-Depending on the body, what has been explored and what is in orbit around it, you will have various options below the base layers, any or all of which can be active together to show more information on the map. You can load a map with any number of overlays already selected using the `layers` variable in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&layers=probe,flags,POI` will show the map with the Flags, Points of Interest and a vessel layer already visible (when available to be rendered).
+Depending on the body, what has been explored and what is in orbit around it, you will have various options below the base layers, any or all of which can be active together to show more information on the map. 
+
+You can load a map with any number of overlays already selected using the `layers` variable in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&layers=probe,flags,POI` will show the map with the Flags, Points of Interest and a vessel layer already visible (when available to be rendered).
 
 ### Flags
 
@@ -118,7 +127,7 @@ There are 5 types of orbiting vessels that the surface map can show ground plots
 
 ![Vessel Selection](http://i.imgur.com/Q3rJChH.png)
 
-Once all vessels of a type are loaded, their ground plots can be displayed. Because this can make the map cluttered, you can either click on the vessel marker or a vessel ground plot and it will show the accompanying information box and highlight the entire orbit to make it easier to see among the rest. The information box will give you an overview of the vessel, its current position, altitude and speed, and a link to its vessel details.
+Once all vessels of a type are loaded, their ground plots can be displayed. Because this can make the map cluttered, you can either click on the vessel marker or a vessel ground plot and it will show the accompanying information box and highlight the entire orbit to make it easier to see among the rest. The information box will give you an overview of the vessel, its current position, altitude and speed, and a link to its [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
 
 If you leave the surface map open and a vessel runs to the end of its orbit, another orbit will be calculated without refreshing the entire page.
 
@@ -126,7 +135,7 @@ If you leave the surface map open and a vessel runs to the end of its orbit, ano
 
 [image of ground markers]
 
-There are 3 types of ground vessels that the surface map can show locations for: Rover, Base and Lander. Only the types of vessels landed on the surface of the body will be available to select for display. Each will be shown with a marker icon, clicking on them will bring up an information box that will give you an overview of the vessel and a link to its vessel details.
+There are 3 types of ground vessels that the surface map can show locations for: Rover, Base and Lander. Only the types of vessels landed on the surface of the body will be available to select for display. Each will be shown with a marker icon, clicking on them will bring up an information box that will give you an overview of the vessel and a link to its [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
 
 # Vessel Details
 
@@ -134,7 +143,7 @@ Each vessel has its own page that contains everything you would need to know abo
 
 ## Mission States
 
-The most important thing to understand about the Flight Tracker, and partially explained in the introduction section at the beginning of this article, are mission states. Each vessel's history is comprised of various states, which represent the vessel and all its properties at a specific point in time. From that information, the Flight Tracker derives the data to show you what the craft is doing _now_ as opposed to just when that state occurred. A typical state transition for an orbital vessel would be prelaunch -> launch/ascent -> orbit, and each state would contain a change in its data, large or small. From that point, depending on the mission, state updates could be frequent or infrequent. 
+The most important thing to understand about the Flight Tracker, and partially explained in the [introduction section](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#what-is-the-flight-tracker) at the beginning of this article, are mission states. Each vessel's history is comprised of various states, which represent a change to the vessel's properties at a specific point in time. From that information, the Flight Tracker derives the data to show you what the craft is doing _now_ as opposed to just when that state occurred. A typical state transition example for an orbital vessel would be prelaunch -> launch/ascent -> orbit. From that point, depending on the mission, state updates could be frequent or infrequent. 
 
 [img of state dropdowns]
 
@@ -150,7 +159,7 @@ The vessel details page is broken up into several distinct areas that retain the
 
 [craft infobox w/ Sketcfab link]
 
-This area is used to give a visual look at the vessel as well as details about its mission and history. The visual look can come in the form of an image, a 3D model or a video. We'll discuss the video in the launch/ascent state specifics, but in all other cases this area will contain a static 2D image and possibly a 3D Sketchfab model view as well.
+This area is used to give a visual look at the vessel as well as details about its mission and history. The visual look can come in the form of an image, a 3D model or a video. We'll discuss the video in the [Launch/Ascent State](todo) specifics, but in all other cases this area will contain a static 2D image and possibly a 3D [Sketchfab](https://sketchfab.com/KSA_MissionCtrl) model view as well.
 
 [imgs of 2D static surface and orbit & info text]
 
@@ -174,13 +183,13 @@ To also save space, a lot of data is placed in tooltips. All images in the Data 
 
 [state boxes w/future event]
 
-The Data Display (with the one exception covered below) always contains the state transition lists that you can use to jump from state to state in the vessel's history. If you are at the current state, then the Next list will be disabled, except if there is an event that has been scheduled for the future. In this case it will contain a single entry you can hover over with your mouse cursor to see a tooltip containing additional information. If there is a mission report available for the current state, you will see a link to it between the state transition lists, otherwise you will be directed to the twitter account for any latest updates (although it is better to just reference the [Tweet Stream](todo) to the right).
+The Data Display (with the one exception during the [Launch/Ascent State](todo) state) always contains the state transition lists that you can use to jump from state to state in the vessel's history. If you are at the current state, the Next list will be disabled, except if there is an event that has been scheduled for the future. In this case it will contain a single entry you can hover over with your mouse cursor to see a tooltip containing additional information (mobile users can select it to see the details). If there is a mission report available for the currently-selected state, you will see a link to it between the state transition lists, otherwise you will be directed to the twitter account for any latest updates (although it is better to just reference the [Twitter Stream](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#twitter-stream) to the right).
 
 ### Content Area
 
 [img of various display examples]
 
-The area below both the Infobox and Data Display is reserved to show more visual details about the current state of the vessel. This can come in many forms depending on the state of the vessel. Common examples are shown above, including a dynamic surface map with markers, orbital plots, a static orbit display, and blueprint images. There are no general features of the Content Area to discuss here, as whatever it shows defines its use, but will be covered in the specific sections below.
+The area below both the Infobox and Data Display is reserved to show more visual details about the vessel. This can come in many forms depending on the state of the vessel. Common examples are shown above, including a dynamic surface map with markers, orbital plots, a static orbit display, and blueprint images. There are no general features of the Content Area to discuss here, as whatever it shows defines its use, but it will be covered more in the [State/Vessel-Specific](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#statevessel-specific-features) sections below.
 
 ### Menu & Filters
 
@@ -208,9 +217,9 @@ If you have cookies enabled you can see what vessels have had states updated or 
 
 The Event Calendar shows you the current local time at KSC, the current UTC offset and any planned launches or maneuvers. On various devices the displayed time can vary by a few seconds, no more. For more on how time affects operations for the KSA and why you're seeing an Earth clock, see our [About page](http://www.kerbalspace.agency/?page_id=697).
 
-Future events will show up with details on the event including exact local time and a countdown timer with a link to the vessel being affected by the event. Hovering your mouse cursor over the link will display a tooltip containing a brief description about the event.
+Future events will show up with details on the event including exact local time and a countdown timer with a link to the vessel attached to the event. Hovering your mouse cursor over the link will display a tooltip containing a brief description about the event.
 
-Below each active event is a checkbox you can check to tell the site you would like to be reminded of the event 5 minutes prior to its scheduled time. At that time the page will pop up an alert window giving you the option to jump straight to the vessel's detail page. This alert will steal focus off your current browser tab or cause the Flight Tracker tab to blink in order to grab your attention. Once the event is closer than 5 minutes this option will disappear.
+Below each active event is a checkbox you can check to tell the site you would like to be reminded of the event 5 minutes prior to its scheduled time. At that time the page will pop up an alert window giving you the option to jump straight to the vessel's detail page. This alert will steal focus off your current browser tab or cause the Flight Tracker tab to blink in order to grab your attention (browser-dependent). Once the event is closer than 5 minutes this option will disappear.
 
 **Note:** reminders will not work if the Flight Tracker is not loaded in a tab/window when the reminder is supposed to fire. In the future we may enable support for [push notifications](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) that would remove this limitation.
 
@@ -222,7 +231,7 @@ Below each active event is a checkbox you can check to tell the site you would l
 
 Below the Event Calendar is a twitter widget that will, depending on the situation, contain a live feed from the [@KSA_MissionCtrl](https://twitter.com/KSA_MissionCtrl) account or a timeline of tweets specific to the vessel and its mission. You can use this widget to browse the timeline, add us to your follow list and tweet directly to our twitter account if you also have an account.
 
-**Note:** The live feed version only updates every 30s or so with new tweets (this is not under our control), so during a launch/ascent you may not receive updates that are always sync with the telemetry data being shown.
+**Note:** The live feed version only updates every 30s or so with new tweets (this is not under our control), so during a [Launch/Ascent state](todo) you may not receive updates that are always sync with the telemetry data being shown.
 
 ### Popout Window
 
@@ -231,6 +240,14 @@ Below the Event Calendar is a twitter widget that will, depending on the situati
 In the footer links below the Content Area you have the option to open the current vessel in a separate window sized to fit the content of the vessel details page. This can be useful if you want to monitor more than one vessel at a time or just want to move it off to a separate monitor. You may be asked to allow your browser to enable the website to create new windows and maybe have to click the link a second time.
 
 **Note:** to prevent the popup from getting hidden beneath other windows and forgotten, clicking on an external link will close the window.
+
+### Archive Data
+
+[img of tag and results]
+
+A tag icon next to the name of the vessel will open up addition tabs that will pull up images of the vessel that have been posted to our [flickr](https://www.flickr.com/photos/kerbal_space_agency/albums) account as well as any entries related to the vessel that have been posted on [our website](http://www.kerbalspace.agency/). This is a very useful means of quickly learning more about the vessel and its mission history.
+
+This tag icon will also appear beside the names of bodies in the [Body Overviews](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews) page and perform the same function.
 
 ## State/Vessel-Specific Features
 
