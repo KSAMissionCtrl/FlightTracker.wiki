@@ -12,7 +12,7 @@
 ||||--> [Labels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#labels)  
 ||||--> [Orbiting Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#orbiting-vessels)  
 ||||--> [Ground Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#ground-vessels)  
-Vessel Details  
+[Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details)  
 |--> [Mission States](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#mission-states)  
 |--> [General Features](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#general-features)  
 ||||--> [Infobox](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#infobox)  
