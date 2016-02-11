@@ -37,7 +37,9 @@ Recordsets that are made to display the body only (and give access to a surface 
 
 [Moons recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#moonplanet-fields) contains all moons in the Kerbol system, each given a name and assigned a unique ID. Their reference field links them to the planet they orbit. Like planets there can be additional moons besides stock. This also contains all details needed for calculating orbital plots.
 
-[Crafts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#distance-fields---dstcraft-idtokerbin) contains data on crafts within certain SOIs.
+[Crafts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-fields) contains data on crafts within certain SOIs.
+
+[crew recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-fields) contains data on all the kerbals employed by the KSA.
 
 [Distance recordsets](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#distance-fields) contain pre-calculated values that the Flight Tracker uses to calculate solar output and signal delay. These recordsets come in two forms, one for planet-to-planet distances, which never change, and one for craft-to-planet distances, which change with craft orbital changes. A craft-to-planet database is used for when a craft is in orbit around Kerbol and needs to know the distance to Kerbin for signal delay. So it's always called dst[craft id]toKerbin. A craft in orbit around another body will just approximate with that body's distance from Kerbin or Kerbol and use a recordset named dst[body name]toKerbin/Kerbol.
 
