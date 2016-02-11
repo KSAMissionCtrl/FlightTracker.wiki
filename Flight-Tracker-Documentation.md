@@ -1,7 +1,7 @@
 # Table of Contents
 
 [What is the Flight Tracker?](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#what-is-the-flight-tracker)  
-|--> Cookies  
+|--> Cookie Use Policy  
 [Body Overviews](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews)  
 [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map)  
 |--> [Map Base Layers](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#map-base-layers)  
@@ -13,13 +13,15 @@
 ||||--> [Orbiting Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#orbiting-vessels)  
 ||||--> [Ground Vessels](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#ground-vessels)  
 Vessel Details  
+|--> Mission States  
 |--> General Features  
 ||||--> Infobox  
 ||||--> Data Display  
 ||||--> Content Area  
-||||--> Event Calendar  
 ||||--> Menu & Filters  
+||||--> Event Calendar  
 ||||--> Mission Stream  
+||||--> Popout Window  
 |--> State-Specific Features  
 ||||--> Prelaunch  
 ||||--> Launch/Ascent  
@@ -36,6 +38,10 @@ The Flight Tracker works similar to how Kerbal Space Program works. It takes [ke
 [![](http://i.imgur.com/fTgODPx.png)](http://i.imgur.com/fTgODPx)
 
 In addition to letting you know where a vessel or planet is, the Flight Tracker also provides additional information to help keep track of missions and generally help you to stay on top of what's going on in the Kerbol System (and beyond?)
+
+## Cookie Use Policy
+
+The Flight Tracker uses cookies stored on your computer via the web browser to enable certain features of the website (declared in the sections below where used). It does not store tracking information nor use any third party cookies for analytics or other data gathering. The Flight Tracker's core functionality will not be affected should cookies be disabled, at the expense of certain usability features.
 
 # Body Overviews
 
@@ -118,6 +124,90 @@ If you leave the surface map open and a vessel runs to the end of its orbit, ano
 
 ### Ground Vessels
 
-[image]
+[image of ground markers]
 
 There are 3 types of ground vessels that the surface map can show locations for: Rover, Base and Lander. Only the types of vessels landed on the surface of the body will be available to select for display. Each will be shown with a marker icon, clicking on them will bring up an information box that will give you an overview of the vessel and a link to its vessel details.
+
+# Vessel Details
+
+Each vessel has its own page that contains everything you would need to know about it. This page represents the core of the Flight Tracker and is very extensive in what it can display based on the type of vessel and the current state of the vessel being viewed. Still, it sticks to a standard format for displaying vessel details and we'll familiarize ourselves with the general functionality before delving into the specifics of certain vessel types and states.
+
+## Mission States
+
+The most important thing to understand about the Flight Tracker, and partially explained in the introduction section at the beginning of this article, are mission states. Each vessel's history is comprised of various states, which represent the vessel and all its properties at a specific point in time. From that information, the Flight Tracker derives the data to show you what the craft is doing _now_ as opposed to just when that state occurred. A typical state transition for an orbital vessel would be prelaunch -> launch/ascent -> orbit, and each state would contain a change in its data, large or small. From that point, depending on the mission, state updates could be frequent or infrequent. 
+
+[img of state dropdowns]
+
+The Flight Tracker gives you the ability to not only see the current state of the vessel, but page back through all previous states and essentially re-live the entire mission to date. Jumping backwards and forwards in time has various effects on the display of the page, all of which will be covered in the various sections following this one. 
+
+## General Features
+
+[image highlighting page sections]
+
+The vessel details page is broken up into several distinct areas that retain their general use across all situations. We'll cover them individually in the following sections.
+
+### Infobox
+
+[craft infobox w/ Sketcfab link]
+
+This area is used to give a visual look at the vessel as well as details about its mission and history. The visual look can come in the form of an image, a 3D model or a video. We'll discuss the video in the launch/ascent state specifics, but in all other cases this area will contain a static 2D image and possibly a 3D Sketchfab model view as well.
+
+[imgs of 2D static surface and orbit & info text]
+
+The 2D static image will always show two things: the body this vessel is located on or in orbit around, and what the vessel currently looks like. At the bottom will be a description of the current state the vessel is in - if you click this title a text caption will scroll up to cover the image and provide additional details about the current state, perhaps with a link to even more information. It will drop back down when you move your cursor off the image.
+
+[imgs of sketchfab icon and 3D model view]
+
+When available, you will see a Sketchfab icon in the upper-left corner of the vessel image. It will go away if you scroll up the vessel state extended description, but come back once the text is hidden again. Clicking on this icon will hide the 2D image and show you a 3D model view of the vessel that you can rotate/pan/zoom with your mouse, as well as click to see descriptions for certain parts of the vessel. Closing the 3D view will bring back the 2D image.
+
+### Data Display
+
+[img of data display]
+
+Specifics about the vessel that are important to see at a glance are all listed together here. The contents of this area depend greatly on the type of vessel and its current state. You will also see data vary for vessels of the same type - a ship that has docking ports will show them in this area, while a ship that doesn't won't have an entry for them to say "none", it just won't exist. 
+
+Because space is an issue given the amount of data to be shown, vessels with more than 5 resources aboard will sport scroll arrows to let you see them all on a single line. Other icon fields like crew listings will wrap to another line if needed, because scrolling through the exact same or similar icon does not work well. These fields also have a small chance of growing that large.
+
+[img of tooltip]
+
+To also save space, a lot of data is placed in tooltips. All images in the Data Display contain tooltips with additional information that will appear when your mouse cursor is hovered over them. Additionally, any text with a dotted underline also contains additional tooltip data related to the field they represent. Some of these tooltips also update their contents in real-time.
+
+### Content Area
+
+[img of various display examples]
+
+The area below both the Infobox and Data Display is reserved to show more visual details about the current state of the vessel. This can come in many forms depending on the state of the vessel. Common examples are shown above, including a dynamic surface map with markers, orbital plots, a static orbit display, and blueprint images. There are no general features of the Content Area to discuss here, as whatever it shows defines its use, but will be covered in the specific sections below.
+
+### Menu & Filters
+
+[img of menu active/inactive]
+
+The right-side of the screen contains the Menu, which will show you all the vessels that have ever been in operation. The Menu has two main states, the default of which shows all active vessels - which refers to any vessels that are currently undergoing missions or being tracked in orbit (debris) - and are grouped by the body that they are currently orbiting or landed on. Clicking on the filter to show inactive vessels will update the Menu to show any vessels that have been destroyed or have completed their missions (no more state updates) and group them by vessel type.
+
+Hovering your mouse cursor over a vessel will show a tooltip containing a brief description of that vessel's mission, while clicking on a vessel will bring you straight to its details page. When viewing the active vessel Menu, clicking on a body like Mun or Moho will take you directly to its [Body Overview](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews). In the case of a body like Kerbin or Duna that contains moons, you will be taken to its System Overview.
+
+When viewing the active vessels Menu, in addition to the link for inactive craft you will see several additional filters. By default they are all checked, and unchecking them will hide that specific type of vessel from the menu. The filters are not dependent on current active vessels and it is possible to hide all vessels while still having some filters enabled, which will cause the Menu to inform you it can no longer find any craft to display.
+
+**Cookie Feature:** if you have cookies enabled the Flight Tracker will save your filter selections from session to session (leaving the site and returning). If not, URL variables will be used to save your filter selections from page to page, but leaving the site and returning will reset them to default.
+
+At the bottom of the Menu tree there will always be a direct link to the [Crew Roster](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentationhttps://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation).
+
+**Notifications (Cookies Only)**
+
+[img of notifications]
+
+If you have cookies enabled you can see what vessels have had states updated or have been added since your last visit to the Flight Tracker. Notifications are not pushed, so you will have to refresh or visit a new page in the Flight Tracker for any new notifications to show up. Visiting that vessel's details page will remove the notification. In the future we may also add support for [push notifications](https://developer.mozilla.org/en-US/docs/Web/API/Push_API).
+
+### Event Calendar
+
+[img of event calendar with and w/o events]
+
+The Event Calendar shows you the current local time at KSC, the current UTC offset and any planned launches or maneuvers. On various devices the displayed time can vary by a few seconds, no more. For more on how time affects operations for the KSA and why you're seeing an Earth clock, see our [About page](http://www.kerbalspace.agency/?page_id=697).
+
+Future events will show up with details on the event including exact local time and a countdown timer with a link to the vessel being affected by the event. Hovering your mouse cursor over the link will display a tooltip containing a brief description about the event.
+
+Below each active event is a checkbox you can check to tell the site you would like to be reminded of the event 5 minutes prior to its scheduled time. At that time the page will pop up an alert window giving you the option to jump straight to the vessel's detail page. This alert will steal focus off your current browser tab or cause the Flight Tracker tab to blink in order to grab your attention. Once the event is closer than 5 minutes this option will disappear.
+
+**Note:** reminders will not work if the Flight Tracker is not loaded in a tab/window when the reminder is supposed to fire. In the future we may enable support for [push notifications](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) that would remove this limitation.
+
+**Cookie Feature:** if you have cookies enabled the Flight Tracker will save your reminder selections from session to session (leaving the site and returning). If not, URL variables will be used to save your reminder selections from page to page, but leaving the site and returning will reset them to off.
