@@ -172,6 +172,10 @@ Because space is an issue given the amount of data to be shown, vessels with mor
 
 To also save space, a lot of data is placed in tooltips. All images in the Data Display contain tooltips with additional information that will appear when your mouse cursor is hovered over them. Additionally, any text with a dotted underline also contains additional tooltip data related to the field they represent. Some of these tooltips also update their contents in real-time.
 
+[state boxes w/future event]
+
+The Data Display (with the one exception covered below) always contains the state transition lists that you can use to jump from state to state in the vessel's history. If you are at the current state, then the Next list will be disabled, except if there is an event that has been scheduled for the future. In this case it will contain a single entry you can hover over with your mouse cursor to see a tooltip containing additional information. If there is a mission report available for the current state, you will see a link to it between the state transition lists, otherwise you will be directed to the twitter account for any latest updates (although it is better to just reference the [Tweet Stream](todo) to the right).
+
 ### Content Area
 
 [img of various display examples]
@@ -184,7 +188,7 @@ The area below both the Infobox and Data Display is reserved to show more visual
 
 The right-side of the screen contains the Menu, which will show you all the vessels that have ever been in operation. The Menu has two main states, the default of which shows all active vessels - which refers to any vessels that are currently undergoing missions or being tracked in orbit (debris) - and are grouped by the body that they are currently orbiting or landed on. Clicking on the filter to show inactive vessels will update the Menu to show any vessels that have been destroyed or have completed their missions (no more state updates) and group them by vessel type.
 
-Hovering your mouse cursor over a vessel will show a tooltip containing a brief description of that vessel's mission, while clicking on a vessel will bring you straight to its details page. When viewing the active vessel Menu, clicking on a body like Mun or Moho will take you directly to its [Body Overview](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews). In the case of a body like Kerbin or Duna that contains moons, you will be taken to its System Overview.
+Hovering your mouse cursor over a vessel will show a tooltip containing a brief description of that vessel's mission, while clicking on a vessel will bring you straight to its details page. When viewing the active vessel Menu, clicking on a body like Mun or Moho will take you directly to its Planetary Overview. In the case of a body like Kerbin or Duna that contains moons, you will be taken to its System Overview. (See the [Body Overviews](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews) section for more)
 
 When viewing the active vessels Menu, in addition to the link for inactive craft you will see several additional filters. By default they are all checked, and unchecking them will hide that specific type of vessel from the menu. The filters are not dependent on current active vessels and it is possible to hide all vessels while still having some filters enabled, which will cause the Menu to inform you it can no longer find any craft to display.
 
@@ -211,3 +215,23 @@ Below each active event is a checkbox you can check to tell the site you would l
 **Note:** reminders will not work if the Flight Tracker is not loaded in a tab/window when the reminder is supposed to fire. In the future we may enable support for [push notifications](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) that would remove this limitation.
 
 **Cookie Feature:** if you have cookies enabled the Flight Tracker will save your reminder selections from session to session (leaving the site and returning). If not, URL variables will be used to save your reminder selections from page to page, but leaving the site and returning will reset them to off.
+
+### Twitter Stream
+
+[img of widget, both stream types]
+
+Below the Event Calendar is a twitter widget that will, depending on the situation, contain a live feed from the [@KSA_MissionCtrl](https://twitter.com/KSA_MissionCtrl) account or a timeline of tweets specific to the vessel and its mission. You can use this widget to browse the timeline, add us to your follow list and tweet directly to our twitter account if you also have an account.
+
+**Note:** The live feed version only updates every 30s or so with new tweets (this is not under our control), so during a launch/ascent you may not receive updates that are always sync with the telemetry data being shown.
+
+### Popout Window
+
+[popout img]
+
+In the footer links below the Content Area you have the option to open the current vessel in a separate window sized to fit the content of the vessel details page. This can be useful if you want to monitor more than one vessel at a time or just want to move it off to a separate monitor. You may be asked to allow your browser to enable the website to create new windows and maybe have to click the link a second time.
+
+**Note:** to prevent the popup from getting hidden beneath other windows and forgotten, clicking on an external link will close the window.
+
+## State/Vessel-Specific Features
+
+Now that we have covered all the general uses and operations of the Vessel Details page, we can take a look at how it displays data for certain situations vessels can find themselves in over the course of a mission.
