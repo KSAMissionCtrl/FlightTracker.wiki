@@ -67,7 +67,12 @@ Recordsets that are made to display the body only (and give access to a surface 
 `Radius` - the radius of the body, in km, taken from KSPTOT's bodies.ini file  
 `RotPeriod`- the rotational period of the body, in seconds, taken from KSPTOT's bodies.ini file  
 `RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
-`AllowPlot` - checked if this body is supported by KSP.Leaflet (everything except Jool, Kerbol and any custom bodies)  
+`AllowPlot` - checked if this body is supported by KSP.Leaflet (everything except Jool, Kerbol and any custom bodies)
+
+## Crew Fields
+
+`ID` - a unique number, used only for distinguishing records in the database
+`Kerbal` - the name of the kerbal's database record (see [db[Kerbal Name]](#dbkerbal-name))
 
 ## Distance Fields - dst[craft id]toKerbin
 
