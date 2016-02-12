@@ -185,6 +185,8 @@ To also save space, a lot of data is placed in tooltips. All images in the Data 
 
 The Data Display (with the one exception during the [Launch/Ascent State](todo) state) always contains the state transition lists that you can use to jump from state to state in the vessel's history. If you are at the current state, the Next list will be disabled, except if there is an event that has been scheduled for the future. In this case it will contain a single entry you can hover over with your mouse cursor to see a tooltip containing additional information (mobile users can select it to see the details). If there is a mission report available for the currently-selected state, you will see a link to it between the state transition lists, otherwise you will be directed to the twitter account for any latest updates (although it is better to just reference the [Twitter Stream](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#twitter-stream) to the right).
 
+The Data Display will always contain the time stamp that lets you know when the data shown was last updated.
+
 ### Content Area
 
 [img of various display examples]
@@ -251,4 +253,36 @@ This tag icon will also appear beside the names of bodies in the [Body Overviews
 
 ## State/Vessel-Specific Features
 
-Now that we have covered all the general uses and operations of the Vessel Details page, we can take a look at how it displays data for certain situations vessels can find themselves in over the course of a mission.
+Now that we have covered all the general uses and operations of the Vessel Details page, we can take a look at how it displays data for certain situations vessels can find themselves in over the course of a mission. In each state, there can also be variances in data shown based on the type of vessel.
+
+### Prelaunch
+
+[img of prelaunch map, blueprint, lots of data/res, little data]
+
+When a vessel is first added to the Flight Tracker it will be in a Prelaunch state, which can take several forms as shown in the images above.
+
+The [Infobox](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#infobox) will show the vessel as it will appear on the launchpad or at the start of the mission, and also show you the surface of the body it will be on.
+
+The [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display) will vary based on the type of vessel being launched and could contain resource, communications and crew information prior to launch. There may be several states of Prelaunch that show various aspects of the process to get a mission started - for example the vessel could add resources to show the on-loading of fuel, and add crew after they have boarded. If it doesn't yet have a launch date, then it will be listed here as TBD (To Be Determined), otherwise it will show the date the mission will launch/begin which you can hover your mouse cursor over to see a tooltip counting down to the start of the mission.
+
+The [Content Area](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#content-area) will show a vessel blueprint if it is still under construction, and when the vessel is complete and assigned a launch location it will switch to a dynamic map that pinpoints and names the location. When hovering over the dynamic map you will see an icon in the upper-right corner that will take you straight to the [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map) for that body.
+
+### Launch/Ascent
+
+[imgs of ascent vid, static img, map plot]
+
+The Flight Tracker is capable of showing launch telemetry data and on-board video both in real-time when streaming data is available from the vessel or in archival playback mode for after the launch. We'll cover both modes separately after going over some general features.
+
+**General Features**
+
+The [Infobox](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#infobox) will appear different from all other states, with the description text slightly higher. This is because the video underneath is in a slightly different aspect ratio and the description text needs to align with its bottom. The description is also non-interactive and cannot be clicked to display more detail, it will simply update to show you the current vessel status during the launch.
+
+The [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display) will be loaded with telemetry data in a fixed-format, so all vessels will be displaying the same type of data. The rate at which the data updates depends on the performance of the browser. The default rate is 30 FPS, but as telemetry is played if the Flight Tracker detects it is taking too long to update and falling behind, it will cut the FPS to try and catch back up. It will try a few times to get back to 30 FPS before finally settling on the best FPS for good performance. You can manually set the FPS by modifying the `fps` variable that is always automatically included in the URL.
+
+**Cookie Feature:** If you have cookies enabled your FPS will be saved from session to session, otherwise it will always load to the default 30 and try to find the best performance while the telemetry is running. If you have cookies and wish to override the setting from last time, just modify the `fps` value in the URL and press Enter to reload the page, the cookie will be set to that value.
+
+The [Content Area](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#content-area) will show a dynamic map with a marker representing the position of the vessel and a ground plot while it is ascending. While telemetry is playing the map will not be controllable and will stay focused on the vessel while zoomed in as much as possible, changing its view as needed if the vessel moves past the boundaries of the current view. There is no marker popup, as all data is visible already in the Data Display.
+
+**Real-Time Streaming**
+
+Launch/Ascent states begin 2-5 minutes prior to the actual launch in order to give users time to load video data for playback. Video data will not always be available for a launch, nor will playback always cover the entire launch and ascent into orbit. When watching a live event you
