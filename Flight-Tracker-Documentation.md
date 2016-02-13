@@ -331,4 +331,6 @@ Ap/Pe markers show the point of apoapsis and periapsis along the vessel's curren
 
 In addition to the [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map) icon in the upper-right corner of the dynamic map being visible when the mouse cursor is over the map, you will also see an icon to hide the dynamic map and show the static orbit images. Clicking on either static image will bring the dynamic map back.
 
+When viewing past states that contain older orbital data, the dynamic map will not render nor will real-time data be displayed for vessels over surface-less bodies.
+
 **Note:** all orbital data displayed via either the dynamic or static views is based on fixed data, not real-time telemetry, so it is calculated and shows the _current_ state the vessel _should_ be in. This is important to remember when considering signal delay for vessels distant from Kerbin. For example if you see a vessel in orbit around Jool reach a maneuver node, it may take a few minutes for @KSA_MissionCtrl to tweet confirmation as they are awaiting telemetry signals to arrive. This will be discussed further in the [Propulsive](todo) state details.
