@@ -129,7 +129,9 @@ There are 5 types of orbiting vessels that the surface map can show ground plots
 
 Once all vessels of a type are loaded, their ground plots can be displayed. Because this can make the map cluttered, you can either click on the vessel marker or a vessel ground plot and it will show the accompanying information box and highlight the entire orbit to make it easier to see among the rest. The information box will give you an overview of the vessel, its current position, altitude and speed, and a link to its [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
 
-If you leave the surface map open and a vessel runs to the end of its orbit, another orbit will be calculated without refreshing the entire page.
+You will also be able to see if the vessel's current orbit leads to an upcoming maneuver or SOI transition and get details on those events by clicking on their icon marker to open a popup.
+
+If you leave the surface map open and a vessel runs to the end of its orbit, another orbit will be calculated without refreshing the entire page (unless that vessel is exiting the SOI of the body, then it will not be redrawn).
 
 ### Ground Vessels
 
@@ -285,4 +287,48 @@ The [Content Area](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-
 
 **Real-Time Streaming**
 
-Launch/Ascent states begin 2-5 minutes prior to the actual launch in order to give users time to load video data for playback. Video data will not always be available for a launch, nor will playback always cover the entire launch and ascent into orbit. When watching a live event you
+Launch/Ascent states begin 2-5 minutes prior to the actual launch in order to give users time to load video data for playback. Video data will not always be available for a launch, nor will playback always cover the entire launch and ascent into orbit. Video, when available, will begin to load immediately after the page finishes loading - you may notice a slight delay in page load as the telemetry stream is set up. You will see the status of the video load in the upper-left corner of the [Infobox](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#infobox).
+
+**Note for mobile users:** your mobile device will block auto-loading of the launch video to protect you from data charges. You will need to manually start the video load by tapping on the load text in the upper-left corner of the Infobox. You will be told the size of the video file that will be downloaded and can cancel the video load if you wish to not proceed. When viewing the video on small mobile devices the video will play fullscreen and you will not be able to see any of the data telemetry. You will be given the option not to watch the video if you want to see the data telemetry. You will also have to manually enable captions if you want to see the current state of the vessel.
+
+If you complete buffering of the video prior to the launch a countdown timer will appear to show you how long until the live video feed begins. If you complete buffering of the video during the launch the video will automatically appear and begin playing once it has finished loading. There is a chance you can come late to a launch and not have the video load in time to see it, at which point you will be notified. You can always return to the launch state to watch the video after the launch.
+
+If there is no video stream for the launch, the Infobox will contain static images showing the state of the vessel as it progresses up to orbit to let you know when stages detach, when it leaves the atmosphere, deploys instruments, etc. You can also see these images even if video is present by choosing to hide the video via the link in the upper-left corner of the Infobox. You can hide/show the video as much as you want while the video is available.
+
+The bottom of the [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display) allows you to monitor the status of the telemetry feed as it is running. Green text indicates that the data is updating in real-time while yellow means that the feed is falling behind and the Flight Tracker is cutting FPS (also displayed here) in an attempt to catch up. As mentioned earlier, it will eventually settle on a lower FPS that maintains real-time data updates if it cannot maintain 30 FPS.
+
+You will not have any control over the dynamic map in the [Content Area](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#content-area), it will automatically keep the vessel in view as it ascends.
+
+Once the vessel has attained orbit, the page will auto-update with new state data when it becomes available, which could be a few minutes later. Telemetry data will continue to stream up to that time.
+
+**Archival Playback**
+
+If you are visiting a Launch/Ascent state that occurred in the past you will be able to play through the telemetry and watch the video similarly to the live event except you can pause and seek through the playback as well using controls at the bottom of the [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display). By default, the seek intervals are set to 30 seconds, but you can modify this by changing the value in the `seek` variable automatically included in the URL then pressing Enter to reload the page. You cannot seek while telemetry is playing, only while it is paused. Due to limited space, the FPS status is reported in a tooltip when you hover your mouse cursor over the Play/Pause link.
+
+The only other difference between archival and live playback is when the telemetry is paused you may control the dynamic map in the [Content Area](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#content-area). When you resume playback it will automatically re-focus view on the vessel if it is no longer visible. While playing telemetry, you will not be able to control the dynamic map.
+
+### Orbital
+
+Vessels in orbit will comprise the majority of Flight Tracker situations and thus have the largest variety of displays depending on the type of vessel, its current orbital state and the body it is in orbit around.
+
+**Static Orbit Display**
+
+[img of static display w/real-time data]
+
+In the event the vessel is in orbit around a body that does not have an available surface map (not yet fully explored) or surface features (like gas giants/stars) you will still see a static rendering of its orbit from both a side-on (equatorial) and top-down (polar) perspective to let you see the shape if the orbit.
+
+Once the page finishes calculating orbital data, it will display an info box atop the static orbits that will update every second with new details on the current position, speed and altitude of the vessel, in addition to when it will reach both its apoapsis and periapsis along its current orbit.
+
+**Dynamic Orbit Display - Basic**
+
+[img of dynamic map w/popups open]
+
+When a vessel is in orbit around a body that has a surface map available, then a dynamic map will be displayed after its orbital data has been calculated. By default the Flight Tracker will attempt to calculate data for 3 orbits, but if the orbital period or the combined time of 3 orbital periods of the vessel exceeds 100,000 seconds it will cut short at that point. You will get a notification stating the calculations were shortened to display the orbital data in a timely manner and be given the option to do a full render of 3 orbits.
+
+Each orbit will be displayed in a different color, and you can hover your mouse cursor over the ground plots to see a popup containing information on the orbit number this line represents as well as the time and date the vessel will pass over this point. Clicking on the line will open a popup with specific location, speed and altitude details on that point similar to what is found when clicking on the vessel marker.
+
+Ap/Pe markers show the point of apoapsis and periapsis along the vessel's current orbit. Clicking on the markers will tell you how long until the point is reached and the time and date for the apsis.
+
+In addition to the [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map) icon in the upper-right corner of the dynamic map being visible when the mouse cursor is over the map, you will also see an icon to hide the dynamic map and show the static orbit images. Clicking on either static image will bring the dynamic map back.
+
+**Note:** all orbital data displayed via either the dynamic or static views is based on fixed data, not real-time telemetry, so it is calculated and shows the _current_ state the vessel _should_ be in. This is important to remember when considering signal delay for vessels distant from Kerbin. For example if you see a vessel in orbit around Jool reach a maneuver node, it may take a few minutes for @KSA_MissionCtrl to tweet confirmation as they are awaiting telemetry signals to arrive. This will be discussed further in the [Propulsive](todo) state details.
