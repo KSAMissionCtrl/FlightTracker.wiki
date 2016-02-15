@@ -334,3 +334,13 @@ In addition to the [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/F
 When viewing past states that contain older orbital data, the dynamic map will not render nor will real-time data be displayed for vessels over surface-less bodies.
 
 **Note:** all orbital data displayed via either the dynamic or static views is based on fixed data, not real-time telemetry, so it is calculated and shows the _current_ state the vessel _should_ be in. This is important to remember when considering signal delay for vessels distant from Kerbin. For example if you see a vessel in orbit around Jool reach a maneuver node, it may take a few minutes for @KSA_MissionCtrl to tweet confirmation as they are awaiting telemetry signals to arrive. This will be discussed further in the [Propulsive](todo) state details.
+
+**Dynamic Orbit Display - Maneuver**
+
+[img of maneuver node display]
+
+When the vessel has an upcoming maneuver, it is displayed on the map. You will receive a notification of being unable to see the maneuver node when you try to view it before it is visible because it would require greater than 3 orbits or 100,000 seconds to display it.
+
+You can click on the maneuver node marker to get information on the manuever, including the Δv parameters and total amount of Δv required along with the timing of the maneuver. Note that this timing indicates the start of the maneuver - read more on maneuver node timing and execution in the section covering [Propulsive](todo) state details.
+
+The map will also render a single orbit of the vessel post-maneuver to give you a visual idea of how the orbit is being modified. 
