@@ -23,12 +23,12 @@
 ||||--> [Twitter Stream](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#twitter-stream)  
 ||||--> [Popout Window](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#popout-window)  
 ||||--> [Archive Data](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#archive-data)  
-|--> [State-Specific Features](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#statevessel-specific-features)  
-||||--> Prelaunch  
-||||--> Launch/Ascent  
-||||--> Orbital  
-||||--> Propulsive  
-||||--> Landed  
+|--> [State/Vessel-Specific Features](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#statevessel-specific-features)  
+||||--> [Prelaunch](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#Prelaunch)  
+||||--> [Launch/Ascent](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#LaunchAscent)  
+||||--> [Orbital](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#Orbital)  
+||||--> [Propulsive](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#Propulsive)  
+||||--> [Landed](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#Landed)
 
 # What is the Flight Tracker?
 
@@ -341,6 +341,30 @@ When viewing past states that contain older orbital data, the dynamic map will n
 
 When the vessel has an upcoming maneuver, it is displayed on the map. You will receive a notification of being unable to see the maneuver node when you try to view it before it is visible because it would require greater than 3 orbits or 100,000 seconds to display it.
 
-You can click on the maneuver node marker to get information on the manuever, including the Δv parameters and total amount of Δv required along with the timing of the maneuver. Note that this timing indicates the start of the maneuver - read more on maneuver node timing and execution in the section covering [Propulsive](todo) state details.
+When visible, you can click on the maneuver node marker to get information, including the Δv parameters and total amount of Δv required along with the timing of the maneuver. Note that this timing indicates the start of the maneuver - read more on maneuver node timing and execution in the section covering [Propulsive](todo) state details.
 
-The map will also render a single orbit of the vessel post-maneuver to give you a visual idea of how the orbit is being modified. 
+The map will also render a single orbit of the vessel post-maneuver to give you a visual idea of how the orbit is being modified. The orbit will be rendered after the current orbit is displayed with the map, so it may take a few seconds to appear once the map is shown.
+
+**Dynamic Orbit Display - SOI Exit**
+
+[img of SOI exit marker/orbit]
+
+Vessels on their way out of the current body's SOI will show the point at which they will exit via a marker on the map, with an orbital plot leading up to that point. You can click on the marker to see the exact date and time the transition will occur, as well as a countdown to that moment.
+
+You can also tell a vessel is leaving the current SOI when you see its orbital period invalidated in the [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display). Vessels do not necessarily have to be on a hyperbolic orbit to leave the current SOI.
+
+**Dynamic Orbit Display - Rendezvous**
+
+[img of second plot, double data windows, vessel info]
+
+If the vessel is approaching another vessel for docking or close-proximity operations the dynamic map can also be set by the current vessel state to show a single orbit of the vessel that is being approached. Generally this would happen on the same orbit the two vessels will be meeting so you can see them approaching. The marker for the other vessel can be identified via its popup when clicked on, and the secondary vessel's orbital plot can show specific details when clicked on just like the main vessel's.
+
+When looking at this state after the event has passed, the dynamic map will not render to replay the event.
+
+### Propulsive
+
+TODO
+
+### Landed
+
+TODO
