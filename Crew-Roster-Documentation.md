@@ -11,7 +11,8 @@
 |--> [Background Info](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#background-info)  
 |--> [Mission Info](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#mission-info)  
 |--> [Ribbons](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#ribbons)  
-|--> [Archive Data](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#archive-data)
+|--> [Archive Data](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#archive-data)  
+|--> [Popout Window](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#popout-window)
 
 # What is the Crew Roster?
 
@@ -104,3 +105,11 @@ Ribbons are awarded to kerbals for a variety of merits achieved during active se
 A tag icon next to the name of the vessel will open up additional tabs that will pull up images of the vessel that have been posted to our flickr account as well as any entries related to the vessel that have been posted on our website. This is a very useful means of quickly learning more about the vessel and its mission history.
 
 This tag icon will also appear beside the names of bodies in the Body Overviews page and perform the same function.
+
+##  Popout Window
+
+[popout img]
+
+In the footer links below the ribbons you have the option to open the current kerbal in a separate window sized to fit the content of the crew details page. This can be useful if you want to view more than one kerbal at a time or just want to move it off to a separate monitor. You may be asked to allow your browser to enable the website to create new windows and maybe have to click the link a second time.
+
+Note: to prevent the popup from getting hidden beneath other windows and forgotten, clicking on an external link will close the window.
