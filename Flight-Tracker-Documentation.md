@@ -24,17 +24,17 @@
 ||||--> [Popout Window](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#popout-window)  
 ||||--> [Archive Data](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#archive-data)  
 |--> [State/Vessel-Specific Features](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#statevessel-specific-features)  
-||||--> [Prelaunch](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#Prelaunch)  
-||||--> [Launch/Ascent](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#LaunchAscent)  
-||||--> [Orbital](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#Orbital)  
-||||--> [Propulsive](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#Propulsive)  
-||||--> [Landed](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#Landed)
+||||--> [Prelaunch](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#prelaunch)  
+||||--> [Launch/Ascent](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#launchascent)  
+||||--> [Orbital](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#orbital)  
+||||--> [Propulsive](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#propulsive)  
+||||--> [Landed](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#landed)
 
 # What is the Flight Tracker?
 
 The Flight Tracker gives you the ability to visualize the planets, moons, vessels and more that exist in the [Kerbal Space Agency](http://www.kerbalspace.agency/) universe. Instead of having to be told constantly what is happening, you can come here and see for yourself!
 
-The Flight Tracker works similar to how Kerbal Space Program works. It takes [keplerian orbital elements](https://en.wikipedia.org/wiki/Orbital_elements#Keplerian_elements) for the vessel/planet at a given state and calculates the position, altitude and velocity of the spacecraft based on the current time. There are a number of other calculations performed based on the current time and vessel position, such as solar energy output and signal delay. There is no server-side KSP game running all the time, you're simply seeing various saved vessel states. This image will provide an example of how the Flight Tracker's calculations match up to what is happening at the same time in the game:
+The Flight Tracker works similar to how Kerbal Space Program works. It takes [keplerian orbital elements](https://en.wikipedia.org/wiki/Orbital_elements#Keplerian_elements) for the vessel/planet at a given state and calculates the position, altitude and velocity of the spacecraft based on the current time. There are a number of other calculations performed based on the current time and vessel position, such as solar energy output and signal delay. There is no server-side KSP game running all the time, you're simply seeing various vessel states. This image will provide an example of how the Flight Tracker's calculations match up to what is happening at the same time in the game:
 
 [![](http://i.imgur.com/fTgODPx.png)](http://i.imgur.com/fTgODPx)
 
@@ -71,7 +71,7 @@ You can also use the menu on the right to jump straight to a planet/moon/system 
 
 # Surface Map
 
-The surface map is only available to planets & moons that have been explored by the KSA, mainly by [SCANSat](http://forum.kerbalspaceprogram.com/threads/80369-0-23-5-SCANsat-v6-0-Real-Scanning-Real-Science-at-Warp-Speed%21-May-17) mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from a vessel details page if it is in orbit over the body, or you can access the surface map through the body overview. You can close the map with the X in the upper-right corner. 
+The surface map is only available to planets & moons that have been explored by the KSA, mainly by [SCANSat](http://forum.kerbalspaceprogram.com/threads/80369-0-23-5-SCANsat-v6-0-Real-Scanning-Real-Science-at-Warp-Speed%21-May-17) mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from a vessel details page if it is in orbit over the body, or you can access the surface map through the body overview by clicking on the body itself. You can close the map with the X in the upper-right corner. 
 
 You can jump to any specific point on the map on load by supplying lat/lng coordinates using the `loc` variable. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&loc=-0.1099,-74.6191` will center the map over KSC. By default it is loaded centered on the meridian and equator. Including the `map` option set to `true` will open the map upon page load. If this is not included, the `loc` command (and others below) will still happen, but you will just have to open the map yourself to see it.
 
@@ -101,11 +101,15 @@ Any flags that have been planted on the surface of the body will show up at thei
 
 In the special case of Kerbin, a flag marker will appear at KSC's location. Clicking on it will display an aerial image of KSC showing any flags planted in the immediate vicinity of the space center. Hovering over the flags will bring up additional information and a link to a mission report or image that provides additional context and information.
 
+This layer can be shown with the `flags` option added to the `layers` URL variable.
+
 ### Points of Interest
 
 ![POI Overlay](http://i.imgur.com/Xa53hiu.png)
 
 Locations on the surface that one might find interesting are marked with these pins. Clicking on them will reveal what makes this location worth mentioning.
+
+This layer can be shown with the `poi` option added to the `layers` URL variable.
 
 ### Anomalies
 
@@ -113,11 +117,15 @@ Locations on the surface that one might find interesting are marked with these p
 
 Strange signatures picked up by orbiting probes are marked with these pins. Clicking on them will reveal whatever additional information, if any, has been collected about this signature.
 
+This layer can be shown with the `anomalies` option added to the `layers` URL variable.
+
 ### Labels
 
 ![Labels Overlay](http://i.imgur.com/ct4UW5B.png)
 
 The names of craters, rivers, lakes, cities, etc will be marked with labels. Hovering over the label marker will show the name of the feature, clicking on it will center and zoom the map all the way in on that location. Got a cool name for something? Send it and lat/lng coordinates to [dkerman@kerbalspace.agency](mailto:dkerman@kerbalspace.agency) for consideration.
+
+This layer can be shown with the `labels` option added to the `layers` URL variable.
 
 ### Orbiting Vessels
 
@@ -133,11 +141,15 @@ You will also be able to see if the vessel's current orbit leads to an upcoming 
 
 If you leave the surface map open and a vessel runs to the end of its orbit, another orbit will be calculated without refreshing the entire page (unless that vessel is exiting the SOI of the body, then it will not be redrawn).
 
+These layers can be shown with their name added as an option added to the `layers` URL variable.
+
 ### Ground Vessels
 
 [image of ground markers]
 
 There are 3 types of ground vessels that the surface map can show locations for: Rover, Base and Lander. Only the types of vessels landed on the surface of the body will be available to select for display. Each will be shown with a marker icon, clicking on them will bring up an information box that will give you an overview of the vessel and a link to its [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
+
+These layers can be shown with their name added as an option added to the `layers` URL variable.
 
 # Vessel Details
 
@@ -249,7 +261,7 @@ In the footer links below the Content Area you have the option to open the curre
 
 [img of tag and results]
 
-A tag icon next to the name of the vessel will open up addition tabs that will pull up images of the vessel that have been posted to our [flickr](https://www.flickr.com/photos/kerbal_space_agency/albums) account as well as any entries related to the vessel that have been posted on [our website](http://www.kerbalspace.agency/). This is a very useful means of quickly learning more about the vessel and its mission history.
+A tag icon next to the name of the vessel will open up additional tabs that will pull up images of the vessel that have been posted to our [flickr](https://www.flickr.com/photos/kerbal_space_agency/albums) account as well as any entries related to the vessel that have been posted on [our website](http://www.kerbalspace.agency/). This is a very useful means of quickly learning more about the vessel and its mission history.
 
 This tag icon will also appear beside the names of bodies in the [Body Overviews](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews) page and perform the same function.
 
@@ -279,7 +291,7 @@ The Flight Tracker is capable of showing launch telemetry data and on-board vide
 
 The [Infobox](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#infobox) will appear different from all other states, with the description text slightly higher. This is because the video underneath is in a slightly different aspect ratio and the description text needs to align with its bottom. The description is also non-interactive and cannot be clicked to display more detail, it will simply update to show you the current vessel status during the launch.
 
-The [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display) will be loaded with telemetry data in a fixed-format, so all vessels will be displaying the same type of data. The rate at which the data updates depends on the performance of the browser. The default rate is 30 FPS, but as telemetry is played if the Flight Tracker detects it is taking too long to update and falling behind, it will cut the FPS to try and catch back up. It will try a few times to get back to 30 FPS before finally settling on the best FPS for good performance. You can manually set the FPS by modifying the `fps` variable that is always automatically included in the URL.
+The [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display) will be loaded with telemetry data in a fixed-format, so all vessels will be displaying the same type of data. The rate at which the data updates depends on the performance of the browser. The default rate is 30 FPS, but as telemetry is played if the Flight Tracker detects it is taking too long to update and falling behind, it will cut the FPS to try and catch back up. It will try a few times to get back to 30 FPS before finally settling on the best FPS for good performance. You can manually set the FPS by modifying the `fps` variable that is always automatically included in the URL. Note the page must be reloaded if this value is changed for it to take effect.
 
 **Cookie Feature:** If you have cookies enabled your FPS will be saved from session to session, otherwise it will always load to the default 30 and try to find the best performance while the telemetry is running. If you have cookies and wish to override the setting from last time, just modify the `fps` value in the URL and press Enter to reload the page, the cookie will be set to that value.
 
@@ -318,6 +330,8 @@ Vessels in orbit will comprise the majority of Flight Tracker situations and thu
 In the event the vessel is in orbit around a body that does not have an available surface map (not yet fully explored) or surface features (like gas giants/stars) you will still see a static rendering of its orbit from both a side-on (equatorial) and top-down (polar) perspective to let you see the shape if the orbit.
 
 Once the page finishes calculating orbital data, it will display an info box atop the static orbits that will update every second with new details on the current position, speed and altitude of the vessel, in addition to when it will reach both its apoapsis and periapsis along its current orbit.
+
+Some static orbit displays may not contain any real-time orbital data, but instead just show figures or infographics about the current orbital state of the vessel.
 
 **Dynamic Orbit Display - Basic**
 
