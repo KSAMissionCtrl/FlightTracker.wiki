@@ -341,10 +341,44 @@ First record should contain the launch UT and initial values for all fields. DO 
 
 `UT` - the time in seconds from 0 epoch at which this maneuver should be visible on the map  
 `ExecuteUT` - the time in seconds from 0 epoch at which this maneuver node occurs  
+`EndUT` - the time in seconds from 0 epoch at which this maneuver node ends (actual, not planned)  
 `Prograde` - m/s movement along the prograde vector  
 `Normal` - m/s movement along the normal vector  
 `Radial` - m/s movement along the radial vector  
-`Total` - total amount of delta-v required for maneuver
+`Total` - total amount of delta-v required for maneuver  
+`Data` - string of delimited data that contains spacecraft telemetry for each second of the maneuver  
+`Img` - the alternate craft image that shows engines/RCS active for maneuver
+`PlannedObt` - string of delimited data that contains the planned orbital properties of the completed maneuver  
+
+**Data String:** `AvgVel;PeAlt;ApAlt;Ecc;Inc;Period;SMA;RAAN;Arg;Mean;Eph;Lat;Lng;Vel;Alt;Dv[|next entry]`
+
+`AvgVel` - average velocity calculated from velocity at Pe and velocity at Ap  
+`PeAlt` - altitude, in km, of periapsis  
+`ApAlt` - altitude, in km, of apoapsis  
+`Ecc` - current eccentricity  
+`Inc` - current inclination, in degrees  
+`Period` - current orbital period, in seconds  
+`SMA` - current semi-major axis, in km  
+`RAAN` - current right-angle of the ascending node, in degrees  
+`Arg` - current argument of periapsis, in degrees  
+`Mean` - current mean anomaly, in degrees  
+`Eph` - the epoch this orbital data is valid  
+`Lat` - current latitude of the vessel, in degrees  
+`Lng` - current longitude of the vessel, in degrees  
+`Vel` - current velocity of the vessel, in km/s  
+`Alt` - current altitude of the vessel, in km  
+`Dv` - amount of Dv remaining in the maneuver, in km/s
+
+**PlannedObt String:** `Ecc;Inc;Period;SMA;RAAN;Arg;Mean;Eph`
+
+`Ecc` - current eccentricity  
+`Inc` - current inclination, in degrees  
+`Period` - current orbital period, in seconds  
+`SMA` - current semi-major axis, in km  
+`RAAN` - current right-angle of the ascending node, in degrees  
+`Arg` - current argument of periapsis, in degrees  
+`Mean` - current mean anomaly, in degrees  
+`Eph` - the epoch this orbital data is valid
 
 # db[Kerbal Name]
 
