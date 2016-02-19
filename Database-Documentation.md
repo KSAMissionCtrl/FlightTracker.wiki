@@ -116,11 +116,14 @@ These recordsets contain information that allows for the display of items on a d
 `POI` - string of data that contains all points of interest to be displayed  
 `Anomalies` - string of data that contains all anomalies to be displayed  
 `Labels` - string of data that contains all labels to be displayed  
-`[Relief]` - if checked, the dynamic map will allow the user to see satellite imagery of the body  
+`[Aerial]` - if checked, the dynamic map will allow the user to see satellite imagery of the body  
+`[Satellite]` - if checked, the dynamic map will allow the user to see satellite imagery of the body (this only offers another name for the same type of imagery. If both are checked the map layer will be named Satellite)  
+`[Relief]` - if checked, the dynamic map will allow the user to see terrain data of the body  
 `[Slope]` - if checked, the dynamic map will allow the user to see slope data of the body  
 `[Biome]` - if checked, the dynamic map will allow the user to see biome data of the body
+`[KSC]`- contains image map data for the KSC flags map, only required for Kerbin's map recordset. ID for the image must be `kscflagsimg` with a style of `z-index: 0; display: none;` and the map name should be `kscmap`
 
-The last three fields do not have to be included in a recordset of `Map` is always unchecked in the dbBodies entry, as they will never be looked for in that instance.
+if `Map` is always unchecked in the dbBodies entry, no map layers need to be selected. Otherwise at least one must be.
 
 **Flags String:** `Lat;Lon;Alt;Title;Crew;Plaque;Placed;Link;LinkText[|next item]`
 
