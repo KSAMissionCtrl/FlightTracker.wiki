@@ -179,7 +179,7 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `Scrub` - whether this date will be invalidated by a scrubbed launch (True) or not (False). Consecutive scrubs okay  
 `[MissionEnd]` - a string that contains details on the termination of the mission (if included, must be included in every record)  
 `CraftName` - name of the craft to display at the top of the page  
-`CraftImg` - URL that points to the 525x380 image of the craft showing its current state (configuration, SOI)  
+`CraftImg` - string of delimited values that points to one or more 525x380 images of the craft showing its current state (configuration, SOI)  
 `CraftDescTitle` - a short event description that will appear at the bottom of the craft image, at the top of the rollup text  
 `CraftDescContent` - HTML code to fill in the rollup text box that appears when user hovers over the craft image  
 `LaunchDateUTC` - the text that will appear for craft launch time, given in UTC with format mm/dd/yy @ hh:mm:ss  
@@ -197,6 +197,11 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `UT` - the time from epoch 0 at which the mission comes to an end  
 `Date` - the date in dd-mmm-yyyy hh:mm:ss local time in which the mission comes to an end  
 `Text` - Context for how the mission ended (Mission Terminated, Vessel Destroyed, Mission Successful, etc)
+
+**CraftImg String:** `Img~Map[|next item]`
+
+`Img` - the URL of the image
+`[Map]` - the image map that contains extra information about the craft
 
 **MissionReport String:** `URL;Title`
 
