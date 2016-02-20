@@ -200,8 +200,10 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 
 **CraftImg String:** `Img~Map[|next item]`
 
-`Img` - the URL of the image
+`Img` - the URL of the image  
 `[Map]` - the image map that contains extra information about the craft
+
+Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap2`, etc.
 
 **MissionReport String:** `URL;Title`
 
