@@ -1,6 +1,6 @@
 To be added to a catalog DB for easy re-use amongst various craft
 
-<br>FL-T400</b><p><b>Liq. Fuel Capacity:</b> 180<br><b>Oxidizer Capacity:</b> 220<br><b>Dry Mass:</b> 2.25 t<br><b>Manufacturer:</b><br>JKJ&SPC<br><br><b>Note:</b> Tank has been emptied to use as internal environment for docking test</p>
+`<br>FL-T400</b><p><b>Liq. Fuel Capacity:</b> 180<br><b>Oxidizer Capacity:</b> 220<br><b>Dry Mass:</b> 2.25 t<br><b>Manufacturer:</b><br>JKJ&SPC<br><br><b>Note:</b> Tank has been emptied to use as internal environment for docking test</p>
 
 <br>Docking Camera</b><p><b>Mass:</b> 0.005 t<br><b>Manufacturer:</b><br>Maniacal Mallard Industries</p>
 
@@ -20,4 +20,4 @@ To be added to a catalog DB for easy re-use amongst various craft
 
 <b>Engine Camera</b><p><b>Mass:</b> 0.005 t<br><b>Manufacturer:</b><br>Maniacal Mallard Industries</p>
 
-<b>Dock-o-Matic BRIGHT</b><p><b>Capture Range:</b> 0.06<br><b>Ejection Force:</b> 10.0<br><b>EC Requirement:</b> 0.09/min<br><b>Mass:</b> 0.07 t<br><b>Manufacturer:</b><br>ASET</b></p>
+<b>Dock-o-Matic BRIGHT</b><p><b>Capture Range:</b> 0.06<br><b>Ejection Force:</b> 10.0<br><b>EC Requirement:</b> 0.09/min<br><b>Mass:</b> 0.07 t<br><b>Manufacturer:</b><br>ASET</b></p>`
