@@ -205,10 +205,12 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `Date` - the date in dd-mmm-yyyy hh:mm:ss local time in which the mission comes to an end  
 `Text` - Context for how the mission ended (Mission Terminated, Vessel Destroyed, Mission Successful, etc)
 
-**CraftImg String:** `Img~Map[|next item]`
+**CraftImg String:** `ImgNormal~ImgBurn~ImgThrust~ImgMap[|next item]`
 
-`Img` - the URL of the image  
-`[Map]` - the image map that contains extra information about the craft
+`ImgNormal` - the URL of the base image with engine/thrusters off  
+`ImgBurn` - the URL of the engine on image overlay or `null`  
+`ImgThrust` - the URL of the thrusters on image overlay or `null`  
+`ImgMap` - the image map overlay that contains extra information about the craft
 
 Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap2`, etc. In order to fill in a part from the [Parts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#parts-fields), the the name of the part in the `title` attribute of the `area` tag must start with a `&`
 
@@ -364,8 +366,9 @@ First record should contain the launch UT and initial values for all fields. DO 
 `Radial` - m/s movement along the radial vector  
 `Total` - total amount of delta-v required for maneuver  
 `Data` - string of delimited data that contains spacecraft telemetry for each second of the maneuver  
-`Img` - the alternate craft image that shows engines/RCS active for maneuver
 `PlannedObt` - string of delimited data that contains the planned orbital properties of the completed maneuver  
+`Thrusters` - whether the thrusters are active for this maneuver  
+`Engines` - whether the engines are active for this maneuver
 
 **Data String:** `AvgVel;PeAlt;ApAlt;Ecc;Inc;Period;SMA;RAAN;Arg;Mean;Eph;Lat;Lng;Vel;Alt;Dv[|next entry]`
 
