@@ -252,7 +252,7 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 ## Flight Data Fields
 
 `ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
-`Rendezvous` - the DB name of the craft that you want to render an orbit for at the same time  
+`Rendezvous` - the DB name of the craft that you want to render an orbit for at the same time, will suppress rendering of any `PlannedObt` data in the [Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) for the same time period   
 `Avg Velocity]` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
 `VelocityPe` - the speed of the craft at lowest point along current trajectory  
 `VelocityAp` - the speed of the craft at highest point along current trajectory  
@@ -366,7 +366,7 @@ First record should contain the launch UT and initial values for all fields. DO 
 `Radial` - m/s movement along the radial vector  
 `Total` - total amount of delta-v required for maneuver  
 `Data` - string of delimited data that contains spacecraft telemetry for each second of the maneuver  
-`PlannedObt` - string of delimited data that contains the planned orbital properties of the completed maneuver  
+`PlannedObt` - string of delimited data that contains the planned orbital properties of the completed maneuver. This will not show the orbit if `Rendevous` in the [Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) has a craft assigned, as that craft's orbital plot will be what the current maneuver is aiming for  
 `Thrusters` - whether the thrusters are active for this maneuver  
 `Engines` - whether the engines are active for this maneuver
 
