@@ -34,11 +34,13 @@
 
 The Flight Tracker gives you the ability to visualize the planets, moons, vessels and more that exist in the [Kerbal Space Agency](http://www.kerbalspace.agency/) universe. Instead of having to be told constantly what is happening, you can come here and see for yourself!
 
-The Flight Tracker works similar to how Kerbal Space Program works. It takes [keplerian orbital elements](https://en.wikipedia.org/wiki/Orbital_elements#Keplerian_elements) for the vessel/planet at a given state and calculates the position, altitude and velocity of the spacecraft based on the current time. There are a number of other calculations performed based on the current time and vessel position, such as solar energy output and signal delay. There is no server-side KSP game running all the time, you're simply seeing various vessel states. This image will provide an example of how the Flight Tracker's calculations match up to what is happening at the same time in the game:
+The Flight Tracker works similar to how Kerbal Space Program works. It takes [keplerian orbital elements](https://en.wikipedia.org/wiki/Orbital_elements#Keplerian_elements) for the vessel at a given state and calculates the position, altitude and velocity of the spacecraft based on the current time. There are a number of other calculations performed based on the current time and vessel position, such as solar energy output and signal delay. There is no server-side KSP game running all the time, you're simply seeing various vessel states projected out to real time. This image will provide an example of how the Flight Tracker's calculations match up to what is happening at the same time in the game:
 
 [![](http://i.imgur.com/fTgODPx.png)](http://i.imgur.com/fTgODPx)
 
-In addition to letting you know where a vessel or planet is, the Flight Tracker also provides additional information to help keep track of missions and generally help you to stay on top of what's going on in the Kerbol System (and beyond?)
+In addition to letting you know where a vessel or body is, the Flight Tracker also provides additional information to help keep track of missions and generally help you to stay on top of what's going on in the Kerbol System (and beyond?)
+
+For more on KSA operations, see our [About page](http://www.kerbalspace.agency/?page_id=697).
 
 ## Cookie Use Policy
 
@@ -46,7 +48,7 @@ The Flight Tracker uses cookies stored on your computer via the web browser to e
 
 # Body Overviews
 
-To get an idea of what the orbits and positions of bodies in the Kerbol system look like, you can use the [body overview page](http://www.kerbalspace.agency/Tracker), which is also the default view of the Flight Tracker. From here, you can set out and explore all the planets and moons in the system by hovering your mouse cursor over the circles that represent them on the map. The circles will be various sizes depending on the scale of the map being shown. If you are able to move in for a closer look at a body, the mouse cursor will turn into a pointer hand. If there are any vessels visible in the current view, their circles and orbits will match the key visible on the map. You can also hover over their circles to get an overview of the vessel and click them to proceed to their [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
+To get an idea of what the orbits and positions of bodies & vessels in the Kerbol system look like, you can use the [body overview page](http://www.kerbalspace.agency/Tracker), which is also the default view of the Flight Tracker. From here, you can set out and explore all the planets and moons in the system by hovering your mouse cursor over the circles that represent them on the map. The circles will be various sizes depending on the scale of the map being shown. If you are able to move in for a closer look at a body, the mouse cursor will turn into a pointer hand. If there are any vessels visible in the current view, their circles and orbits will match the key visible on the map. You can also hover over their circles to get an overview of the vessel and click them to proceed to their [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
 
 ![Kerbol System](http://i.imgur.com/D8i8vIs.png)  
 **System-Wide Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the system/planet/moon/vessel
@@ -63,23 +65,25 @@ To get an idea of what the orbits and positions of bodies in the Kerbol system l
 ![Tooltips](http://i.imgur.com/EWfOifG.png)  
 **Tooltips** - data on planetary bodies and orbiting vessels are displayed when you hover over their circles
 
-Other than the surface map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible on all maps to let you know when it was last updated.
+Other than the Surface Map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible on all maps to let you know when it was last updated.
 
-For the Kerbol System and Inner System views, you will find arrows at the bottom-left of the map, which will let you page forward and back to see the motions of the bodies and crafts over time.
+For the Kerbol System and Inner System views, you will find arrows at the bottom-left of the map, which will let you page forward and back to see the motions of the bodies and vessels over time.
 
 You can also use the menu on the right to jump straight to a planet/moon/system overview if you are viewing another page that doesn't otherwise have a means of getting you there.
 
 # Surface Map
 
-The surface map is only available to planets & moons that have been explored by the KSA, mainly by [SCANSat](http://forum.kerbalspaceprogram.com/threads/80369-0-23-5-SCANsat-v6-0-Real-Scanning-Real-Science-at-Warp-Speed%21-May-17) mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from a vessel details page if it is in orbit over the body, or you can access the surface map through the body overview by clicking on the body itself. You can close the map with the X in the upper-right corner. 
+The surface map is only available to planets & moons that have been explored by the KSA, mainly by [SCANSat](http://forum.kerbalspaceprogram.com/threads/80369-0-23-5-SCANsat-v6-0-Real-Scanning-Real-Science-at-Warp-Speed%21-May-17) mapping satellites. Surface maps also do not exist for gas planets. You can access the surface map directly from a [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details) page dynamic map if it is in orbit over the body, or you can access the surface map through the body overview by clicking on the body itself. You can close the map with the X in the upper-right corner. 
 
-You can jump to any specific point on the map on load by supplying lat/lng coordinates using the `loc` variable. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&loc=-0.1099,-74.6191` will center the map over KSC. By default it is loaded centered on the meridian and equator. Including the `map` option set to `true` will open the map upon page load. If this is not included, the `loc` command (and others below) will still happen, but you will just have to open the map yourself to see it.
+You can jump to any specific point on the map on load by supplying lat/lng coordinates using the `center` variable. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&center=-0.1099,-74.6191` will center the map over KSC. By default it is loaded centered on the meridian and equator. Including the `map` option set to `true` will open the map upon page load. If this is not included, the `center` command (and others below) will still happen, but you will just have to open the map yourself to see it.
+
+You can also place a pin on the map with the `loc` variable, and attach text or HTML that will show up in a popup as well. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&center=-0.1099,-74.6191,<a href="going nowhere">Look a link!</a><br><b>It's a trap!</b>`
 
 ## Map Base Layers
 
 ![Base Layers](http://i.imgur.com/zoIlB01.png)
 
-Depending on what type of scans have been done of the planet, you will be allowed to select various base layers including Relief (terrain), Slope and Biome from the layers control in the upper-right corner of the map. All maps that are available to be viewed will have a Satellite layer as default. 
+Depending on what type of scans have been done of the planet, you will be allowed to select various base layers including Relief (terrain), Slope and Biome from the layers control in the upper-right corner of the map. All maps that are available to be viewed will have a Satellite/Aerial layer as default. 
 
 You can link to a specific layer by including the `base` option in the URL - for example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&base=biome` will load the map with the Biome layer selected (if it is available).
 
@@ -135,13 +139,11 @@ There are 5 types of orbiting vessels that the surface map can show ground plots
 
 ![Vessel Selection](http://i.imgur.com/Q3rJChH.png)
 
-Once all vessels of a type are loaded, their ground plots can be displayed. Because this can make the map cluttered, you can either click on the vessel marker or a vessel ground plot and it will show the accompanying information box and highlight the entire orbit to make it easier to see among the rest. The information box will give you an overview of the vessel, its current position, altitude and speed, and a link to its [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
-
-You will also be able to see if the vessel's current orbit leads to an upcoming maneuver or SOI transition and get details on those events by clicking on their icon marker to open a popup.
+Once all vessels of a type are loaded, their ground plots can be displayed, including any upcoming maneuver node or SOI exit event. Because this can make the map cluttered, you can either click on the vessel, SOI or maneuver node marker or a vessel ground plot and it will show the accompanying information box and highlight the entire orbit to make it easier to see among the rest. The information box will give you an overview of the vessel, its current position, altitude and speed, a link to its [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details) and timing information for any maneuver or SOI escape event along its current orbit.
 
 If you leave the surface map open and a vessel runs to the end of its orbit, another orbit will be calculated without refreshing the entire page (unless that vessel is exiting the SOI of the body, then it will not be redrawn).
 
-These layers can be shown with their name added as an option added to the `layers` URL variable.
+These layers can be shown with their name added as an option to the `layers` URL variable.
 
 ### Ground Vessels
 
@@ -149,7 +151,7 @@ These layers can be shown with their name added as an option added to the `layer
 
 There are 3 types of ground vessels that the surface map can show locations for: Rover, Base and Lander. Only the types of vessels landed on the surface of the body will be available to select for display. Each will be shown with a marker icon, clicking on them will bring up an information box that will give you an overview of the vessel and a link to its [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
 
-These layers can be shown with their name added as an option added to the `layers` URL variable.
+These layers can be shown with their name added as an option to the `layers` URL variable.
 
 # Vessel Details
 
@@ -178,6 +180,10 @@ This area is used to give a visual look at the vessel as well as details about i
 [imgs of 2D static surface and orbit & info text]
 
 The 2D static image will always show two things: the body this vessel is located on or in orbit around, and what the vessel currently looks like. At the bottom will be a description of the current state the vessel is in - if you click this title a text caption will scroll up to cover the image and provide additional details about the current state, perhaps with a link to even more information. It will drop back down when you move your cursor off the image.
+
+[img of part tooltips/rotate buttons]
+
+If a 3D model of the vessel is not available, then the 2D image can be rotated 90° at a time by clicking the arrow buttons that appear when you hover your mouse cursor over the image. You will also see hotspots appear over the craft and hovering your mouse cursor over them will reveal detailed information on all the parts shown in the image.
 
 [imgs of sketchfab icon and 3D model view]
 
@@ -213,11 +219,9 @@ The area below both the Infobox and Data Display is reserved to show more visual
 
 The right-side of the screen contains the Menu, which will show you all the vessels that have ever been in operation. The Menu has two main states, the default of which shows all active vessels - which refers to any vessels that are currently undergoing missions or being tracked in orbit (debris) - and are grouped by the body that they are currently orbiting or landed on. Clicking on the filter to show inactive vessels will update the Menu to show any vessels that have been destroyed or have completed their missions (no more state updates) and group them by vessel type.
 
-Hovering your mouse cursor over a vessel will show a tooltip containing a brief description of that vessel's mission, while clicking on a vessel will bring you straight to its details page. When viewing the active vessel Menu, clicking on a body like Mun or Moho will take you directly to its Planetary Overview. In the case of a body like Kerbin or Duna that contains moons, you will be taken to its System Overview. (See the [Body Overviews](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews) section for more)
+Hovering your mouse cursor over a vessel will show a tooltip containing a brief description of that vessel's mission, while clicking on a vessel will bring you straight to its details page. When viewing the Active Vessel Menu, clicking on a body like Mun or Moho will take you directly to its Planetary Overview. In the case of a body like Kerbin or Duna that contains moons, you will be taken to its System Overview. (See the [Body Overviews](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews) section for more)
 
-When viewing the active vessels Menu, in addition to the link for inactive craft you will see several additional filters. By default they are all checked, and unchecking them will hide that specific type of vessel from the menu. The filters are not dependent on current active vessels and it is possible to hide all vessels while still having some filters enabled, which will cause the Menu to inform you it can no longer find any craft to display.
-
-**Cookie Feature:** if you have cookies enabled the Flight Tracker will save your filter selections from session to session (leaving the site and returning). If not, URL variables will be used to save your filter selections from page to page, but leaving the site and returning will reset them to default.
+When viewing the Active Vessels Menu, in addition to the link for inactive craft you will see several additional filters. Clicking on any of them will remove all but that vessel type from the menu. If that vessel type does not exist, the menu will inform you it could not find any matching vessels. An "All" filter will allow you to bring back every vessel type. Your filter selection will persist across pages, but reset to All Active Vessels when you leave and return to the website.
 
 At the bottom of the Menu tree there will always be a direct link to the [Crew Roster](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentationhttps://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation).
 
@@ -237,9 +241,11 @@ Future events will show up with details on the event including exact local time 
 
 Below each active event is a checkbox you can check to tell the site you would like to be reminded of the event 5 minutes prior to its scheduled time. At that time the page will pop up an alert window giving you the option to jump straight to the vessel's detail page. This alert will steal focus off your current browser tab or cause the Flight Tracker tab to blink in order to grab your attention (browser-dependent). Once the event is closer than 5 minutes this option will disappear.
 
+There is a known issue that leaving the Flight Tracker running in a background tab can cause it to receive a lower priority and fall behind in keeping time, which will affect this feature.
+
 **Note:** reminders will not work if the Flight Tracker is not loaded in a tab/window when the reminder is supposed to fire. In the future we may enable support for [push notifications](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) that would remove this limitation.
 
-**Cookie Feature:** if you have cookies enabled the Flight Tracker will save your reminder selections from session to session (leaving the site and returning). If not, URL variables will be used to save your reminder selections from page to page, but leaving the site and returning will reset them to off.
+**Cookie Feature:** if you have cookies enabled the Flight Tracker will save your reminder selections from session to session (leaving the site and returning). 
 
 ### Twitter Stream
 
@@ -247,7 +253,7 @@ Below each active event is a checkbox you can check to tell the site you would l
 
 Below the Event Calendar is a twitter widget that will, depending on the situation, contain a live feed from the [@KSA_MissionCtrl](https://twitter.com/KSA_MissionCtrl) account or a timeline of tweets specific to the vessel and its mission. You can use this widget to browse the timeline, add us to your follow list and tweet directly to our twitter account if you also have an account.
 
-**Note:** The live feed version only updates every 30s or so with new tweets (this is not under our control), so during a [Launch/Ascent state](todo) you may not receive updates that are always sync with the telemetry data being shown.
+**Note:** The live feed version only updates every 30s or so with new tweets (this is not under our control), so during a [Launch/Ascent state](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#launchascent) you may not receive updates that are always in sync with the telemetry data being shown.
 
 ### Popout Window
 
@@ -293,7 +299,7 @@ The [Infobox](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Docum
 
 The [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display) will be loaded with telemetry data in a fixed-format, so all vessels will be displaying the same type of data. The rate at which the data updates depends on the performance of the browser. The default rate is 30 FPS, but as telemetry is played if the Flight Tracker detects it is taking too long to update and falling behind, it will cut the FPS to try and catch back up. It will try a few times to get back to 30 FPS before finally settling on the best FPS for good performance. You can manually set the FPS by modifying the `fps` variable that is always automatically included in the URL. Note the page must be reloaded if this value is changed for it to take effect.
 
-**Cookie Feature:** If you have cookies enabled your FPS will be saved from session to session, otherwise it will always load to the default 30 and try to find the best performance while the telemetry is running. If you have cookies and wish to override the setting from last time, just modify the `fps` value in the URL and press Enter to reload the page, the cookie will be set to that value.
+**Cookie Feature:** If you have cookies enabled your FPS will be saved from session to session, otherwise it will always load to the default 30 and try to find the best performance while the telemetry is running. If you have cookies and wish to override the setting from last time, just modify the `fps` value in the URL and press Enter to reload the page; the cookie will be set to that value.
 
 The [Content Area](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#content-area) will show a dynamic map with a marker representing the position of the vessel and a ground plot while it is ascending. While telemetry is playing the map will not be controllable and will stay focused on the vessel while zoomed in as much as possible, changing its view as needed if the vessel moves past the boundaries of the current view. There is no marker popup, as all data is visible already in the Data Display.
 
@@ -301,11 +307,11 @@ The [Content Area](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-
 
 Launch/Ascent states begin 2-5 minutes prior to the actual launch in order to give users time to load video data for playback. Video data will not always be available for a launch, nor will playback always cover the entire launch and ascent into orbit. Video, when available, will begin to load immediately after the page finishes loading - you may notice a slight delay in page load as the telemetry stream is set up. You will see the status of the video load in the upper-left corner of the [Infobox](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#infobox).
 
-**Note for mobile users:** your mobile device will block auto-loading of the launch video to protect you from data charges. You will need to manually start the video load by tapping on the load text in the upper-left corner of the Infobox. You will be told the size of the video file that will be downloaded and can cancel the video load if you wish to not proceed. When viewing the video on small mobile devices the video will play fullscreen and you will not be able to see any of the data telemetry. You will be given the option not to watch the video if you want to see the data telemetry. You will also have to manually enable captions if you want to see the current state of the vessel.
+**Note for mobile users:** your mobile device will block auto-loading of the launch video to protect you from data charges, even when using Wi-Fi. You will need to manually start the video load by tapping on the load text in the upper-left corner of the Infobox. You will be told the size of the video file that will be downloaded and can cancel the video load if you wish to not proceed. When viewing the video on small mobile devices the video will play fullscreen and you will not be able to see any of the data telemetry. You will be given the option not to watch the video if you want to see the data telemetry, or you can press Done at any point to close the video (however you will not be able to open it again). You will also have to manually enable captions if you want to see the current state of the vessel.
 
 If you complete buffering of the video prior to the launch a countdown timer will appear to show you how long until the live video feed begins. If you complete buffering of the video during the launch the video will automatically appear and begin playing once it has finished loading. There is a chance you can come late to a launch and not have the video load in time to see it, at which point you will be notified. You can always return to the launch state to watch the video after the launch.
 
-If there is no video stream for the launch, the Infobox will contain static images showing the state of the vessel as it progresses up to orbit to let you know when stages detach, when it leaves the atmosphere, deploys instruments, etc. You can also see these images even if video is present by choosing to hide the video via the link in the upper-left corner of the Infobox. You can hide/show the video as much as you want while the video is available.
+If there is no video stream for the launch, the Infobox will contain static images showing the state of the vessel as it progresses up to orbit to let you know when stages detach, when it leaves the atmosphere, deploys instruments, etc. If viewing on a large enough screen you can also see these images even if video is present by choosing to hide the video via the link in the upper-left corner of the Infobox. You can hide/show the video as much as you want while the video is available.
 
 The bottom of the [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display) allows you to monitor the status of the telemetry feed as it is running. Green text indicates that the data is updating in real-time while yellow means that the feed is falling behind and the Flight Tracker is cutting FPS (also displayed here) in an attempt to catch up. As mentioned earlier, it will eventually settle on a lower FPS that maintains real-time data updates if it cannot maintain 30 FPS.
 
@@ -329,7 +335,7 @@ Vessels in orbit will comprise the majority of Flight Tracker situations and thu
 
 In the event the vessel is in orbit around a body that does not have an available surface map (not yet fully explored) or surface features (like gas giants/stars) you will still see a static rendering of its orbit from both a side-on (equatorial) and top-down (polar) perspective to let you see the shape if the orbit.
 
-Once the page finishes calculating orbital data, it will display an info box atop the static orbits that will update every second with new details on the current position, speed and altitude of the vessel, in addition to when it will reach both its apoapsis and periapsis along its current orbit.
+Once the page finishes calculating orbital data, it will display an info box atop the static orbits that will update every second with new details on the current position, speed and altitude of the vessel, in addition to when it will reach both its apoapsis and periapsis along its current orbit. If there is an upcoming maneuver node or SOI exit the timing details will be included and updated as well.
 
 Some static orbit displays may not contain any real-time orbital data, but instead just show figures or infographics about the current orbital state of the vessel.
 
@@ -347,7 +353,7 @@ In addition to the [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/F
 
 When viewing past states that contain older orbital data, the dynamic map will not render nor will real-time data be displayed for vessels over surface-less bodies.
 
-**Note:** all orbital data displayed via either the dynamic or static views is based on fixed data, not real-time telemetry, so it is calculated and shows the _current_ state the vessel _should_ be in. This is important to remember when considering signal delay for vessels distant from Kerbin. For example if you see a vessel in orbit around Jool reach a maneuver node, it may take a few minutes for @KSA_MissionCtrl to tweet confirmation as they are awaiting telemetry signals to arrive. This will be discussed further in the [Propulsive](todo) state details.
+**Note:** all orbital data displayed via either the dynamic or static views is based on fixed data, not real-time telemetry, so it is calculated and shows the _current_ state the vessel _should_ be in. This is important to remember when considering signal delay for vessels distant from Kerbin. For example if you see a vessel in orbit around Jool reach a maneuver node, it may take a few minutes for @KSA_MissionCtrl to tweet confirmation as they are awaiting telemetry signals to arrive. This will be discussed further in the [Propulsive](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#propulsive) state details.
 
 **Dynamic Orbit Display - Maneuver**
 
@@ -355,9 +361,9 @@ When viewing past states that contain older orbital data, the dynamic map will n
 
 When the vessel has an upcoming maneuver, it is displayed on the map. You will receive a notification of being unable to see the maneuver node when you try to view it before it is visible because it would require greater than 3 orbits or 100,000 seconds to display it.
 
-When visible, you can click on the maneuver node marker to get information, including the Δv parameters and total amount of Δv required along with the timing of the maneuver. Note that this timing indicates the start of the maneuver - read more on maneuver node timing and execution in the section covering [Propulsive](todo) state details.
+When visible, you can click on the maneuver node marker to get information, including the Δv parameters and total amount of Δv required along with the timing of the maneuver. Note that this timing indicates the start of the maneuver - read more on maneuver node timing and execution in the section covering [Propulsive](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#propulsive) state details.
 
-The map will also render a single orbit of the vessel post-maneuver to give you a visual idea of how the orbit is being modified. The orbit will be rendered after the current orbit is displayed with the map, so it may take a few seconds to appear once the map is shown.
+Unless a rendezvous is being performed, the map will also render a single orbit of the vessel post-maneuver to give you a visual idea of how the orbit is being modified. The orbit will be rendered after the current orbit is displayed with the map, so it may take a few seconds to appear once the map is shown.
 
 **Dynamic Orbit Display - SOI Exit**
 
@@ -373,11 +379,19 @@ You can also tell a vessel is leaving the current SOI when you see its orbital p
 
 If the vessel is approaching another vessel for docking or close-proximity operations the dynamic map can also be set by the current vessel state to show a single orbit of the vessel that is being approached. Generally this would happen on the same orbit the two vessels will be meeting so you can see them approaching. The marker for the other vessel can be identified via its popup when clicked on, and the secondary vessel's orbital plot can show specific details when clicked on just like the main vessel's.
 
+If a maneuver node is present, this will suppress the rendering of the post-maneuver orbit as that orbit would closely match the vessel being rendezvoused with, which is already being shown.
+
 When looking at this state after the event has passed, the dynamic map will not render to replay the event.
 
 ### Propulsive
 
-TODO
+[img of static/dynamic maneuver details]
+
+When a vessel reaches a maneuver node it will enter a propulsive state to change the properties of its orbit through thrust from engines or RCS jets. The change in orbit will be shown via data telemetry, not calculated from a projected maneuver. For this reason the dynamic map, which shows calculated _actual_ craft position, will cease updating and await telemetry data. This will not be noticeable for signal delays of less than one second. Once the telemetry data arrives whatever thrust source the vessel is using will activate on the vessel image and the map will begin updating with that data to show how the maneuver is actually progressing, including a re-render of the orbit at least every second. You will also see the orbital details in the [Data Display](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#data-display) update as well, including tooltip data. Once the maneuver is completed the thrusters will turn off and entire page will be updated as the vessel transitions to a new state with updated orbital data to match what it had at the end of the maneuver.
+
+For very long maneuvers (ion drives) it's possible to load into a vessel page while the maneuver is still being executed, in which it will behave just as described above.
+
+You cannot replay a maneuver once it has passed by visiting the previous state.
 
 ### Landed
 
