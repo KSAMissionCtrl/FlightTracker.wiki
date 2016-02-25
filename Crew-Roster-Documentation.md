@@ -26,13 +26,13 @@ The Flight Tracker uses cookies stored on your computer via the web browser to e
 
 [img of full crew listing]
 
-This is the default view of the Crew Roster and allows you to quickly see all the astronauts assigned to the KSA. The sizes of the portraits will depend on the amount of crew to display, getting smaller and smaller and the size of the astronaut corps grows to keep vertical scrolling to a minimum. When your mouse cursor hovers over an image you will see additional information about the kerbal. Clicking on an image will take you to that kerbal's [Crew Details](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#crew-details).
+This is the default view of the Crew Roster and allows you to quickly see all the astronauts assigned to the KSA. The sizes of the portraits will depend on the amount of crew to display, getting smaller and smaller as the size of the astronaut corps grows to keep vertical scrolling to a minimum. When your mouse cursor hovers over an image you will see additional information about the kerbal. Clicking on an image will take you to that kerbal's [Crew Details](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#crew-details).
 
 # Menu & Filters
 
-[img of menu]
+[img of menus]
 
-By default, no filters are selected for the menu on the right side of the page as you are taken to the [Full Roster](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#full-crew-roster). If you wish to select individual kerbals from the menu you first need to assign a filter to sort them by. Only one filter can be applied at a time. To clear the filters either select "None" or return to the Full Roster. The menu will always contain links to the Full Roster and the [Flight Tracker](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation).
+By default, no filters are selected for the menu on the right side of the page as you are taken to the [Full Roster](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#full-crew-roster). If you wish to select individual kerbals from the menu you first need to assign a filter to sort them by. Only one filter can be applied at a time. To clear the filters select "None". The menu will always contain links to the Full Roster and the [Flight Tracker](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation).
 
 **Name**
 
@@ -44,7 +44,7 @@ The current status of the astronaut will inform you of whether they are alive, d
 
 **Rank**
 
-Astronaut ranks vary from Captain to Specialist to Scientist. There can be several types of assignment to this field and all astronauts will be grouped into categories that match the various assignments designated. Expand the category to see the individual astronauts listed within.
+Astronaut ranks vary from Captain to Specialist to Scientist to Commander, etc. There can be several types of assignment to this field and all astronauts will be grouped into categories that match the various assignments designated. Expand the category to see the individual astronauts listed within.
 
 **Mission**
 
@@ -68,7 +68,9 @@ Below each active event is a checkbox you can check to tell the site you would l
 
 Note: reminders will not work if the Flight Tracker is not loaded in a tab/window when the reminder is supposed to fire. In the future we may enable support for [push notifications](https://developer.mozilla.org/en-US/docs/Web/API/Push_API) that would remove this limitation.
 
-Cookie Feature: if you have cookies enabled the Flight Tracker will save your reminder selections from session to session (leaving the site and returning). If not, URL variables will be used to save your reminder selections from page to page, but leaving the site and returning will reset them to off.
+Also see the [Known Issues](https://github.com/Gaiiden/FlightTracker#known-issues) (#5) for a timing issue that can affect this feature.
+
+Cookie Feature: if you have cookies enabled the Flight Tracker will save your reminder selections from session to session (leaving the site and returning). Otherwise, leaving the page will reset the checkbox.
 
 # Twitter Stream
 
@@ -102,9 +104,7 @@ Ribbons are awarded to kerbals for a variety of merits achieved during active se
 
 [img of tag and results]
 
-A tag icon next to the name of the vessel will open up additional tabs that will pull up images of the vessel that have been posted to our flickr account as well as any entries related to the vessel that have been posted on our website. This is a very useful means of quickly learning more about the vessel and its mission history.
-
-This tag icon will also appear beside the names of bodies in the Body Overviews page and perform the same function.
+A tag icon next to the name of the vessel will open up additional tabs that will pull up images of the kerbal that have been posted to our flickr account as well as any entries related to the kerbal that have been posted on our website. This is a very useful means of quickly learning more about the kerbal and their mission history.
 
 ##  Popout Window
 
