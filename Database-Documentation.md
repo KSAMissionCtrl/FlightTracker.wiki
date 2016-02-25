@@ -370,7 +370,7 @@ First record should contain the launch UT and initial values for all fields. DO 
 `Thrusters` - whether the thrusters are active for this maneuver  
 `Engines` - whether the engines are active for this maneuver
 
-**Data String:** `AvgVel;PeAlt;ApAlt;Ecc;Inc;Period;SMA;RAAN;Arg;Mean;Eph;Lat;Lng;Vel;Alt;Dv[|next entry]`
+**Data String:** `AvgVel;PeAlt;ApAlt;Ecc;Inc;Period;SMA;RAAN;Arg;Mean;Eph;Lat;Lng;Vel;Alt;Dv;PeSpeed;ApSpeed[|next entry]`
 
 `AvgVel` - average velocity calculated from velocity at Pe and velocity at Ap  
 `PeAlt` - altitude, in km, of periapsis  
@@ -387,7 +387,9 @@ First record should contain the launch UT and initial values for all fields. DO 
 `Lng` - current longitude of the vessel, in degrees  
 `Vel` - current velocity of the vessel, in km/s  
 `Alt` - current altitude of the vessel, in km  
-`Dv` - amount of Dv remaining in the maneuver, in km/s
+`Dv` - amount of Dv remaining in the maneuver, in km/s  
+`PeSpeed` - speed of craft at periapsis, in km/s  
+`ApSpeed` - speed of craft at apoapsis, in km/s
 
 **PlannedObt String:** `Ecc;Inc;Period;SMA;RAAN;Arg;Mean;Eph`
 
