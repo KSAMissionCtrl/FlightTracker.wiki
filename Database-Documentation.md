@@ -366,7 +366,7 @@ First record should contain the launch UT and initial values for all fields. DO 
 `Radial` - m/s movement along the radial vector  
 `Total` - total amount of delta-v required for maneuver  
 `Data` - string of delimited data that contains spacecraft telemetry for each second of the maneuver  
-`PlannedObt` - string of delimited data that contains the planned orbital properties of the completed maneuver. This will not show the orbit if `Rendevous` in the [Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) has a craft assigned, as that craft's orbital plot will be what the current maneuver is aiming for  
+`[PlannedObt]` - string of delimited data that contains the planned orbital properties of the completed maneuver. If used, this will not show the orbit when `Rendevous` in the [Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) has a craft assigned, as that craft's orbital plot will be what the current maneuver is aiming for  
 `Thrusters` - whether the thrusters are active for this maneuver  
 `Engines` - whether the engines are active for this maneuver
 
