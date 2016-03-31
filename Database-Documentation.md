@@ -83,6 +83,7 @@ Recordsets that are made to display the body only (and give access to a surface 
 `EscapeVel` - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
 `Image` - the image of the body to show in tooltips  
 `Atmo` - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
+`AtmoHeight` - the height of the atmosphere in km  
 `Moons` - a list of any moons in orbit around the body
 
 ## Moons Fields
@@ -109,6 +110,7 @@ Recordsets that are made to display the body only (and give access to a surface 
 `EscapeVel` - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
 `Image` - the image of the body to show in tooltips  
 `Atmo` - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
+`AtmoHeight` - the height of the atmosphere in km  
 `Moons` - a list of any moons in orbit around the body
 `RAAN` - right ascension of the ascending node, taken from KSPTOT's bodies.ini file  
 `Arg` - argument of periapsis, taken from KSPTOT's bodies.ini file  
