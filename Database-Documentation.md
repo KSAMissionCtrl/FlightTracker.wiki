@@ -33,9 +33,9 @@ Recordsets that are made to display the body only (and give access to a surface 
 
 # dbCatalog
 
-[Planets recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#moonplanet-fields) contains all planets in the Kerbol system, each given a name and assigned a unique ID. Can include any additional planets, not just stock. This also contains all details needed for calculating orbital plots.
+[Planets recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#planets-fields) contains all planets in the Kerbol system, each given a name and assigned a unique ID. Can include any additional planets, not just stock. This also contains all details needed for calculating orbital plots.
 
-[Moons recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#moonplanet-fields) contains all moons in the Kerbol system, each given a name and assigned a unique ID. Their reference field links them to the planet they orbit. Like planets there can be additional moons besides stock. This also contains all details needed for calculating orbital plots.
+[Moons recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#moons-fields) contains all moons in the Kerbol system, each given a name and assigned a unique ID. Their reference field links them to the planet they orbit. Like planets there can be additional moons besides stock. This also contains all details needed for calculating orbital plots.
 
 [Crafts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-fields) contains data on crafts within certain SOIs.
 
@@ -69,21 +69,21 @@ Recordsets that are made to display the body only (and give access to a surface 
 `RotPeriod`- the rotational period of the body, in seconds, taken from KSPTOT's bodies.ini file  
 `RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
 `AllowPlot` - checked if this body is supported by KSP.Leaflet (everything except Jool, Kerbol and any custom bodies)  
-'SOI' - the radius of the body's Sphere of Influence in meters, taken from KSPTOT's bodies.ini file  
-'ObtPeriod' - the orbital period of the body in seconds, taken from KSPTOT's bodies.ini file  
-'Desc' - the description of the body, taken from the KSP Wiki  
-'Ap' - the apoapsis of the body in meters, taken from the KSP Wiki  
-'Pe' - the periapsis of the body in meters, taken from the KSP Wiki  
-'Ecc' - the eccentricity of the body, taken from the KSP Wiki  
-'Inc' - the inclination of the body in degrees, taken from the KSP Wiki  
-'ObtVel' - the range of orbital velocity speed in m/s, taken from the KSP Wiki  
-'Mass' - the mass of the body, taken from the KSP Wiki  
-'Density' - the density of the body, taken from the KSP Wiki  
-'SurfaceG' - the surface gravity of the body, taken from the KSP Wiki  
-'EscapeVel' - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
-'Image' - the image of the body to show in tooltips  
-'Atmo' - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
-'Moons' - a list of any moons in orbit around the body
+`SOI` - the radius of the body's Sphere of Influence in meters, taken from KSPTOT's bodies.ini file  
+`ObtPeriod` - the orbital period of the body in seconds, taken from KSPTOT's bodies.ini file  
+`Desc` - the description of the body, taken from the KSP Wiki  
+`Ap` - the apoapsis of the body in meters, taken from the KSP Wiki  
+`Pe` - the periapsis of the body in meters, taken from the KSP Wiki  
+`Ecc` - the eccentricity of the body, taken from the KSP Wiki  
+`Inc` - the inclination of the body in degrees, taken from the KSP Wiki  
+`ObtVel` - the range of orbital velocity speed in m/s, taken from the KSP Wiki  
+`Mass` - the mass of the body, taken from the KSP Wiki  
+`Density` - the density of the body, taken from the KSP Wiki  
+`SurfaceG` - the surface gravity of the body, taken from the KSP Wiki  
+`EscapeVel` - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
+`Image` - the image of the body to show in tooltips  
+`Atmo` - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
+`Moons` - a list of any moons in orbit around the body
 
 ## Moons Fields
 
@@ -95,26 +95,26 @@ Recordsets that are made to display the body only (and give access to a surface 
 `RotPeriod`- the rotational period of the body, in seconds, taken from KSPTOT's bodies.ini file  
 `RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
 `AllowPlot` - checked if this body is supported by KSP.Leaflet (everything except Jool, Kerbol and any custom bodies)  
-'SOI' - the radius of the body's Sphere of Influence in meters, taken from KSPTOT's bodies.ini file  
-'ObtPeriod' - the orbital period of the body in seconds, taken from KSPTOT's bodies.ini file  
-'Desc' - the description of the body, taken from the KSP Wiki  
-'Ap' - the apoapsis of the body in meters, taken from the KSP Wiki  
-'Pe' - the periapsis of the body in meters, taken from the KSP Wiki  
-'Ecc' - the eccentricity of the body, taken from the KSP Wiki  
-'Inc' - the inclination of the body in degrees, taken from the KSP Wiki  
-'ObtVel' - the range of orbital velocity speed in m/s, taken from the KSP Wiki  
-'Mass' - the mass of the body, taken from the KSP Wiki  
-'Density' - the density of the body, taken from the KSP Wiki  
-'SurfaceG' - the surface gravity of the body, taken from the KSP Wiki  
-'EscapeVel' - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
-'Image' - the image of the body to show in tooltips  
-'Atmo' - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
-'Moons' - a list of any moons in orbit around the body
-'RAAN' - right ascension of the ascending node, taken from KSPTOT's bodies.ini file  
-'Arg' - argument of periapsis, taken from KSPTOT's bodies.ini file  
-'Mean' - mean anomaly, taken from KSPTOT's bodies.ini file  
-'SMA' - semi-major axis, taken from KSPTOT's bodies.ini file  
-'Color' - hexadecimal color value (without #) of the orbital plot line to display on the Surface Map
+`SOI` - the radius of the body's Sphere of Influence in meters, taken from KSPTOT's bodies.ini file  
+`ObtPeriod` - the orbital period of the body in seconds, taken from KSPTOT's bodies.ini file  
+`Desc` - the description of the body, taken from the KSP Wiki  
+`Ap` - the apoapsis of the body in meters, taken from the KSP Wiki  
+`Pe` - the periapsis of the body in meters, taken from the KSP Wiki  
+`Ecc` - the eccentricity of the body, taken from the KSP Wiki  
+`Inc` - the inclination of the body in degrees, taken from the KSP Wiki  
+`ObtVel` - the range of orbital velocity speed in m/s, taken from the KSP Wiki  
+`Mass` - the mass of the body, taken from the KSP Wiki  
+`Density` - the density of the body, taken from the KSP Wiki  
+`SurfaceG` - the surface gravity of the body, taken from the KSP Wiki  
+`EscapeVel` - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
+`Image` - the image of the body to show in tooltips  
+`Atmo` - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
+`Moons` - a list of any moons in orbit around the body
+`RAAN` - right ascension of the ascending node, taken from KSPTOT's bodies.ini file  
+`Arg` - argument of periapsis, taken from KSPTOT's bodies.ini file  
+`Mean` - mean anomaly, taken from KSPTOT's bodies.ini file  
+`SMA` - semi-major axis, taken from KSPTOT's bodies.ini file  
+`Color` - hexadecimal color value (without #) of the orbital plot line to display on the Surface Map
 
 ## Crew Fields
 
