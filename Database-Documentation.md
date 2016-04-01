@@ -66,6 +66,7 @@ Recordsets that are made to display the body only (and give access to a surface 
 `Body` - the name of the body  
 `Gm` - the gravitational constant for this body, taken from KSPTOT's bodies.ini file  
 `Radius` - the radius of the body, in km, taken from KSPTOT's bodies.ini file  
+`SolarDay` - the length daytime for the body, in seconds, taken from the KSP Wiki  
 `RotPeriod`- the rotational period of the body, in seconds, taken from KSPTOT's bodies.ini file  
 `RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
 `AllowPlot` - checked if this body is supported by KSP.Leaflet (everything except Jool, Kerbol and any custom bodies)  
@@ -93,6 +94,7 @@ Recordsets that are made to display the body only (and give access to a surface 
 `Ref` - links them to the planet that they orbit  
 `Gm` - the gravitational constant for this body, taken from KSPTOT's bodies.ini file  
 `Radius` - the radius of the body, in km, taken from KSPTOT's bodies.ini file  
+`SolarDay` - the length daytime for the body, in seconds, taken from the KSP Wiki  
 `RotPeriod`- the rotational period of the body, in seconds, taken from KSPTOT's bodies.ini file  
 `RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
 `AllowPlot` - checked if this body is supported by KSP.Leaflet (everything except Jool, Kerbol and any custom bodies)  
