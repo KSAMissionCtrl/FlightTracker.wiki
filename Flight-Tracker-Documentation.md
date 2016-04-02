@@ -281,7 +281,8 @@ The [Content Area](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-
 
 ### Launch/Ascent
 
-![GIF Loading...](http://i.imgur.com/00AKvCO.gif)
+![](http://i.imgur.com/qf68Faa.png)
+[View GIF](http://i.imgur.com/00AKvCO.gifv)
 
 The Flight Tracker is capable of showing launch telemetry data and on-board video both in real-time when streaming data is available from the vessel or in archival playback mode for after the launch. We'll cover both modes separately after going over some general features.
 
