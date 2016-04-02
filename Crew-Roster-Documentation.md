@@ -24,13 +24,13 @@ The Flight Tracker uses cookies stored on your computer via the web browser to e
 
 # Full Crew Roster
 
-[img of full crew listing]
+![](http://i.imgur.com/nfoK3bU.png)
 
 This is the default view of the Crew Roster and allows you to quickly see all the astronauts assigned to the KSA. The sizes of the portraits will depend on the amount of crew to display, getting smaller and smaller as the size of the astronaut corps grows to keep vertical scrolling to a minimum. When your mouse cursor hovers over an image you will see additional information about the kerbal. Clicking on an image will take you to that kerbal's [Crew Details](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#crew-details).
 
 # Menu & Filters
 
-[img of menus]
+![](http://i.imgur.com/lcdoAJh.png)
 
 By default, no filters are selected for the menu on the right side of the page as you are taken to the [Full Roster](https://github.com/Gaiiden/FlightTracker/wiki/Crew-Roster-Documentation#full-crew-roster). If you wish to select individual kerbals from the menu you first need to assign a filter to sort them by. Only one filter can be applied at a time. To clear the filters select "None". The menu will always contain links to the Full Roster and the [Flight Tracker](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation).
 
@@ -52,13 +52,13 @@ An astronauts mission is their current assignment, which may be an actual missio
 
 ## Notifications (Cookies Only)
 
-[img of notifications]
+![](http://i.imgur.com/xsrmP54.jpg)
 
 If you have cookies enabled you can see what crew have had updates or have been added since your last visit to the Crew Roster. Notifications are not pushed, so you will have to refresh or visit a new page in the Crew Roster for any new notifications to show up. Visiting the kerbal's details page will remove the notification. In the future we may also add support for [push notifications](https://developer.mozilla.org/en-US/docs/Web/API/Push_API).
 
 # Event Calendar
 
-[img of event calendar with and w/o events]
+![](http://i.imgur.com/KiA3pyp.gifv)
 
 The Event Calendar shows you the current local time at KSC, the current UTC offset and any planned launches or maneuvers. On various devices the displayed time can vary by a few seconds, no more. For more on how time affects operations for the KSA and why you're seeing an Earth clock, see our [About page](http://www.kerbalspace.agency/?page_id=697).
 
