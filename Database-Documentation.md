@@ -480,8 +480,9 @@ All recordsets can be updated independently.
 `Dockings` - the number of dockings performed by the kerbal as reported by Final Frontier  
 `TMD` - Total Mission Days as reported by Final Frontier  
 `TEVA` - Total EVA time, as reported by Final Frontier  
-`Staus` - HTML/text on current status of kerbal - alive/dead/on mission/etc  
-`Mission` - HTML/text on the astronaut's current assignment  
+`StausHTML` - HTML/text on current status of kerbal - alive/dead/on mission/etc  
+`MissionHTML` - HTML/text on the astronaut's current assignment  
+`MissionStart` - the time in dd-mmm-yyyy hh:mm:ss that the mission begins to show a countdown or MET
 
 ## Missions Fields
 
