@@ -74,41 +74,31 @@ Cookie Feature: if you have cookies enabled the Flight Tracker will save your re
 
 # Twitter Stream
 
-[img of widget, both stream types]
-
 Below the Event Calendar is a twitter widget that will, depending on the situation, contain a live feed from the [@KSA_MissionCtrl](https://twitter.com/KSA_MissionCtrl) account or a timeline of tweets specific to the kerbal being viewed. You can use this widget to browse the timeline, add us to your follow list and tweet directly to our twitter account if you also have an account.
 
 # Crew Details
+
+![](http://i.imgur.com/UYCr059.png)
 
 Each crew member has a page dedicated to them that goes into more detail about their personal and service history.
 
 ## Background Info
 
-[img of background info]
-
 When you hover your mouse cursor over the image of the astronaut you will see caption text slide up that contains additional personal information, background and a summary of their service history. Removing the mouse cursor from the image will remove the text.
 
 ## Mission Info
-
-[img of mission info no ribbons]
 
 This area contains various data related to the missions the kerbal has been on. Any text with a dotted underline contains a tooltip with additional data you can see by hovering over it with your mouse cursor. The contents of this area will vary depending on the service history of the kerbal being viewed. A drop-down list contains reports from all the missions the kerbal has participated in, you can select one to be taken to the page containing the full report.
 
 ## Ribbons
 
-[img of ribbons w/tooltip]
-
 Ribbons are awarded to kerbals for a variety of merits achieved during active service. You can hover your mouse cursor over any ribbon to see what it stands for and the date on which it was awarded.
 
 ## Archive Data
 
-[img of tag and results]
-
 A tag icon next to the name of the vessel will open up additional tabs that will pull up images of the kerbal that have been posted to our flickr account as well as any entries related to the kerbal that have been posted on our website. This is a very useful means of quickly learning more about the kerbal and their mission history.
 
 ##  Popout Window
-
-[popout img]
 
 In the footer links below the ribbons you have the option to open the current kerbal in a separate window sized to fit the content of the crew details page. This can be useful if you want to view more than one kerbal at a time or just want to move it off to a separate monitor. You may be asked to allow your browser to enable the website to create new windows and maybe have to click the link a second time.
 
