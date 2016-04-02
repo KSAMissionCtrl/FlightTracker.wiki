@@ -58,7 +58,7 @@ If you have cookies enabled you can see what crew have had updates or have been 
 
 # Event Calendar
 
-![](http://i.imgur.com/KiA3pyp.gifv)
+![](http://i.imgur.com/KiA3pyp.gif)
 
 The Event Calendar shows you the current local time at KSC, the current UTC offset and any planned launches or maneuvers. On various devices the displayed time can vary by a few seconds, no more. For more on how time affects operations for the KSA and why you're seeing an Earth clock, see our [About page](http://www.kerbalspace.agency/?page_id=697).
 
