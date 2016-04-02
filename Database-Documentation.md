@@ -468,7 +468,7 @@ All recordsets can be updated independently.
 `Specialty` - a skill that this kerbal is known most for  
 `Hobbies` - activities that this kerbal engages in most often  
 `Bio` - personal history of the kerbal  
-History - summary of service record for kerbal
+`History` - summary of service record for kerbal
 
 ## Kerbal Stats Fields
 
