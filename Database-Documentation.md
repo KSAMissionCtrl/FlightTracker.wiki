@@ -37,7 +37,7 @@ Recordsets that are made to display the body only (and give access to a surface 
 
 [Moons recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#moons-fields) contains all moons in the Kerbol system, each given a name and assigned a unique ID. Their reference field links them to the planet they orbit. Like planets there can be additional moons besides stock. This also contains all details needed for calculating orbital plots.
 
-[Crafts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-fields) contains data on crafts within certain SOIs.
+[Crafts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crafts-fields) contains data on crafts within certain SOIs.
 
 [Crew recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-fields) contains data on all the kerbals employed by the KSA.
 
