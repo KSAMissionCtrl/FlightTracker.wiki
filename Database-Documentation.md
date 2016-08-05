@@ -246,7 +246,7 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
 `[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
 `HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise  
-`Related` - string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle
+`[Related]` - string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle
 
 **MissionEnd String:** `UT;Date;Text`
 
