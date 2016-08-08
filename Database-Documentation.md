@@ -168,10 +168,10 @@ These recordsets contain information that allows for the display of items on a d
 ## Fields
 
 `UT` - the time at which the data in this recordset should be displayed, in seconds since the start of the game  
-`Flags` - string of data that contains all flags to be displayed  
-`POI` - string of data that contains all points of interest to be displayed  
-`Anomalies` - string of data that contains all anomalies to be displayed  
-`Labels` - string of data that contains all labels to be displayed  
+`[Flags]` - string of data that contains all flags to be displayed  
+`[POI]` - string of data that contains all points of interest to be displayed  
+`[Anomalies]` - string of data that contains all anomalies to be displayed  
+`[Labels]` - string of data that contains all labels to be displayed  
 `[Aerial]` - if checked, the dynamic map will allow the user to see satellite imagery of the body  
 `[Satellite]` - if checked, the dynamic map will allow the user to see satellite imagery of the body (this only offers another name for the same type of imagery. If both are checked the map layer will be named Satellite)  
 `[Relief]` - if checked, the dynamic map will allow the user to see terrain data of the body, and the elevation data will show in the Info control  
@@ -198,7 +198,7 @@ if `Map` is always unchecked in the dbBodies entry, no map layers need to be sel
 `Lat` - latitude of the POI position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field
 Alt - altitude, in meters  
-`Title` - the name given to the POI  
+`Title` - the name given to the POI. If a hyperlink is used, be sure to wrap in single quotes  
 `[Desc]` - a description of the item being labeled, if left out it should be 'null'  
 
 **Anomalies String:** `Lat;Lon;Alt;Title[|next item]`
@@ -206,13 +206,13 @@ Alt - altitude, in meters
 `Lat` - latitude of the anomaly position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field
 Alt - altitude, in meters  
-`[Title]` - the name given to the anomaly, if left out it should be 'null'  
+`[Title]` - the name given to the anomaly, if left out it should be 'null'. If a hyperlink is used, be sure to wrap in single quotes  
 
 **Labels String:** `Lat;Lon;Title[|next item]`
 
 `Lat` - latitude of the label position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field  
-`Title` - what is displayed for the label  
+`Title` - what is displayed for the label. If a hyperlink is used, be sure to wrap in single quotes  
 
 # db[Craft ID]
 
