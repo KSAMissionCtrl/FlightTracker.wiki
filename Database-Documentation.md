@@ -57,8 +57,8 @@ Recordsets that are made to display the body only (and give access to a surface 
 
 **SOI String:** `UT;Ref[|next entry]`
 
-`UT` - the time in seconds from 0 epoch (UT) at which the vessel is within this SOI. A value of -1 moves vessel to the Inactive list. A value of -2 removes it from both Active & Inactive listings  
-`Ref` - points to the unique planet or moon ID that identifies the SOI the vessel is within
+`UT` - the time in seconds from 0 epoch (UT) at which the vessel is within this SOI reference   
+`Ref` - points to the unique planet or moon ID that identifies the SOI the vessel is within. A value of -1 moves vessel to the Inactive list. A value of -2 removes it from both Active & Inactive listings  
 
 ## Planets Fields
 
