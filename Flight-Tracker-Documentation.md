@@ -79,7 +79,7 @@ The surface map is only available to planets & moons that have been explored by 
 
 You can jump to any specific point on the map on load by supplying lat/lng coordinates using the `center` variable. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&center=-0.1099,-74.6191` will center the map over KSC. By default it is loaded centered on the meridian and equator. Including the `map` option set to `true` will open the map upon page load. If this is not included, the `center` command (and others below) will still happen, but you will just have to open the map yourself to see it.
 
-You can also place a pin on the map with the `loc` variable, and attach text or HTML that will show up in a popup as well. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&center=-0.1099,-74.6191,<a href="going nowhere">Look a link!</a><br><b>It's a trap!</b>`
+You can also place a pin on the map with the `loc` variable, and attach text or HTML that will show up in a popup as well. For example `http://www.kerbalspace.agency/Tracker/body.asp?db=bodies&body=Kerbin&map=true&loc=-0.1099,-74.6191,<a href="going nowhere">Look a link!</a><br><b>It's a trap!</b>` You can chain together as many `loc` variables as you want
 
 ## Map Base Layers
 
