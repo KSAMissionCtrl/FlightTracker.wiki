@@ -69,7 +69,7 @@ To get an idea of what the orbits and positions of bodies & vessels in the Kerbo
 
 Other than the Surface Map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible on all maps to let you know when it was last updated.
 
-For the Kerbol System and Inner System views, you will find arrows at the bottom-left of the map, which will let you page forward and back to see the motions of the bodies and vessels over time.
+For the Kerbol System and Inner System views, you will find arrows at the top-left of the map, which will let you page forward and back to see the motions of the bodies and vessels over time.
 
 You can also use the menu on the right to jump straight to a planet/moon/system overview if you are viewing another page that doesn't otherwise have a means of getting you there.
 
