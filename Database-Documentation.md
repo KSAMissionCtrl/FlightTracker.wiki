@@ -484,8 +484,8 @@ All recordsets can be updated independently.
 `TEVA` - Total EVA time, as reported by Final Frontier  
 `Status` - Plain text label for use in sorting crew in menu  
 `Mission` - Plain text label for use in sorting crew in menu  
-`StatusHTML` - HTML/text on current status of kerbal - alive/dead/on mission/etc for roster page  
-`MissionHTML` - HTML/text on the astronaut's current assignment for roster page  
+`[StatusHTML]` - tooltip text that can appear for Status elaboration, can include HTML  
+`[MissionHTML]` - tooltip text that can appear for Mission elaboration, can include HTML  
 `MissionStart` - the time in dd-mmm-yyyy hh:mm:ss that the mission begins to show a countdown or MET
 
 ## Missions Fields
