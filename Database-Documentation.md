@@ -263,10 +263,10 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 
 Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap2`, etc. In order to fill in a part from the [Parts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#parts-fields), the the name of the part in the `title` attribute of the `area` tag must start with a `&`
 
-**MissionReport String:** `URL;Title`
+**MissionReport String:** `Title;URL`
 
-`URL` - the link to the mission report  
-`Title` - the title of the mission report to display in the link tooltip
+`Title` - the title of the mission report to display in the link tooltip  
+`URL` - the link to the mission report
 
 **ImgDataCode String - Prelaunch:** `@Lat|Lng|Name`
 
