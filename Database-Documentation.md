@@ -301,8 +301,8 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 ## Flight Data Fields
 
 `ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
-`Rendezvous` - the DB name of the craft that you want to render an orbit for at the same time, will suppress rendering of any `PlannedObt` data in the [Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) for the same time period   
-`Avg Velocity]` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
+`[Rendezvous]` - the DB name of the craft that you want to render an orbit for at the same time, will suppress rendering of any `PlannedObt` data in the [Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) for the same time period   
+`Avg Velocity` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
 `VelocityPe` - the speed of the craft at lowest point along current trajectory  
 `VelocityAp` - the speed of the craft at highest point along current trajectory  
 `Periapsis` - the altitude, in km, of lowest point along current trajectory  
