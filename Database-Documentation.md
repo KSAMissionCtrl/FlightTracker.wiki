@@ -289,8 +289,8 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 
 `Ecliptic`- URL to the image of the ecliptic (side) view for the orbit  
 `Polar` - URL to the image of the polar (top-down) view for the orbit  
-`Top` - offset in pixels from the top of the page to show the orbital information box  
-`Left` - offset in pixels from the left of the page to show the orbital information box
+`Top` - offset in pixels from the top of the content area to show the orbital information box  
+`Left` - offset in pixels from the left of the content area to show the orbital information box
 
 **Related String:** `DB;Name;Desc`
 
