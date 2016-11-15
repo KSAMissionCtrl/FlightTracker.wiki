@@ -259,7 +259,7 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `ImgNormal` - the URL of the base image with engine/thrusters off  
 `ImgBurn` - the URL of the engine on image overlay or `null`  
 `ImgThrust` - the URL of the thrusters on image overlay or `null`  
-`ImgMap` - the image map overlay that contains extra information about the craft
+`ImgMap` - the image map overlay that contains extra information about the craft or `null`
 
 Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap2`, etc. In order to fill in a part from the [Parts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#parts-fields), the the name of the part in the `title` attribute of the `area` tag must start with a `&`
 
