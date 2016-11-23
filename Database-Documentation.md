@@ -234,7 +234,7 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `[launchDate]` - the date/time of the launch in VBScript date expression format: dd-mmm-yyyy hh:mm:ss (local time)  
 `Scrub` - whether this date will be invalidated by a scrubbed launch (True) or not (False). Consecutive scrubs okay  
 `[MissionEnd]` - a string that contains details on the termination of the mission (if included, must be included in every record)  
-`CraftName` - name of the craft to display at the top of the page  
+`CraftName` - name of the craft to display at the top of the page. Anything placed in () will not be included in the tag name for loading flickr/website content  
 `CraftImg` - string of delimited values that points to one or more 525x380 images of the craft showing its current state (configuration, SOI)  
 `CraftDescTitle` - a short event description that will appear at the bottom of the craft image, at the top of the rollup text  
 `CraftDescContent` - HTML code to fill in the rollup text box that appears when user hovers over the craft image  
