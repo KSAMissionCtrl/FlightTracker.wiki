@@ -265,6 +265,7 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 
 **MissionReport String:** `Title;URL`
 
+`UT` - the time at which the mission report should be shown  
 `Title` - the title of the mission report to display in the link tooltip  
 `URL` - the link to the mission report
 
