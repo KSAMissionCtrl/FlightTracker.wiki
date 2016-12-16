@@ -55,7 +55,7 @@ To get an idea of what the orbits and positions of bodies & vessels in the Kerbo
 ![Kerbol System](http://i.imgur.com/D8i8vIs.png)  
 **System-Wide Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the system/planet/moon/vessel
 
-![](http://i.imgur.com/2lB3Qsq.png)
+![](http://i.imgur.com/2lB3Qsq.png)  
 **Date Changer** - Some of these system-wide overviews can show you past positions of bodies, if so the controls to do so will appear in the upper-left corner
 
 ![Kerbin System](http://i.imgur.com/JcH52gK.png)  
