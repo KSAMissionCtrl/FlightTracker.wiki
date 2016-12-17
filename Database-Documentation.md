@@ -285,7 +285,7 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 **ImgDataCode String - Orbital, Dynamic Map:** `!Ecliptic|Polar`
 
 `Ecliptic`- URL to the image of the ecliptic (side) view for the orbit  
-`Polar` - URL to the image of the polar (top-down) view for the orbit
+`Polar` - URL to the image of the polar (top-down) view for the orbit OR caption to use for the first image if only one orbital diagram needed
 
 **ImgDataCode String - Orbital, Static Only:** `!Ecliptic|Polar[Top,Left]`
 
