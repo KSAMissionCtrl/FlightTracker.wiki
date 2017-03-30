@@ -49,16 +49,21 @@ Recordsets that are made to display the body only (and give access to a surface 
 
 `ID` - a unique number, used only for the database record. Can be anything as long as it's unique  
 `DB` - the name of the database containing the craft information, minus the "db" prefix  
-`Vessel` - the printed name of the vessel to appear in the menu tree  
+`Vessel` - the printed name of the vessel to appear in the menu tree, can contain a single name or multiple names  
 `Type` - the name of a vessel description that corresponds to a PNG image file on the server, should match all in-game types (ship, probe, debris, etc)  
 `Desc` - a description of the vessel that will appear as pop-up text when the link is hovered over. Text is constrained to within the menu area so description can be verbose, but shorter is better   
 `Collection` - the ID for a twitter collection created in Tweetdeck and made into a widget  
 `SOI` - a string that tells the Flight Tracker what SOI the craft is in at what time
 
+**Vessel String:** `UT;Name[|next entry]`
+
+`UT` - the time in seconds from 0 epoch (UT) at which the vessel is to begin being referenced by this name (name changes for title of page comes from actual vessel DB)   
+`Name` - The name of the vessel to show up in the vessel menu  
+
 **SOI String:** `UT;Ref[|next entry]`
 
 `UT` - the time in seconds from 0 epoch (UT) at which the vessel is within this SOI reference   
-`Ref` - points to the unique planet or moon ID that identifies the SOI the vessel is within. A value of -1 moves vessel to the Inactive list. A value of -2 removes it from both Active & Inactive listings  
+`Ref` - points to the unique planet or moon ID that identifies the SOI the vessel is within. A value of -1 moves vessel to the Inactive list. A value of -2 removes it from both Active & Inactive listings 
 
 ## Planets Fields
 
