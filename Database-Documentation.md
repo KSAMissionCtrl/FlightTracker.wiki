@@ -52,7 +52,6 @@ Recordsets that are made to display the body only (and give access to a surface 
 `Vessel` - the printed name of the vessel to appear in the menu tree, can contain a single name or multiple names  
 `Type` - the name of a vessel description that corresponds to a PNG image file on the server, should match all in-game types (ship, probe, debris, etc)  
 `Desc` - a description of the vessel that will appear as pop-up text when the link is hovered over. Text is constrained to within the menu area so description can be verbose, but shorter is better   
-`Collection` - the ID for a twitter collection created in Tweetdeck and made into a widget  
 `SOI` - a string that tells the Flight Tracker what SOI the craft is in at what time
 
 **Vessel String:** `UT;Name[|next entry]`
@@ -250,7 +249,6 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `[ImgDataCode]` - either a formatted string that displays a dynamic map or pre-laid out static imagery, or HTML that displays whatever it is programmed to display  
 `[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
 `[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
-`HideTimeline` - true if the mission-specific timeline should be hidden in favor of the main account timeline for this event, false otherwise  
 `[Related]` - string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle  
 `[Patches]` - string containing information for 2-3 different patch types that can be displayed to the left of the vessel name
 
