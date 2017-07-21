@@ -56,10 +56,10 @@ To get an idea of what the orbits and positions of bodies & vessels in the Kerbo
 
 The figure requires focus to manipulate, which means you may have to click somewhere within it (and not on one of the option checkboxes or the info box) before you can alter the view.
 
-**Rotate** - Click and hold the left or right mouse button and drag
-**Pan** - Click and hold the middle mouse button and drag
-**Zoom** - Scroll the mouse wheel. The figure will zoom in/out based on the current location of the mouse cursor
-**Selection** - Areas that can be left-clicked will become highlighted when the mouse cursor is over them
+**Rotate** - Click and hold the left or right mouse button and drag   
+**Pan** - Click and hold the middle mouse button and drag   
+**Zoom** - Scroll the mouse wheel. The figure will zoom in/out based on the current location of the mouse cursor   
+**Selection** - Areas that can be left-clicked will become highlighted when the mouse cursor is over them   
 **Reset** - Clicking on the refresh icon in the upper-right corner will reset the figure to the state it was when the page was first loaded
 
 ## Selected Objects
