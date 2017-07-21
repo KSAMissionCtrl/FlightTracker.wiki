@@ -50,31 +50,53 @@ The Flight Tracker uses cookies stored on your computer via the web browser to e
 
 ![](http://i.imgur.com/yIucffY.png)
 
-To get an idea of what the orbits and positions of bodies & vessels in the Kerbol system look like, you can use the [body overview page](http://www.kerbalspace.agency/Tracker), which is also the default view of the Flight Tracker. From here, you can set out and explore all the planets and moons in the system by hovering your mouse cursor over the circles that represent them on the map. The circles will be various sizes depending on the scale of the map being shown. If you are able to move in for a closer look at a body, the mouse cursor will turn into a pointer hand. If there are any vessels visible in the current view, their circles and orbits will match the key visible on the map. You can also hover over their circles to get an overview of the vessel and click them to proceed to their [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
+To get an idea of what the orbits and positions of bodies & vessels in the Kerbol system look like, you can use the [body overview page](http://www.kerbalspace.agency/Tracker), which is also the default view of the Flight Tracker. From here, you can set out and explore all the planets and moons in the system. You can also use the menu on the right to jump straight to a planet/moon/system overview if you are viewing another page that doesn't otherwise have a means of getting you there.
 
-![Kerbol System](http://i.imgur.com/D8i8vIs.png)  
-**System-Wide Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the system/planet/moon/vessel
+## Controls
 
-![](http://i.imgur.com/2lB3Qsq.png)  
-**Date Changer** - Some of these system-wide overviews can show you past positions of bodies, if so the controls to do so will appear in the upper-left corner
+The figure requires focus to manipulate, which means you may have to click somewhere within it (and not on one of the option checkboxes or the info box) before you can alter the view.
 
-![Kerbin System](http://i.imgur.com/JcH52gK.png)  
-**Planetary System Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to zoom in on the planet/moon/vessel
+**Rotate** - Click and hold the left or right mouse button and drag
+**Pan** - Click and hold the middle mouse button and drag
+**Zoom** - Scroll the mouse wheel. The figure will zoom in/out based on the current location of the mouse cursor
+**Selection** - Areas that can be left-clicked will become highlighted when the mouse cursor is over them
+**Reset** - Clicking on the refresh icon in the upper-right corner will reset the figure to the state it was when the page was first loaded
 
-![Kerbin Overview](http://i.imgur.com/iV2NGrR.png)  
-**Planetary Overview** - hover over circles to see details, click where the mouse cursor changes to a pointer to view the vessel details or surface map. Jump to other bodies in the system at the top
+## Selected Objects
 
-![Kerbin Surface Map](http://i.imgur.com/v9NaVRn.png)
-**Surface Map** - more details in the [next section](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map)
+### Planets & Moons
 
-![Tooltips](http://i.imgur.com/EWfOifG.png)  
-**Tooltips** - data on planetary bodies and orbiting vessels are displayed when you hover over their circles
+When you click on a planet or moon, an info box will appear in the upper-left corner containing data for that body. You will also get options depending on the body:
 
-Other than the Surface Map, these maps are not automatically generated, so they are not updated often. The Kerbol System overview is updated once per week, the Inner-Kerbol System overview is updated once per day and the Planetary Systems and Planetary Overviews are updated only when there is a major change/addition/removal to orbits that are displayed. A time stamp is visible on all maps to let you know when it was last updated.
+**Show/Hide Nodes** - Make the Ap/Pe/AN/DN nodes visible for this orbit only. Selecting this option will override the global option, and the nodes will remain visible until they are toggled off again through the info box (if the box is closed, the setting will remain & be remembered the next time it is opened).
 
-For the Kerbol System and Inner System views, you will find arrows at the top-left of the map, which will let you page forward and back to see the motions of the bodies and vessels over time.
+**View System** - If the body has moons, you can jump to a new figure that will show the orbits of these moons, as well as any vessels in the system.
 
-You can also use the menu on the right to jump straight to a planet/moon/system overview if you are viewing another page that doesn't otherwise have a means of getting you there.
+**View Body** - If the body has any vessels in orbit lower than a certain altitude, you can jump to a new figure to see these orbits.
+
+**View Surface** - If the body has a [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map) available, you can load it from here.
+
+Some moons are too small to be seen easily when zoomed out and names are hidden, so you are able to click on their orbit lines to bring up the info box, which will also display their name to mark their location as long as the info box remains open.
+
+### Vessels/Asteroids
+
+When you click on a vessel or an asteroid, an info box will appear in the upper-left corner containing data for that object. You will also get options depending on the object:
+
+**Show/Hide Nodes** - Same as for planets/moons.
+
+**View Craft Page** - Jump to the [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details) for this object.
+
+## Figure Options
+
+At the bottom are some checkboxes and also a Vessel Key depending on the figure.
+
+**Show Nodes** - Makes visible/hidden all the nodes in the figure. When unselected, any nodes made visible for individual orbits via the info box will remain visible.
+
+**Show Names** - Makes visible/hidden the labels for all the bodies and objects in the figure.
+
+**Reference Line** - makes visible/hidden the line running through the plane of the system. Clicking on it when visible will cause the view to re-orient along the X-Y axis.
+
+**Vessel Key** - When numerous types of craft are visible in the figure, this key in the lower-right corner will appear to identify what colors represent what types of vessels and allow you to show/hide individual types to declutter the view.
 
 # Surface Map
 
