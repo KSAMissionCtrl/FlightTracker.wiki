@@ -3,6 +3,9 @@
 [What is the Flight Tracker?](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#what-is-the-flight-tracker)  
 |--> [Cookie Use Policy](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#cookie-use-policy)  
 [Body Overviews](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#body-overviews)  
+|--> [Controls](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#controls)  
+|--> [Selected Objects](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#selected-objects)  
+|--> [Figure Options](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#figure-options)  
 [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map)  
 |--> [Map Base Layers](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#map-base-layers)  
 |--> [Map Overlays](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#map-overlays)  
@@ -68,12 +71,9 @@ The figure requires focus to manipulate, which means you may have to click somew
 
 When you click on a planet or moon, an info box will appear in the upper-left corner containing data for that body. You will also get options depending on the body:
 
-**Show/Hide Nodes** - Make the Ap/Pe/AN/DN nodes visible for this orbit only. Selecting this option will override the global option, and the nodes will remain visible until they are toggled off again through the info box (if the box is closed, the setting will remain & be remembered the next time it is opened).
-
-**View System** - If the body has moons, you can jump to a new figure that will show the orbits of these moons, as well as any vessels in the system.
-
-**View Body** - If the body has any vessels in orbit lower than a certain altitude, you can jump to a new figure to see these orbits.
-
+**Show/Hide Nodes** - Make the Ap/Pe/AN/DN nodes visible for this orbit only. Selecting this option will override the global option, and the nodes will remain visible until they are toggled off again through the info box (if the box is closed, the setting will remain & be remembered the next time it is opened).   
+**View System** - If the body has moons, you can jump to a new figure that will show the orbits of these moons, as well as any vessels in the system.   
+**View Body** - If the body has any vessels in orbit lower than a certain altitude, you can jump to a new figure to see these orbits.   
 **View Surface** - If the body has a [Surface Map](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#surface-map) available, you can load it from here.
 
 Some moons are too small to be seen easily when zoomed out and names are hidden, so you are able to click on their orbit lines to bring up the info box, which will also display their name to mark their location as long as the info box remains open.
@@ -82,20 +82,16 @@ Some moons are too small to be seen easily when zoomed out and names are hidden,
 
 When you click on a vessel or an asteroid, an info box will appear in the upper-left corner containing data for that object. You will also get options depending on the object:
 
-**Show/Hide Nodes** - Same as for planets/moons.
-
+**Show/Hide Nodes** - Same as for planets/moons.   
 **View Craft Page** - Jump to the [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details) for this object.
 
 ## Figure Options
 
 At the bottom are some checkboxes and also a Vessel Key depending on the figure.
 
-**Show Nodes** - Makes visible/hidden all the nodes in the figure. When unselected, any nodes made visible for individual orbits via the info box will remain visible.
-
-**Show Names** - Makes visible/hidden the labels for all the bodies and objects in the figure.
-
-**Reference Line** - makes visible/hidden the line running through the plane of the system. Clicking on it when visible will cause the view to re-orient along the X-Y axis.
-
+**Show Nodes** - Makes visible/hidden all the nodes in the figure. When unselected, any nodes made visible for individual orbits via the info box will remain visible.   
+**Show Names** - Makes visible/hidden the labels for all the bodies and objects in the figure.   
+**Reference Line** - makes visible/hidden the line running through the plane of the system. Clicking on it when visible will cause the view to re-orient along the X-Y axis.   
 **Vessel Key** - When numerous types of craft are visible in the figure, this key in the lower-right corner will appear to identify what colors represent what types of vessels and allow you to show/hide individual types to declutter the view.
 
 # Surface Map
