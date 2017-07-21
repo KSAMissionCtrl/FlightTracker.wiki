@@ -48,7 +48,7 @@ The Flight Tracker uses cookies stored on your computer via the web browser to e
 
 # Body Overviews
 
-![](http://i.imgur.com/qBxJ6hL.gif)
+![](http://i.imgur.com/yIucffY.png)
 
 To get an idea of what the orbits and positions of bodies & vessels in the Kerbol system look like, you can use the [body overview page](http://www.kerbalspace.agency/Tracker), which is also the default view of the Flight Tracker. From here, you can set out and explore all the planets and moons in the system by hovering your mouse cursor over the circles that represent them on the map. The circles will be various sizes depending on the scale of the map being shown. If you are able to move in for a closer look at a body, the mouse cursor will turn into a pointer hand. If there are any vessels visible in the current view, their circles and orbits will match the key visible on the map. You can also hover over their circles to get an overview of the vessel and click them to proceed to their [Vessel Details](https://github.com/Gaiiden/FlightTracker/wiki/Flight-Tracker-Documentation#vessel-details).
 
