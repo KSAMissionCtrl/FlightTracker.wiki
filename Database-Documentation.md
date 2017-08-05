@@ -497,6 +497,7 @@ All recordsets can be updated independently.
 `Activation` - the date at which the kerbal was hired into service, any format acceptable  
 `Dockings` - the number of dockings performed by the kerbal as reported by Final Frontier  
 `TMD` - Total Mission Days as reported by Final Frontier  
+`TMDS` - Total Mission Days in Space, the amount of time spent above Kerbin's atmosphere   
 `TEVA` - Total EVA time, as reported by Final Frontier  
 `Status` - Plain text label for use in sorting crew in menu  
 `Mission` - Plain text label for use in sorting crew in menu  
