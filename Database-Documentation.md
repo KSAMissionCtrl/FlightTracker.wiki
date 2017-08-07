@@ -274,13 +274,14 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 `Title` - the title of the mission report to display in the link tooltip  
 `URL` - the link to the mission report
 
-**ImgDataCode String - Prelaunch:** `@Lat|Lng|Name`
+**ImgDataCode String - Prelaunch/Ascent:** `@Lat|Lng|Text[|Alt]`
 
 `Lat` - the latitude of the launch site  
 `Lng` - the longitude of the launch site  
-`Name` - the name of the launch site
+`Text` - the name of the launch site or a position update   
+`Alt' - the current altitude of the vessel in km
 
-**ImgDataCode String - Ascent:** `~MP4|Webm|Ogg`
+**ImgDataCode String - Video Ascent:** `~MP4|Webm|Ogg`
 
 `MP4` - the size of the MP4 video, in MB  
 `Webm` - the size of the Webm video, in MB  
