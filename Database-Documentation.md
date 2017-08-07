@@ -163,9 +163,10 @@ Maneuvers recordset contains a list of all future maneuvers that will be display
 `UT` - the time at which the data in this recordset should be displayed, in seconds since the start of the game  
 `CraftName` - the name of the craft that will be performing this event  
 `CraftLink` - link to the craft page  
-`EventDate` - date string in VBScript date format (dd-mmm-yyyy hh:mm:ss) for the time of the event (in local time!)
+`[EventDate]` - date string in VBScript date format (dd-mmm-yyyy hh:mm:ss) for the time of the event (in local time!). If this is omitted the event clock will display a HOLD notification   
+`Desc` - text to include in the tooltip that will appear when the craft name is hovered over
 
-#dbMaps
+# dbMaps
 
 These recordsets contain information that allows for the display of items on a dynamic map of the body being displayed. Recordset names should directly match the name of the planet. Templates are provided to make it easy to remember what fields need to be filled out for each marker type.
 
